@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>历史人物时空同框地图</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background: #0f172a;
+            color: #1e293b;
+            overflow: hidden;
+        }
+
+        #map {
+            width: 100vw;
+            height: 100vh;
+            z-index: 1;
+            background: #e8edf2;
+        }
+
+        /* 顶部控制栏 */
+        .top-panel {
+            position: fixed;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(10px);
+            padding: 12px 18px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 94vw;
+            width: 680px;
+        }
+
+        .presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .preset-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #64748b;
+            margin-right: 4px;
+        }
+
+        .preset-btn {
+            border: 1px solid #e2e8f0;
+            background: #f8fafc;
+            color: #334155;
+            padding: 5px 11px;
+            border-radius: 999px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .preset-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .preset-btn.active {
+            background: #0f172a;
+            color: #fff;
+            border-color: #0f172a;
+        }
+
+        .selectors {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .select-wrap {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .dot-a {
+            background: #e11d48;
+        }
+
+        .dot-b {
+            background: #2563eb;
+        }
+
+        select {
+            width: 100%;
+            padding: 6px 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            font-size: 14px;
+            font-weight: 600;
+            color: #0f172a;
+            cursor: pointer;
+        }
+
+        .vs-badge {
+            font-size: 12px;
+            font-weight: 800;
+            color: #94a3b8;
+        }
+
+        .fit-btn {
+            padding: 6px 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            font-size: 12px;
+            color: #475569;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .fit-btn:hover {
+            background: #f1f5f9;
+        }
+
+        /* 底部时间轴与卡片 */
+        .bottom-panel {
+            position: fixed;
+            bottom: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 16px 20px;
+            border-radius: 18px;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.16);
+            width: 720px;
+            max-width: 94vw;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .timeline-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .year-display {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .year-num {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: #0f172a;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .distance-pill {
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: #f1f5f9;
+            color: #475569;
+        }
+
+        .distance-pill.meet {
+            background: #fef3c7;
+            color: #b45309;
+            border: 1px solid #fcd34d;
+        }
+
+        .play-btn {
+            border: none;
+            background: #0f172a;
+            color: #fff;
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.15s;
+        }
+
+        .play-btn:hover {
+            opacity: 0.88;
+        }
+
+        /* 滑块与生命交集高亮 */
+        .slider-container {
+            position: relative;
+            padding: 6px 0;
+        }
+
+        .overlap-track {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            height: 8px;
+            background: rgba(16, 185, 129, 0.35);
+            border-radius: 4px;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        input[type="range"] {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            cursor: pointer;
+            accent-color: #0f172a;
+        }
+
+        .range-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        /* 人物状态卡片 */
+        .cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .card {
+            border-radius: 12px;
+            padding: 10px 12px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #cbd5e1;
+            transition: opacity 0.2s;
+        }
+
+        .card.card-a {
+            border-left-color: #e11d48;
+        }
+
+        .card.card-b {
+            border-left-color: #2563eb;
+        }
+
+        .card.inactive {
+            opacity: 0.55;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
+        }
+
+        .card-name {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .card-age {
+            font-size: 12px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: #e2e8f0;
+            color: #334155;
+        }
+
+        .card-a .card-age.alive {
+            background: #ffe4e6;
+            color: #be123c;
+        }
+
+        .card-b .card-age.alive {
+            background: #dbeafe;
+            color: #1d4ed8;
+        }
+
+        .card-place {
+            font-size: 12px;
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 2px;
+        }
+
+        .card-note {
+            font-size: 12px;
+            color: #64748b;
+            line-height: 1.4;
+        }
+
+        /* 自定义地图头像 Marker */
+        .person-marker {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transform: translate(-50%, -50%);
+        }
+
+        .avatar-circle {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 800;
+            font-size: 16px;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s;
+        }
+
+        .avatar-a {
+            background: #e11d48;
+        }
+
+        .avatar-b {
+            background: #2563eb;
+        }
+
+        .avatar-inactive {
+            background: #94a3b8 !important;
+            opacity: 0.65;
+        }
+
+        .marker-tag {
+            margin-top: 4px;
+            background: rgba(15, 23, 42, 0.88);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 2px 7px;
+            border-radius: 6px;
+            white-space: nowrap;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .distance-tooltip {
+            background: rgba(15, 23, 42, 0.85);
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 3px 9px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 地图语言切换控件 */
+        .lang-control {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+            padding: 4px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+            display: flex;
+            gap: 3px;
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: #475569;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 7px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .lang-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .lang-btn.active {
+            background: #0f172a;
+            color: #fff;
+        }
+
+        @media (max-width: 600px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .year-num {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="map"></div>
+
+    <!-- 顶部选人面板 -->
+    <div class="top-panel">
+        <div class="presets">
+            <span class="preset-label">经典同框：</span>
+            <button class="preset-btn active" data-a="libai" data-b="dufu" data-year="744">李白 × 杜甫</button>
+            <button class="preset-btn" data-a="linzexu" data-b="cixi" data-year="1840">林则徐 × 慈禧</button>
+            <button class="preset-btn" data-a="kangxi" data-b="newton" data-year="1687">康熙 × 牛顿</button>
+            <button class="preset-btn" data-a="liqingzhao" data-b="yuefei" data-year="1129">李清照 × 岳飞</button>
+        </div>
+        <div class="selectors">
+            <div class="select-wrap">
+                <span class="dot dot-a"></span>
+                <select id="selectA"></select>
+            </div>
+            <span class="vs-badge">VS</span>
+            <div class="select-wrap">
+                <span class="dot dot-b"></span>
+                <select id="selectB"></select>
+            </div>
+            <button class="fit-btn" id="fitBtn" title="重新居中视野">居中</button>
+        </div>
+    </div>
+
+    <!-- 底部时间轴面板 -->
+    <div class="bottom-panel">
+        <div class="timeline-header">
+            <div class="year-display">
+                <span class="year-num" id="yearText">744 年</span>
+                <span class="distance-pill" id="distancePill">计算中...</span>
+            </div>
+            <button class="play-btn" id="playBtn">▶ 播放时间</button>
+        </div>
+
+        <div class="slider-container">
+            <div class="overlap-track" id="overlapTrack"></div>
+            <input type="range" id="yearSlider" min="701" max="770" value="744" />
+            <div class="range-labels">
+                <span id="minYearLabel">701</span>
+                <span id="overlapLabel" style="color:#059669; font-weight:600;">绿色区间为两人共同在世</span>
+                <span id="maxYearLabel">770</span>
+            </div>
+        </div>
+
+        <div class="cards">
+            <div class="card card-a" id="cardA"></div>
+            <div class="card card-b" id="cardB"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
+    <script>
+        // 1. 内置 8 位历史人物时空轨迹数据
+        const PEOPLE = {
+            libai: {
+                id: "libai", name: "李白", short: "白", era: "唐", birth: 701, death: 762,
+                timeline: [
+                    { start: 701, end: 704, place: "碎叶城（今吉尔吉斯斯坦）", lat: 42.84, lng: 75.20, note: "出生于西域碎叶城" },
+                    { start: 705, end: 724, place: "绵阳（江油）", lat: 31.78, lng: 104.74, note: "少年在巴蜀读书习剑" },
+                    { start: 725, end: 726, place: "扬州", lat: 32.39, lng: 119.41, note: "仗剑去国，辞亲远游江南" },
+                    { start: 727, end: 741, place: "安陆（今湖北）", lat: 31.26, lng: 113.69, note: "酒隐安陆，娶妻并漫游各地" },
+                    { start: 742, end: 743, place: "长安（今西安）", lat: 34.26, lng: 108.94, note: "供奉翰林，得唐玄宗赏识" },
+                    { start: 744, end: 745, place: "洛阳", lat: 34.62, lng: 112.45, note: "赐金放还，在洛阳与杜甫初遇" },
+                    { start: 746, end: 755, place: "宣城（江南）", lat: 30.94, lng: 118.76, note: "漫游齐鲁吴越，写下大量名篇" },
+                    { start: 756, end: 757, place: "浔阳（今九江）", lat: 29.70, lng: 115.99, note: "入永王幕府，后因谋反罪下狱" },
+                    { start: 758, end: 759, place: "白帝城（今奉节）", lat: 31.04, lng: 109.57, note: "流放夜郎途中遇赦，写《早发白帝城》" },
+                    { start: 760, end: 762, place: "当涂（今安徽）", lat: 31.55, lng: 118.50, note: "晚年依附族叔李阳冰，病逝当涂" }
+                ]
+            },
+            dufu: {
+                id: "dufu", name: "杜甫", short: "甫", era: "唐", birth: 712, death: 770,
+                timeline: [
+                    { start: 712, end: 730, place: "巩县（今巩义）", lat: 34.75, lng: 112.97, note: "出生于河南巩县，少年居洛阳一带" },
+                    { start: 731, end: 735, place: "苏州（吴越）", lat: 31.30, lng: 120.58, note: "青年漫游吴越山水" },
+                    { start: 736, end: 740, place: "济南（齐赵）", lat: 36.65, lng: 117.12, note: "漫游齐赵，登泰山写《望岳》" },
+                    { start: 741, end: 745, place: "洛阳", lat: 34.62, lng: 112.45, note: "寓居洛阳，744年与偶像李白相遇" },
+                    { start: 746, end: 755, place: "长安（今西安）", lat: 34.26, lng: 108.94, note: "困守长安十年，亲历安史之乱爆发" },
+                    { start: 756, end: 758, place: "凤翔（今陕西）", lat: 34.52, lng: 107.40, note: "投奔唐肃宗，任左拾遗" },
+                    { start: 759, end: 765, place: "成都", lat: 30.66, lng: 104.06, note: "入蜀营建成都草堂，生活暂稳" },
+                    { start: 766, end: 767, place: "夔州（今奉节）", lat: 31.04, lng: 109.57, note: "寓居夔州，迎来诗歌创作最高峰" },
+                    { start: 768, end: 770, place: "岳阳（湘江）", lat: 29.36, lng: 113.13, note: "漂泊洞庭湘江，病逝于孤舟之上" }
+                ]
+            },
+            linzexu: {
+                id: "linzexu", name: "林则徐", short: "林", era: "清", birth: 1785, death: 1850,
+                timeline: [
+                    { start: 1785, end: 1810, place: "福州", lat: 26.07, lng: 119.30, note: "出生于福建侯官，勤学苦读" },
+                    { start: 1811, end: 1819, place: "北京", lat: 39.90, lng: 116.40, note: "中进士入翰林院，初入仕途" },
+                    { start: 1820, end: 1836, place: "苏州 / 南京", lat: 31.30, lng: 120.58, note: "历任江苏巡抚等职，兴修江南水利" },
+                    { start: 1837, end: 1838, place: "武昌（今武汉）", lat: 30.55, lng: 114.31, note: "任湖广总督，力行禁烟成效显著" },
+                    { start: 1839, end: 1840, place: "广州（虎门）", lat: 23.13, lng: 113.26, note: "虎门销烟；1840年鸦片战争爆发" },
+                    { start: 1841, end: 1845, place: "伊犁（今新疆）", lat: 44.05, lng: 80.87, note: "革职充军伊犁，兴修水利勘察边防" },
+                    { start: 1846, end: 1849, place: "昆明", lat: 25.04, lng: 102.71, note: "重新起用，任云贵总督" },
+                    { start: 1850, end: 1850, place: "普宁（潮州）", lat: 23.30, lng: 116.16, note: "带病奉命赴广西平乱，卒于途中" }
+                ]
+            },
+            cixi: {
+                id: "cixi", name: "慈禧", short: "慈", era: "清", birth: 1835, death: 1908,
+                timeline: [
+                    { start: 1835, end: 1851, place: "北京（劈柴胡同）", lat: 39.90, lng: 116.37, note: "出生于北京官宦之家，尚在童年少女时期" },
+                    { start: 1852, end: 1859, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "入宫封兰贵人，生皇长子载淳" },
+                    { start: 1860, end: 1861, place: "承德（热河行宫）", lat: 40.99, lng: 117.94, note: "避难热河，咸丰驾崩后发动辛酉政变" },
+                    { start: 1862, end: 1899, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "垂帘听政，执掌晚清最高权力" },
+                    { start: 1900, end: 1901, place: "西安", lat: 34.26, lng: 108.94, note: "八国联军攻入北京，携光绪西逃西安" },
+                    { start: 1902, end: 1908, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "回銮推行清末新政，1908年病逝" }
+                ]
+            },
+            kangxi: {
+                id: "kangxi", name: "康熙", short: "康", era: "清", birth: 1654, death: 1722,
+                timeline: [
+                    { start: 1654, end: 1660, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "出生于景仁宫，幼年经历天花" },
+                    { start: 1661, end: 1680, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "8岁登基，智擒鳌拜、平定三藩" },
+                    { start: 1681, end: 1689, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "收复台湾、首次南巡、签《尼布楚条约》" },
+                    { start: 1690, end: 1697, place: "乌兰布通（漠北）", lat: 42.54, lng: 117.16, note: "三征噶尔丹，御驾亲征草原" },
+                    { start: 1698, end: 1722, place: "北京（畅春园）", lat: 39.99, lng: 116.30, note: "盛世治河与晚年九子夺嫡，逝于畅春园" }
+                ]
+            },
+            newton: {
+                id: "newton", name: "艾萨克·牛顿", short: "牛", era: "英格兰", birth: 1643, death: 1727,
+                timeline: [
+                    { start: 1643, end: 1660, place: "伍尔索普（英格兰）", lat: 52.81, lng: -0.63, note: "出生于林肯郡乡下，痴迷机械模型" },
+                    { start: 1661, end: 1664, place: "剑桥", lat: 52.20, lng: 0.12, note: "进入剑桥大学三一学院求学" },
+                    { start: 1665, end: 1666, place: "伍尔索普（英格兰）", lat: 52.81, lng: -0.63, note: "躲避伦敦大瘟疫，迎来“奇迹年”" },
+                    { start: 1667, end: 1695, place: "剑桥", lat: 52.20, lng: 0.12, note: "任剑桥教授，1687年出版《自然哲学的数学原理》" },
+                    { start: 1696, end: 1727, place: "伦敦", lat: 51.51, lng: -0.13, note: "任皇家铸币厂厂长与皇家学会会长，逝于伦敦" }
+                ]
+            },
+            liqingzhao: {
+                id: "liqingzhao", name: "李清照", short: "照", era: "宋", birth: 1084, death: 1155,
+                timeline: [
+                    { start: 1084, end: 1100, place: "济南（章丘）", lat: 36.67, lng: 116.98, note: "出生于济南，少女时期才名远播" },
+                    { start: 1101, end: 1107, place: "开封（汴京）", lat: 34.79, lng: 114.31, note: "嫁给赵明诚，居于北宋京师" },
+                    { start: 1108, end: 1126, place: "青州（今山东）", lat: 36.68, lng: 118.48, note: "屏居青州，与丈夫共著《金石录》" },
+                    { start: 1127, end: 1129, place: "建康（今南京）", lat: 32.06, lng: 118.79, note: "靖康之变后南渡，1129年赵明诚病逝" },
+                    { start: 1130, end: 1133, place: "温州 / 越州", lat: 28.00, lng: 120.67, note: "躲避金兵，携残余文物辗转浙东" },
+                    { start: 1134, end: 1155, place: "临安（今杭州）", lat: 30.25, lng: 120.17, note: "晚年定居临安，期间曾避乱金华" }
+                ]
+            },
+            yuefei: {
+                id: "yuefei", name: "岳飞", short: "岳", era: "宋", birth: 1103, death: 1142,
+                timeline: [
+                    { start: 1103, end: 1121, place: "汤阴（今河南）", lat: 35.92, lng: 114.36, note: "出生于相州汤阴，刻苦习武读书" },
+                    { start: 1122, end: 1126, place: "开封（汴京）", lat: 34.79, lng: 114.31, note: "从军抗金，亲历靖康之变前夕" },
+                    { start: 1127, end: 1130, place: "建康（今南京）", lat: 32.06, lng: 118.79, note: "转战江南，率军收复建康" },
+                    { start: 1131, end: 1133, place: "赣州（江西）", lat: 25.83, lng: 114.93, note: "平定江南动乱，军纪严明" },
+                    { start: 1134, end: 1139, place: "鄂州（今武汉）", lat: 30.55, lng: 114.31, note: "驻节鄂州，收复襄阳六郡，打造岳家军" },
+                    { start: 1140, end: 1140, place: "郾城（今河南）", lat: 33.59, lng: 114.00, note: "北伐大捷直逼汴京，被十二道金牌召回" },
+                    { start: 1141, end: 1142, place: "临安（今杭州）", lat: 30.25, lng: 120.17, note: "被解除兵权，1142年遇害于风波亭" }
+                ]
+            }
+        };
+
+        // 2. 初始化 Leaflet 地图（默认使用 OpenFreeMap 矢量底图：中文优先、英语兜底，支持一键切换中/英/双语）
+        const map = L.map("map", { zoomControl: false, minZoom: 2 }).setView([34, 110], 5);
+        L.control.zoom({ position: "topright" }).addTo(map);
+
+        const esriTopoLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
+            attribution: "Tiles &copy; Esri",
+            maxZoom: 18
+        });
+
+        const esriGrayLayer = L.layerGroup([
+            L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+                attribution: "Tiles &copy; Esri",
+                maxZoom: 16
+            }),
+            L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+                maxZoom: 16
+            })
+        ]);
+
+        const osmLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+            maxZoom: 19
+        });
+
+        const layerControl = L.control.layers(
+            {
+                "地形底图 (Esri)": esriTopoLayer,
+                "浅灰极简 (Esri)": esriGrayLayer,
+                "街道底图 (OSM)": osmLayer
+            },
+            null,
+            { position: "topright" }
+        ).addTo(map);
+
+        // 构造地图标注语言表达式：zh = 中文优先（英语兜底），zh-en = 中英双语，en = 英语
+        function buildTextField(lang) {
+            if (lang === "en") {
+                return [
+                    "coalesce",
+                    ["get", "name:en"],
+                    ["get", "name_en"],
+                    ["get", "name:latin"],
+                    ["get", "name"]
+                ];
+            }
+            if (lang === "zh-en") {
+                return [
+                    "let",
+                    "zh", ["coalesce", ["get", "name:zh-Hans"], ["get", "name:zh"], ""],
+                    "en", ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name:latin"], ""],
+                    [
+                        "case",
+                        ["all", ["!=", ["var", "zh"], ""], ["!=", ["var", "en"], ""], ["!=", ["var", "zh"], ["var", "en"]]],
+                        ["format", ["var", "zh"], { "font-scale": 1.0 }, "\n", {}, ["var", "en"], { "font-scale": 0.78 }],
+                        ["coalesce", ["get", "name:zh-Hans"], ["get", "name:zh"], ["get", "name:en"], ["get", "name_en"], ["get", "name:latin"], ["get", "name"]]
+                    ]
+                ];
+            }
+            // 默认：中文优先，无中文时回退到英语/拉丁名
+            return [
+                "coalesce",
+                ["get", "name:zh-Hans"],
+                ["get", "name:zh"],
+                ["get", "name:en"],
+                ["get", "name_en"],
+                ["get", "name:latin"],
+                ["get", "name"]
+            ];
+        }
+
+        function isNameLabelLayer(layer) {
+            if (layer.type !== "symbol" || !layer.layout || !layer.layout["text-field"]) {
+                return false;
+            }
+            const tfStr = JSON.stringify(layer.layout["text-field"]);
+            if (tfStr.includes("housenumber") || tfStr.includes('"ref"') || tfStr.includes("{ref}")) {
+                return false;
+            }
+            return /\bname\b|name:|name_/.test(tfStr);
+        }
+
+        function localizeStyle(rawStyle, lang) {
+            const style = JSON.parse(JSON.stringify(rawStyle));
+            const expr = buildTextField(lang);
+            for (const layer of style.layers || []) {
+                if (isNameLabelLayer(layer)) {
+                    layer.layout["text-field"] = expr;
+                }
+            }
+            return style;
+        }
+
+        let currentMapLang = "zh";
+        let rawVectorStyle = null;
+        let vectorLayer = null;
+
+        function setMapLanguage(lang) {
+            currentMapLang = lang;
+            document.querySelectorAll(".lang-btn").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.lang === lang);
+            });
+            if (!rawVectorStyle || !vectorLayer) return;
+
+            const localized = localizeStyle(rawVectorStyle, lang);
+            vectorLayer.options.style = localized;
+
+            // 若当前切到了其他栅格底图，切换语言时自动切回支持多语言的矢量底图
+            if (!map.hasLayer(vectorLayer)) {
+                [esriTopoLayer, esriGrayLayer, osmLayer].forEach(l => {
+                    if (map.hasLayer(l)) map.removeLayer(l);
+                });
+                vectorLayer.addTo(map);
+                return;
+            }
+
+            const glMap = vectorLayer.getMaplibreMap && vectorLayer.getMaplibreMap();
+            if (glMap && glMap.isStyleLoaded()) {
+                const expr = buildTextField(lang);
+                for (const layer of rawVectorStyle.layers || []) {
+                    if (isNameLabelLayer(layer) && glMap.getLayer(layer.id)) {
+                        glMap.setLayoutProperty(layer.id, "text-field", expr);
+                    }
+                }
+            }
+        }
+
+        // 右上角语言切换控件（中文 / 中英 / EN）
+        const LangControl = L.Control.extend({
+            options: { position: "topright" },
+            onAdd: function () {
+                const container = L.DomUtil.create("div", "lang-control");
+                L.DomEvent.disableClickPropagation(container);
+                L.DomEvent.disableScrollPropagation(container);
+                [
+                    { lang: "zh", label: "中文" },
+                    { lang: "zh-en", label: "中英" },
+                    { lang: "en", label: "EN" }
+                ].forEach(item => {
+                    const btn = L.DomUtil.create("button", `lang-btn${item.lang === currentMapLang ? " active" : ""}`, container);
+                    btn.type = "button";
+                    btn.textContent = item.label;
+                    btn.dataset.lang = item.lang;
+                    btn.title = item.lang === "zh" ? "中文优先（英语兜底）" : (item.lang === "zh-en" ? "中英双语标注" : "English labels");
+                    btn.addEventListener("click", () => setMapLanguage(item.lang));
+                });
+                return container;
+            }
+        });
+        new LangControl().addTo(map);
+
+        // 加载 OpenFreeMap 矢量底图（免 Key，支持 localIdeographFontFamily 渲染中文字体）
+        if (typeof L.maplibreGL === "function") {
+            fetch("https://tiles.openfreemap.org/styles/liberty")
+                .then(res => {
+                    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                    return res.json();
+                })
+                .then(styleJson => {
+                    rawVectorStyle = styleJson;
+                    vectorLayer = L.maplibreGL({
+                        style: localizeStyle(rawVectorStyle, currentMapLang),
+                        localIdeographFontFamily: '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif',
+                        attributionControl: false,
+                        attribution: '<a href="https://openfreemap.org" target="_blank">OpenFreeMap</a> &copy; <a href="https://openmaptiles.org" target="_blank">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>'
+                    });
+                    layerControl.addBaseLayer(vectorLayer, "矢量地图 (中/英)");
+                    vectorLayer.addTo(map);
+                })
+                .catch(err => {
+                    console.warn("OpenFreeMap 矢量底图加载失败，已回退到 Esri 地形底图：", err);
+                    esriTopoLayer.addTo(map);
+                });
+        } else {
+            esriTopoLayer.addTo(map);
+        }
+
+        // 地图图层状态
+        let markerA = null;
+        let markerB = null;
+        let connectLine = null;
+        let midTooltip = null;
+        let playTimer = null;
+
+        // DOM 元素
+        const selectA = document.getElementById("selectA");
+        const selectB = document.getElementById("selectB");
+        const yearSlider = document.getElementById("yearSlider");
+        const yearText = document.getElementById("yearText");
+        const distancePill = document.getElementById("distancePill");
+        const overlapTrack = document.getElementById("overlapTrack");
+        const minYearLabel = document.getElementById("minYearLabel");
+        const maxYearLabel = document.getElementById("maxYearLabel");
+        const overlapLabel = document.getElementById("overlapLabel");
+        const cardA = document.getElementById("cardA");
+        const cardB = document.getElementById("cardB");
+        const playBtn = document.getElementById("playBtn");
+        const fitBtn = document.getElementById("fitBtn");
+
+        // 填充下拉框
+        Object.values(PEOPLE).forEach(p => {
+            const optA = new Option(`${p.name} (${p.birth}–${p.death})`, p.id);
+            const optB = new Option(`${p.name} (${p.birth}–${p.death})`, p.id);
+            selectA.add(optA);
+            selectB.add(optB);
+        });
+
+        // 工具函数：获取某人在某年的状态
+        function getStatusAtYear(person, year) {
+            if (year < person.birth) {
+                const first = person.timeline[0];
+                return {
+                    alive: false,
+                    ageText: `出生前 ${person.birth - year} 年`,
+                    place: `出生地：${first.place}`,
+                    note: `尚未出生（将于 ${person.birth} 年出生）`,
+                    lat: first.lat,
+                    lng: first.lng
+                };
+            }
+            if (year > person.death) {
+                const last = person.timeline[person.timeline.length - 1];
+                return {
+                    alive: false,
+                    ageText: `逝世后 ${year - person.death} 年`,
+                    place: `逝世地：${last.place}`,
+                    note: `已于 ${person.death} 年逝世（享年 ${person.death - person.birth} 岁）`,
+                    lat: last.lat,
+                    lng: last.lng
+                };
+            }
+            const seg = person.timeline.find(t => year >= t.start && year <= t.end) || person.timeline[0];
+            const age = year - person.birth;
+            return {
+                alive: true,
+                ageText: age === 0 ? "出生当年" : `${age} 岁`,
+                place: seg.place,
+                note: seg.note,
+                lat: seg.lat,
+                lng: seg.lng
+            };
+        }
+
+        // 工具函数：Haversine 直线距离（公里）
+        function calcDistanceKm(lat1, lng1, lat2, lng2) {
+            const R = 6371;
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLng = (lng2 - lng1) * Math.PI / 180;
+            const a =
+                Math.sin(dLat / 2) ** 2 +
+                Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) ** 2;
+            return Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)));
+        }
+
+        // 创建自定义 Marker 图标
+        function createIcon(person, status, typeClass) {
+            return L.divIcon({
+                className: "",
+                html: `
+          <div class="person-marker">
+            <div class="avatar-circle ${typeClass} ${status.alive ? "" : "avatar-inactive"}">${person.short}</div>
+            <div class="marker-tag">${person.name} · ${status.ageText}</div>
+          </div>
+        `,
+                iconSize: [0, 0]
+            });
+        }
+
+        // 更新底部卡片 HTML
+        function renderCard(el, person, status) {
+            el.classList.toggle("inactive", !status.alive);
+            el.innerHTML = `
+        <div class="card-top">
+          <span class="card-name">${person.name} <small style="font-weight:400;color:#64748b;">(${person.era})</small></span>
+          <span class="card-age ${status.alive ? "alive" : ""}">${status.ageText}</span>
+        </div>
+        <div class="card-place">📍 ${status.place}</div>
+        <div class="card-note">${status.note}</div>
+      `;
+        }
+
+        // 核心渲染函数
+        function render(year, shouldFitBounds = false) {
+            const pA = PEOPLE[selectA.value];
+            const pB = PEOPLE[selectB.value];
+            const sA = getStatusAtYear(pA, year);
+            const sB = getStatusAtYear(pB, year);
+
+            yearText.textContent = `${year} 年`;
+            renderCard(cardA, pA, sA);
+            renderCard(cardB, pB, sB);
+
+            // 清理旧图层
+            if (markerA) map.removeLayer(markerA);
+            if (markerB) map.removeLayer(markerB);
+            if (connectLine) map.removeLayer(connectLine);
+            if (midTooltip) map.removeLayer(midTooltip);
+
+            // 如果两人坐标完全重合，给 B 加一点点视觉偏移避免完全盖住
+            let latB = sB.lat;
+            let lngB = sB.lng;
+            const distKm = calcDistanceKm(sA.lat, sA.lng, sB.lat, sB.lng);
+            if (distKm < 5) {
+                lngB += 0.25;
+            }
+
+            markerA = L.marker([sA.lat, sA.lng], { icon: createIcon(pA, sA, "avatar-a") }).addTo(map);
+            markerB = L.marker([latB, lngB], { icon: createIcon(pB, sB, "avatar-b") }).addTo(map);
+
+            // 连线与距离显示
+            const bothAlive = sA.alive && sB.alive;
+            if (bothAlive) {
+                if (distKm <= 30) {
+                    distancePill.textContent = `✨ 同城相遇（相距约 ${distKm} km）`;
+                    distancePill.className = "distance-pill meet";
+                } else {
+                    distancePill.textContent = `相距约 ${distKm.toLocaleString()} km`;
+                    distancePill.className = "distance-pill";
+                }
+            } else {
+                distancePill.textContent = "未同时在世";
+                distancePill.className = "distance-pill";
+            }
+
+            connectLine = L.polyline([[sA.lat, sA.lng], [latB, lngB]], {
+                color: bothAlive ? "#0f172a" : "#94a3b8",
+                weight: bothAlive ? 2.5 : 1.5,
+                dashArray: "6, 8",
+                opacity: bothAlive ? 0.75 : 0.4
+            }).addTo(map);
+
+            if (bothAlive && distKm > 30) {
+                const midLat = (sA.lat + latB) / 2;
+                const midLng = (sA.lng + lngB) / 2;
+                midTooltip = L.tooltip({ permanent: true, direction: "center", className: "distance-tooltip" })
+                    .setLatLng([midLat, midLng])
+                    .setContent(`${distKm.toLocaleString()} km`)
+                    .addTo(map);
+            }
+
+            if (shouldFitBounds) {
+                fitCurrentPair();
+            }
+        }
+
+        // 自动调整地图视野覆盖两人所有轨迹点
+        function fitCurrentPair() {
+            const pA = PEOPLE[selectA.value];
+            const pB = PEOPLE[selectB.value];
+            const coords = [
+                ...pA.timeline.map(t => [t.lat, t.lng]),
+                ...pB.timeline.map(t => [t.lat, t.lng])
+            ];
+            map.fitBounds(coords, { paddingTopLeft: [60, 140], paddingBottomRight: [60, 230], maxZoom: 7 });
+        }
+
+        // 切换人物时更新时间轴范围与交集高亮
+        function updatePairRange(targetYear = null) {
+            stopPlay();
+            const pA = PEOPLE[selectA.value];
+            const pB = PEOPLE[selectB.value];
+
+            const minY = Math.min(pA.birth, pB.birth);
+            const maxY = Math.max(pA.death, pB.death);
+            const overlapStart = Math.max(pA.birth, pB.birth);
+            const overlapEnd = Math.min(pA.death, pB.death);
+
+            yearSlider.min = minY;
+            yearSlider.max = maxY;
+            minYearLabel.textContent = `${minY} 年`;
+            maxYearLabel.textContent = `${maxY} 年`;
+
+            // 计算绿色交集条位置
+            if (overlapStart <= overlapEnd) {
+                const total = maxY - minY || 1;
+                const leftPct = ((overlapStart - minY) / total) * 100;
+                const widthPct = ((overlapEnd - overlapStart) / total) * 100;
+                overlapTrack.style.display = "block";
+                overlapTrack.style.left = `${leftPct}%`;
+                overlapTrack.style.width = `${Math.max(widthPct, 1.5)}%`;
+                overlapLabel.textContent = `共同在世：${overlapStart}–${overlapEnd} 年`;
+            } else {
+                overlapTrack.style.display = "none";
+                overlapLabel.textContent = "两人跨越时空，无生命交集";
+            }
+
+            const defaultYear = targetYear !== null
+                ? targetYear
+                : (overlapStart <= overlapEnd ? Math.round((overlapStart + overlapEnd) / 2) : minY);
+
+            yearSlider.value = defaultYear;
+            render(defaultYear, true);
+        }
+
+        // 播放/暂停控制
+        function stopPlay() {
+            if (playTimer) {
+                clearInterval(playTimer);
+                playTimer = null;
+                playBtn.textContent = "▶ 播放时间";
+            }
+        }
+
+        playBtn.addEventListener("click", () => {
+            if (playTimer) {
+                stopPlay();
+            } else {
+                playBtn.textContent = "⏸ 暂停";
+                playTimer = setInterval(() => {
+                    let next = parseInt(yearSlider.value, 10) + 1;
+                    if (next > parseInt(yearSlider.max, 10)) {
+                        next = parseInt(yearSlider.min, 10);
+                    }
+                    yearSlider.value = next;
+                    render(next, false);
+                }, 450);
+            }
+        });
+
+        // 事件绑定
+        yearSlider.addEventListener("input", e => {
+            stopPlay();
+            render(parseInt(e.target.value, 10), false);
+        });
+
+        selectA.addEventListener("change", () => {
+            document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+            updatePairRange();
+        });
+
+        selectB.addEventListener("change", () => {
+            document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+            updatePairRange();
+        });
+
+        fitBtn.addEventListener("click", fitCurrentPair);
+
+        document.querySelectorAll(".preset-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                selectA.value = btn.dataset.a;
+                selectB.value = btn.dataset.b;
+                updatePairRange(parseInt(btn.dataset.year, 10));
+            });
+        });
+
+        // 默认启动：李白 × 杜甫（744年洛阳相遇）
+        selectA.value = "libai";
+        selectB.value = "dufu";
+        updatePairRange(744);
+    </script>
+</body>
+
+</html>

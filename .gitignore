@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw CBDB database & downloaded archives (keep data/people.json)
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+data/latest/
+
+# Local env & editors
+.env
+.vscode/
+.idea/
