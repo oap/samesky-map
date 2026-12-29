@@ -1,5 +1,6 @@
 import argparse
 import json
+import re
 import sqlite3
 from pathlib import Path
 
@@ -212,7 +213,7 @@ def main():
         description="从 CBDB SQLite 导出 samesky-map 标准 JSON"
     )
     parser.add_argument("--db", default="cbdb.db", help="CBDB SQLite 数据库路径")
-    parser.add_argument("--out", default="data/people.json", help="输出 JSON 路径")
+    parser.add_argument("--out", default="docs/data/people.json", help="输出 JSON 路径")
     parser.add_argument("--limit", type=int, default=200, help="导出人数上限")
     args = parser.parse_args()
 
@@ -234,11 +235,14 @@ def main():
         if not timeline:
             continue
 
+        clean_name = re.sub(r"[（(][^）)]*[）)]", "", name).strip()
+        short_char = clean_name[-1] if clean_name else (name[-1] if name else "?")
+
         result.append(
             {
                 "id": f"cbdb_{pid}",
                 "name": name,
-                "short": name[-1] if name else "?",
+                "short": short_char,
                 "era": era,
                 "birth": birth,
                 "death": death,

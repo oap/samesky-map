@@ -411,7 +411,67 @@
             color: #fff;
         }
 
+        .visually-hidden {
+            position: absolute;
+            clip-path: inset(50%);
+            overflow: hidden;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            padding: 0;
+            border: 0;
+            white-space: nowrap;
+        }
+
+        button:focus-visible,
+        select:focus-visible,
+        input:focus-visible {
+            outline: 2px solid #2563eb;
+            outline-offset: 2px;
+        }
+
+        .filter-bar {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filter-bar select {
+            width: auto;
+            min-width: 124px;
+            font-size: 13px;
+            font-weight: 500;
+            padding: 5px 8px;
+        }
+
+        .filter-bar input[type="search"] {
+            flex: 1;
+            min-width: 0;
+            padding: 5px 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            font: inherit;
+            font-size: 13px;
+            color: #0f172a;
+        }
+
+        .filter-count {
+            font-size: 12px;
+            color: #64748b;
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
         @media (max-width: 600px) {
+            .filter-bar {
+                flex-wrap: wrap;
+            }
+
+            .filter-bar select {
+                min-width: 108px;
+            }
+
             .cards {
                 grid-template-columns: 1fr;
             }
@@ -431,22 +491,33 @@
     <div class="top-panel">
         <div class="presets">
             <span class="preset-label">经典同框：</span>
-            <button class="preset-btn active" data-a="libai" data-b="dufu" data-year="744">李白 × 杜甫</button>
-            <button class="preset-btn" data-a="linzexu" data-b="cixi" data-year="1840">林则徐 × 慈禧</button>
-            <button class="preset-btn" data-a="kangxi" data-b="newton" data-year="1687">康熙 × 牛顿</button>
-            <button class="preset-btn" data-a="liqingzhao" data-b="yuefei" data-year="1129">李清照 × 岳飞</button>
+            <button type="button" class="preset-btn active" data-a="cbdb_3767" data-b="cbdb_1762" data-year="1070">苏轼 × 王安石</button>
+            <button type="button" class="preset-btn" data-a="cbdb_32540" data-b="cbdb_32174" data-year="744">李白 × 王维</button>
+            <button type="button" class="preset-btn" data-a="cbdb_32227" data-b="cbdb_3332" data-year="819">白居易 × 韩愈</button>
+            <button type="button" class="preset-btn" data-a="cbdb_30359" data-b="cbdb_7055" data-year="1175">辛弃疾 × 吕祖谦</button>
         </div>
+        <search class="filter-bar">
+            <label for="eraFilter" class="visually-hidden">按朝代筛选</label>
+            <select id="eraFilter" name="era" disabled>
+                <option value="all">加载中...</option>
+            </select>
+            <label for="searchInput" class="visually-hidden">搜索历史人物</label>
+            <input id="searchInput" name="q" type="search" placeholder="搜索人物姓名或朝代..." autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" disabled />
+            <span class="filter-count" id="filterCount" role="status" aria-live="polite">加载数据中...</span>
+        </search>
         <div class="selectors">
             <div class="select-wrap">
                 <span class="dot dot-a"></span>
-                <select id="selectA"></select>
+                <label for="selectA" class="visually-hidden">人物 A</label>
+                <select id="selectA" name="personA" disabled></select>
             </div>
             <span class="vs-badge">VS</span>
             <div class="select-wrap">
                 <span class="dot dot-b"></span>
-                <select id="selectB"></select>
+                <label for="selectB" class="visually-hidden">人物 B</label>
+                <select id="selectB" name="personB" disabled></select>
             </div>
-            <button class="fit-btn" id="fitBtn" title="重新居中视野">居中</button>
+            <button type="button" class="fit-btn" id="fitBtn" title="重新居中视野">居中</button>
         </div>
     </div>
 
@@ -457,7 +528,7 @@
                 <span class="year-num" id="yearText">744 年</span>
                 <span class="distance-pill" id="distancePill">计算中...</span>
             </div>
-            <button class="play-btn" id="playBtn">▶ 播放时间</button>
+            <button type="button" class="play-btn" id="playBtn">▶ 播放时间</button>
         </div>
 
         <div class="slider-container">
@@ -480,105 +551,10 @@
     <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
     <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
     <script>
-        // 1. 内置 8 位历史人物时空轨迹数据
-        const PEOPLE = {
-            libai: {
-                id: "libai", name: "李白", short: "白", era: "唐", birth: 701, death: 762,
-                timeline: [
-                    { start: 701, end: 704, place: "碎叶城（今吉尔吉斯斯坦）", lat: 42.84, lng: 75.20, note: "出生于西域碎叶城" },
-                    { start: 705, end: 724, place: "绵阳（江油）", lat: 31.78, lng: 104.74, note: "少年在巴蜀读书习剑" },
-                    { start: 725, end: 726, place: "扬州", lat: 32.39, lng: 119.41, note: "仗剑去国，辞亲远游江南" },
-                    { start: 727, end: 741, place: "安陆（今湖北）", lat: 31.26, lng: 113.69, note: "酒隐安陆，娶妻并漫游各地" },
-                    { start: 742, end: 743, place: "长安（今西安）", lat: 34.26, lng: 108.94, note: "供奉翰林，得唐玄宗赏识" },
-                    { start: 744, end: 745, place: "洛阳", lat: 34.62, lng: 112.45, note: "赐金放还，在洛阳与杜甫初遇" },
-                    { start: 746, end: 755, place: "宣城（江南）", lat: 30.94, lng: 118.76, note: "漫游齐鲁吴越，写下大量名篇" },
-                    { start: 756, end: 757, place: "浔阳（今九江）", lat: 29.70, lng: 115.99, note: "入永王幕府，后因谋反罪下狱" },
-                    { start: 758, end: 759, place: "白帝城（今奉节）", lat: 31.04, lng: 109.57, note: "流放夜郎途中遇赦，写《早发白帝城》" },
-                    { start: 760, end: 762, place: "当涂（今安徽）", lat: 31.55, lng: 118.50, note: "晚年依附族叔李阳冰，病逝当涂" }
-                ]
-            },
-            dufu: {
-                id: "dufu", name: "杜甫", short: "甫", era: "唐", birth: 712, death: 770,
-                timeline: [
-                    { start: 712, end: 730, place: "巩县（今巩义）", lat: 34.75, lng: 112.97, note: "出生于河南巩县，少年居洛阳一带" },
-                    { start: 731, end: 735, place: "苏州（吴越）", lat: 31.30, lng: 120.58, note: "青年漫游吴越山水" },
-                    { start: 736, end: 740, place: "济南（齐赵）", lat: 36.65, lng: 117.12, note: "漫游齐赵，登泰山写《望岳》" },
-                    { start: 741, end: 745, place: "洛阳", lat: 34.62, lng: 112.45, note: "寓居洛阳，744年与偶像李白相遇" },
-                    { start: 746, end: 755, place: "长安（今西安）", lat: 34.26, lng: 108.94, note: "困守长安十年，亲历安史之乱爆发" },
-                    { start: 756, end: 758, place: "凤翔（今陕西）", lat: 34.52, lng: 107.40, note: "投奔唐肃宗，任左拾遗" },
-                    { start: 759, end: 765, place: "成都", lat: 30.66, lng: 104.06, note: "入蜀营建成都草堂，生活暂稳" },
-                    { start: 766, end: 767, place: "夔州（今奉节）", lat: 31.04, lng: 109.57, note: "寓居夔州，迎来诗歌创作最高峰" },
-                    { start: 768, end: 770, place: "岳阳（湘江）", lat: 29.36, lng: 113.13, note: "漂泊洞庭湘江，病逝于孤舟之上" }
-                ]
-            },
-            linzexu: {
-                id: "linzexu", name: "林则徐", short: "林", era: "清", birth: 1785, death: 1850,
-                timeline: [
-                    { start: 1785, end: 1810, place: "福州", lat: 26.07, lng: 119.30, note: "出生于福建侯官，勤学苦读" },
-                    { start: 1811, end: 1819, place: "北京", lat: 39.90, lng: 116.40, note: "中进士入翰林院，初入仕途" },
-                    { start: 1820, end: 1836, place: "苏州 / 南京", lat: 31.30, lng: 120.58, note: "历任江苏巡抚等职，兴修江南水利" },
-                    { start: 1837, end: 1838, place: "武昌（今武汉）", lat: 30.55, lng: 114.31, note: "任湖广总督，力行禁烟成效显著" },
-                    { start: 1839, end: 1840, place: "广州（虎门）", lat: 23.13, lng: 113.26, note: "虎门销烟；1840年鸦片战争爆发" },
-                    { start: 1841, end: 1845, place: "伊犁（今新疆）", lat: 44.05, lng: 80.87, note: "革职充军伊犁，兴修水利勘察边防" },
-                    { start: 1846, end: 1849, place: "昆明", lat: 25.04, lng: 102.71, note: "重新起用，任云贵总督" },
-                    { start: 1850, end: 1850, place: "普宁（潮州）", lat: 23.30, lng: 116.16, note: "带病奉命赴广西平乱，卒于途中" }
-                ]
-            },
-            cixi: {
-                id: "cixi", name: "慈禧", short: "慈", era: "清", birth: 1835, death: 1908,
-                timeline: [
-                    { start: 1835, end: 1851, place: "北京（劈柴胡同）", lat: 39.90, lng: 116.37, note: "出生于北京官宦之家，尚在童年少女时期" },
-                    { start: 1852, end: 1859, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "入宫封兰贵人，生皇长子载淳" },
-                    { start: 1860, end: 1861, place: "承德（热河行宫）", lat: 40.99, lng: 117.94, note: "避难热河，咸丰驾崩后发动辛酉政变" },
-                    { start: 1862, end: 1899, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "垂帘听政，执掌晚清最高权力" },
-                    { start: 1900, end: 1901, place: "西安", lat: 34.26, lng: 108.94, note: "八国联军攻入北京，携光绪西逃西安" },
-                    { start: 1902, end: 1908, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "回銮推行清末新政，1908年病逝" }
-                ]
-            },
-            kangxi: {
-                id: "kangxi", name: "康熙", short: "康", era: "清", birth: 1654, death: 1722,
-                timeline: [
-                    { start: 1654, end: 1660, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "出生于景仁宫，幼年经历天花" },
-                    { start: 1661, end: 1680, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "8岁登基，智擒鳌拜、平定三藩" },
-                    { start: 1681, end: 1689, place: "北京（紫禁城）", lat: 39.92, lng: 116.39, note: "收复台湾、首次南巡、签《尼布楚条约》" },
-                    { start: 1690, end: 1697, place: "乌兰布通（漠北）", lat: 42.54, lng: 117.16, note: "三征噶尔丹，御驾亲征草原" },
-                    { start: 1698, end: 1722, place: "北京（畅春园）", lat: 39.99, lng: 116.30, note: "盛世治河与晚年九子夺嫡，逝于畅春园" }
-                ]
-            },
-            newton: {
-                id: "newton", name: "艾萨克·牛顿", short: "牛", era: "英格兰", birth: 1643, death: 1727,
-                timeline: [
-                    { start: 1643, end: 1660, place: "伍尔索普（英格兰）", lat: 52.81, lng: -0.63, note: "出生于林肯郡乡下，痴迷机械模型" },
-                    { start: 1661, end: 1664, place: "剑桥", lat: 52.20, lng: 0.12, note: "进入剑桥大学三一学院求学" },
-                    { start: 1665, end: 1666, place: "伍尔索普（英格兰）", lat: 52.81, lng: -0.63, note: "躲避伦敦大瘟疫，迎来“奇迹年”" },
-                    { start: 1667, end: 1695, place: "剑桥", lat: 52.20, lng: 0.12, note: "任剑桥教授，1687年出版《自然哲学的数学原理》" },
-                    { start: 1696, end: 1727, place: "伦敦", lat: 51.51, lng: -0.13, note: "任皇家铸币厂厂长与皇家学会会长，逝于伦敦" }
-                ]
-            },
-            liqingzhao: {
-                id: "liqingzhao", name: "李清照", short: "照", era: "宋", birth: 1084, death: 1155,
-                timeline: [
-                    { start: 1084, end: 1100, place: "济南（章丘）", lat: 36.67, lng: 116.98, note: "出生于济南，少女时期才名远播" },
-                    { start: 1101, end: 1107, place: "开封（汴京）", lat: 34.79, lng: 114.31, note: "嫁给赵明诚，居于北宋京师" },
-                    { start: 1108, end: 1126, place: "青州（今山东）", lat: 36.68, lng: 118.48, note: "屏居青州，与丈夫共著《金石录》" },
-                    { start: 1127, end: 1129, place: "建康（今南京）", lat: 32.06, lng: 118.79, note: "靖康之变后南渡，1129年赵明诚病逝" },
-                    { start: 1130, end: 1133, place: "温州 / 越州", lat: 28.00, lng: 120.67, note: "躲避金兵，携残余文物辗转浙东" },
-                    { start: 1134, end: 1155, place: "临安（今杭州）", lat: 30.25, lng: 120.17, note: "晚年定居临安，期间曾避乱金华" }
-                ]
-            },
-            yuefei: {
-                id: "yuefei", name: "岳飞", short: "岳", era: "宋", birth: 1103, death: 1142,
-                timeline: [
-                    { start: 1103, end: 1121, place: "汤阴（今河南）", lat: 35.92, lng: 114.36, note: "出生于相州汤阴，刻苦习武读书" },
-                    { start: 1122, end: 1126, place: "开封（汴京）", lat: 34.79, lng: 114.31, note: "从军抗金，亲历靖康之变前夕" },
-                    { start: 1127, end: 1130, place: "建康（今南京）", lat: 32.06, lng: 118.79, note: "转战江南，率军收复建康" },
-                    { start: 1131, end: 1133, place: "赣州（江西）", lat: 25.83, lng: 114.93, note: "平定江南动乱，军纪严明" },
-                    { start: 1134, end: 1139, place: "鄂州（今武汉）", lat: 30.55, lng: 114.31, note: "驻节鄂州，收复襄阳六郡，打造岳家军" },
-                    { start: 1140, end: 1140, place: "郾城（今河南）", lat: 33.59, lng: 114.00, note: "北伐大捷直逼汴京，被十二道金牌召回" },
-                    { start: 1141, end: 1142, place: "临安（今杭州）", lat: 30.25, lng: 120.17, note: "被解除兵权，1142年遇害于风波亭" }
-                ]
-            }
-        };
+        // 1. 动态加载 ./data/people.json（CBDB 200 位历史人物时空轨迹数据）
+        const DEFAULT_PAIR = { a: "cbdb_3767", b: "cbdb_1762", year: 1070 };
+        let PEOPLE_BY_ID = Object.create(null);
+        let PEOPLE_LIST = [];
 
         // 2. 初始化 Leaflet 地图（默认使用 OpenFreeMap 矢量底图：中文优先、英语兜底，支持一键切换中/英/双语）
         const map = L.map("map", { zoomControl: false, minZoom: 2 }).setView([34, 110], 5);
@@ -662,7 +638,7 @@
         }
 
         function localizeStyle(rawStyle, lang) {
-            const style = JSON.parse(JSON.stringify(rawStyle));
+            const style = structuredClone(rawStyle);
             const expr = buildTextField(lang);
             for (const layer of style.layers || []) {
                 if (isNameLabelLayer(layer)) {
@@ -764,6 +740,9 @@
         let playTimer = null;
 
         // DOM 元素
+        const eraFilter = document.getElementById("eraFilter");
+        const searchInput = document.getElementById("searchInput");
+        const filterCount = document.getElementById("filterCount");
         const selectA = document.getElementById("selectA");
         const selectB = document.getElementById("selectB");
         const yearSlider = document.getElementById("yearSlider");
@@ -778,13 +757,106 @@
         const playBtn = document.getElementById("playBtn");
         const fitBtn = document.getElementById("fitBtn");
 
-        // 填充下拉框
-        Object.values(PEOPLE).forEach(p => {
-            const optA = new Option(`${p.name} (${p.birth}–${p.death})`, p.id);
-            const optB = new Option(`${p.name} (${p.birth}–${p.death})`, p.id);
-            selectA.add(optA);
-            selectB.add(optB);
-        });
+        // 工具函数：HTML 转义（用于 Leaflet divIcon 字符串模板）
+        function escapeHtml(value) {
+            return String(value ?? "").replace(/[&<>"']/g, ch => ({
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#39;"
+            }[ch]));
+        }
+
+        // 工具函数：提取头像单字（去除括号内庙号/谥号并兼容扩展汉字代理对）
+        function getAvatarShort(person) {
+            const clean = String(person?.name ?? "").replace(/[（(][^）)]*[）)]/g, "").trim();
+            if (clean) {
+                return Array.from(clean).pop();
+            }
+            const fallback = Array.from(String(person?.short ?? person?.name ?? "?"));
+            return fallback.pop() || "?";
+        }
+
+        // 工具函数：安全分组（使用 Object.groupBy 返回的 null 原型对象）
+        function groupByKey(items, keyFn) {
+            return Object.groupBy(items, keyFn);
+        }
+
+        // 填充人物下拉框（支持按朝代分组，并保留当前已选人物）
+        function populatePersonSelect(selectEl, filteredList, selectedId, selectedEra) {
+            const frag = document.createDocumentFragment();
+            const hasSelected = Boolean(selectedId && PEOPLE_BY_ID[selectedId]);
+            const inFiltered = filteredList.some(p => p.id === selectedId);
+
+            if (hasSelected && !inFiltered) {
+                const keepGroup = document.createElement("optgroup");
+                keepGroup.label = "当前已选";
+                const p = PEOPLE_BY_ID[selectedId];
+                keepGroup.append(new Option(`[${p.era}] ${p.name} (${p.birth}–${p.death})`, p.id));
+                frag.append(keepGroup);
+            }
+
+            if (filteredList.length === 0) {
+                if (!hasSelected) {
+                    const emptyOpt = new Option("无匹配人物", "");
+                    emptyOpt.disabled = true;
+                    frag.append(emptyOpt);
+                }
+            } else if (selectedEra === "all") {
+                const grouped = groupByKey(filteredList, p => p.era || "未知");
+                const sortedEras = Object.entries(grouped).toSorted(
+                    (a, b) => a[1][0].birth - b[1][0].birth || a[0].localeCompare(b[0], "zh-CN")
+                );
+                for (const [era, items] of sortedEras) {
+                    const group = document.createElement("optgroup");
+                    group.label = `${era} (${items.length})`;
+                    for (const p of items) {
+                        group.append(new Option(`${p.name} (${p.birth}–${p.death})`, p.id));
+                    }
+                    frag.append(group);
+                }
+            } else {
+                for (const p of filteredList) {
+                    frag.append(new Option(`[${p.era}] ${p.name} (${p.birth}–${p.death})`, p.id));
+                }
+            }
+
+            selectEl.replaceChildren(frag);
+            if (hasSelected) {
+                selectEl.value = selectedId;
+            }
+        }
+
+        // 应用朝代与关键词筛选
+        function applyFilters() {
+            const selectedEra = eraFilter.value;
+            const query = searchInput.value.trim().toLowerCase();
+            const filtered = PEOPLE_LIST.filter(p => {
+                if (selectedEra !== "all" && p.era !== selectedEra) {
+                    return false;
+                }
+                if (!query) {
+                    return true;
+                }
+                return (
+                    p.name.toLowerCase().includes(query) ||
+                    p.era.toLowerCase().includes(query) ||
+                    String(p.birth).includes(query) ||
+                    String(p.death).includes(query)
+                );
+            });
+
+            filterCount.textContent = `${filtered.length} / ${PEOPLE_LIST.length} 人`;
+            populatePersonSelect(selectA, filtered, selectA.value, selectedEra);
+            populatePersonSelect(selectB, filtered, selectB.value, selectedEra);
+        }
+
+        function syncActivePreset(idA, idB) {
+            document.querySelectorAll(".preset-btn").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.a === idA && btn.dataset.b === idB);
+            });
+        }
 
         // 工具函数：获取某人在某年的状态
         function getStatusAtYear(person, year) {
@@ -835,35 +907,61 @@
 
         // 创建自定义 Marker 图标
         function createIcon(person, status, typeClass) {
+            const shortChar = escapeHtml(getAvatarShort(person));
+            const nameText = escapeHtml(person.name);
+            const ageText = escapeHtml(status.ageText);
             return L.divIcon({
                 className: "",
                 html: `
           <div class="person-marker">
-            <div class="avatar-circle ${typeClass} ${status.alive ? "" : "avatar-inactive"}">${person.short}</div>
-            <div class="marker-tag">${person.name} · ${status.ageText}</div>
+            <div class="avatar-circle ${typeClass} ${status.alive ? "" : "avatar-inactive"}">${shortChar}</div>
+            <div class="marker-tag">${nameText} · ${ageText}</div>
           </div>
         `,
                 iconSize: [0, 0]
             });
         }
 
-        // 更新底部卡片 HTML
+        // 更新底部卡片（使用 DOM API + replaceChildren，避免 innerHTML）
         function renderCard(el, person, status) {
             el.classList.toggle("inactive", !status.alive);
-            el.innerHTML = `
-        <div class="card-top">
-          <span class="card-name">${person.name} <small style="font-weight:400;color:#64748b;">(${person.era})</small></span>
-          <span class="card-age ${status.alive ? "alive" : ""}">${status.ageText}</span>
-        </div>
-        <div class="card-place">📍 ${status.place}</div>
-        <div class="card-note">${status.note}</div>
-      `;
+
+            const topEl = document.createElement("div");
+            topEl.className = "card-top";
+
+            const nameEl = document.createElement("span");
+            nameEl.className = "card-name";
+            nameEl.textContent = `${person.name} `;
+
+            const eraEl = document.createElement("small");
+            eraEl.style.fontWeight = "400";
+            eraEl.style.color = "#64748b";
+            eraEl.textContent = `(${person.era})`;
+            nameEl.append(eraEl);
+
+            const ageEl = document.createElement("span");
+            ageEl.className = `card-age${status.alive ? " alive" : ""}`;
+            ageEl.textContent = status.ageText;
+
+            topEl.append(nameEl, ageEl);
+
+            const placeEl = document.createElement("div");
+            placeEl.className = "card-place";
+            placeEl.textContent = `📍 ${status.place}`;
+
+            const noteEl = document.createElement("div");
+            noteEl.className = "card-note";
+            noteEl.textContent = status.note;
+
+            el.replaceChildren(topEl, placeEl, noteEl);
         }
 
         // 核心渲染函数
         function render(year, shouldFitBounds = false) {
-            const pA = PEOPLE[selectA.value];
-            const pB = PEOPLE[selectB.value];
+            const pA = PEOPLE_BY_ID[selectA.value];
+            const pB = PEOPLE_BY_ID[selectB.value];
+            if (!pA || !pB) return;
+
             const sA = getStatusAtYear(pA, year);
             const sB = getStatusAtYear(pB, year);
 
@@ -926,20 +1024,23 @@
 
         // 自动调整地图视野覆盖两人所有轨迹点
         function fitCurrentPair() {
-            const pA = PEOPLE[selectA.value];
-            const pB = PEOPLE[selectB.value];
+            const pA = PEOPLE_BY_ID[selectA.value];
+            const pB = PEOPLE_BY_ID[selectB.value];
+            if (!pA || !pB) return;
+
             const coords = [
                 ...pA.timeline.map(t => [t.lat, t.lng]),
                 ...pB.timeline.map(t => [t.lat, t.lng])
             ];
-            map.fitBounds(coords, { paddingTopLeft: [60, 140], paddingBottomRight: [60, 230], maxZoom: 7 });
+            map.fitBounds(coords, { paddingTopLeft: [60, 175], paddingBottomRight: [60, 230], maxZoom: 7 });
         }
 
         // 切换人物时更新时间轴范围与交集高亮
         function updatePairRange(targetYear = null) {
             stopPlay();
-            const pA = PEOPLE[selectA.value];
-            const pB = PEOPLE[selectB.value];
+            const pA = PEOPLE_BY_ID[selectA.value];
+            const pB = PEOPLE_BY_ID[selectB.value];
+            if (!pA || !pB) return;
 
             const minY = Math.min(pA.birth, pB.birth);
             const maxY = Math.max(pA.death, pB.death);
@@ -983,6 +1084,7 @@
         }
 
         playBtn.addEventListener("click", () => {
+            if (!PEOPLE_BY_ID[selectA.value] || !PEOPLE_BY_ID[selectB.value]) return;
             if (playTimer) {
                 stopPlay();
             } else {
@@ -999,18 +1101,22 @@
         });
 
         // 事件绑定
+        eraFilter.addEventListener("change", applyFilters);
+        searchInput.addEventListener("input", applyFilters);
+
         yearSlider.addEventListener("input", e => {
+            if (!PEOPLE_BY_ID[selectA.value] || !PEOPLE_BY_ID[selectB.value]) return;
             stopPlay();
             render(parseInt(e.target.value, 10), false);
         });
 
         selectA.addEventListener("change", () => {
-            document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+            syncActivePreset(selectA.value, selectB.value);
             updatePairRange();
         });
 
         selectB.addEventListener("change", () => {
-            document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+            syncActivePreset(selectA.value, selectB.value);
             updatePairRange();
         });
 
@@ -1018,18 +1124,103 @@
 
         document.querySelectorAll(".preset-btn").forEach(btn => {
             btn.addEventListener("click", () => {
-                document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
-                btn.classList.add("active");
-                selectA.value = btn.dataset.a;
-                selectB.value = btn.dataset.b;
+                const idA = btn.dataset.a;
+                const idB = btn.dataset.b;
+                if (!PEOPLE_BY_ID[idA] || !PEOPLE_BY_ID[idB]) return;
+                eraFilter.value = "all";
+                searchInput.value = "";
+                applyFilters();
+                selectA.value = idA;
+                selectB.value = idB;
+                syncActivePreset(idA, idB);
                 updatePairRange(parseInt(btn.dataset.year, 10));
             });
         });
 
-        // 默认启动：李白 × 杜甫（744年洛阳相遇）
-        selectA.value = "libai";
-        selectB.value = "dufu";
-        updatePairRange(744);
+        // 加载 ./data/people.json 并初始化页面
+        async function initPeople() {
+            try {
+                const res = await fetch("./data/people.json", {
+                    signal: AbortSignal.timeout(15000)
+                });
+                if (!res.ok) {
+                    throw new Error(`HTTP ${res.status}`);
+                }
+                const rawList = await res.json();
+                if (!Array.isArray(rawList) || rawList.length === 0) {
+                    throw new Error("people.json 数据为空");
+                }
+
+                PEOPLE_LIST = rawList
+                    .filter(p => p && p.id && p.name && Array.isArray(p.timeline) && p.timeline.length > 0)
+                    .toSorted((a, b) => a.birth - b.birth || a.name.localeCompare(b.name, "zh-CN"));
+
+                PEOPLE_BY_ID = Object.create(null);
+                for (const p of PEOPLE_LIST) {
+                    PEOPLE_BY_ID[p.id] = p;
+                }
+
+                // 生成按时间顺序排列的朝代筛选选项
+                const byEra = groupByKey(PEOPLE_LIST, p => p.era || "未知");
+                const eraOptions = [new Option(`全部朝代 (${PEOPLE_LIST.length})`, "all")];
+                const sortedEras = Object.entries(byEra).toSorted(
+                    (a, b) => a[1][0].birth - b[1][0].birth || a[0].localeCompare(b[0], "zh-CN")
+                );
+                for (const [era, items] of sortedEras) {
+                    eraOptions.push(new Option(`${era} (${items.length})`, era));
+                }
+                eraFilter.replaceChildren(...eraOptions);
+                eraFilter.value = "all";
+
+                eraFilter.disabled = false;
+                searchInput.disabled = false;
+                selectA.disabled = false;
+                selectB.disabled = false;
+
+                // 读取 URL 参数 (?a=...&b=...&y=...)，否则使用默认预设组合
+                const params = new URLSearchParams(window.location.search);
+                const paramA = params.get("a");
+                const paramB = params.get("b");
+                const paramY = params.get("y");
+
+                const fallbackA = PEOPLE_LIST[0]?.id;
+                const fallbackB = PEOPLE_LIST[1]?.id ?? fallbackA;
+                const initialA = paramA && PEOPLE_BY_ID[paramA]
+                    ? paramA
+                    : (PEOPLE_BY_ID[DEFAULT_PAIR.a] ? DEFAULT_PAIR.a : fallbackA);
+                const initialB = paramB && PEOPLE_BY_ID[paramB]
+                    ? paramB
+                    : (PEOPLE_BY_ID[DEFAULT_PAIR.b] ? DEFAULT_PAIR.b : fallbackB);
+
+                let initialYear = null;
+                if (paramY !== null && /^-?\d+$/.test(paramY)) {
+                    initialYear = parseInt(paramY, 10);
+                } else if (initialA === DEFAULT_PAIR.a && initialB === DEFAULT_PAIR.b) {
+                    initialYear = DEFAULT_PAIR.year;
+                }
+
+                applyFilters();
+                selectA.value = initialA;
+                selectB.value = initialB;
+                syncActivePreset(initialA, initialB);
+                updatePairRange(initialYear);
+            } catch (err) {
+                console.error("加载 ./data/people.json 失败：", err);
+                const errMsg = "加载 ./data/people.json 失败，请通过本地 HTTP 服务访问，例如 python3 -m http.server 8000 -d docs";
+                filterCount.textContent = "加载失败";
+                distancePill.textContent = "数据未加载";
+                const errTitle = document.createElement("div");
+                errTitle.className = "card-place";
+                errTitle.textContent = "人物数据加载失败";
+                const errNote = document.createElement("div");
+                errNote.className = "card-note";
+                errNote.textContent = errMsg;
+                cardA.replaceChildren(errTitle, errNote);
+                cardB.replaceChildren();
+            }
+        }
+
+        initPeople();
     </script>
 </body>
 

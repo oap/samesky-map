@@ -43,7 +43,7 @@ python3 -m http.server 8000 -d docs
 如需从本地 CBDB SQLite 数据库重新导出人物数据（可选，依赖 `opencc-python-reimplemented` 做繁转简）：
 
 ```bash
-.venv/bin/python scripts/export_cbdb.py --db cbdb.db --out data/people.json --limit 200
+.venv/bin/python scripts/export_cbdb.py --db cbdb.db --out docs/data/people.json --limit 200
 ```
 
 ---
@@ -53,9 +53,9 @@ python3 -m http.server 8000 -d docs
 ```text
 samesky-map/
 ├── docs/
-│   └── index.html          # 前端主页面（Leaflet + OpenFreeMap 矢量底图，支持 GitHub Pages）
-├── data/
-│   └── people.json         # CBDB 导出的历史人物时空轨迹数据（默认前 200 人）
+│   ├── index.html          # 前端主页面（Leaflet + OpenFreeMap 矢量底图，支持 GitHub Pages）
+│   └── data/
+│       └── people.json     # CBDB 导出的历史人物时空轨迹数据（默认前 200 人）
 ├── scripts/
 │   └── export_cbdb.py      # 从本地 CBDB SQLite 清洗并导出标准 JSON 的脚本
 ├── .gitignore              # 忽略本地数据库、压缩包、虚拟环境与系统文件
