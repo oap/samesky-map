@@ -44,7 +44,7 @@
             flex-direction: column;
             gap: 10px;
             max-width: 94vw;
-            width: 680px;
+            width: 760px;
         }
 
         .presets {
@@ -438,7 +438,8 @@
 
         .filter-bar select {
             width: auto;
-            min-width: 124px;
+            min-width: 112px;
+            max-width: 160px;
             font-size: 13px;
             font-weight: 500;
             padding: 5px 8px;
@@ -463,6 +464,269 @@
             font-variant-numeric: tabular-nums;
         }
 
+        .top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .mode-switch {
+            display: inline-flex;
+            background: #f1f5f9;
+            padding: 3px;
+            border-radius: 999px;
+            gap: 2px;
+            flex-shrink: 0;
+        }
+
+        .mode-btn {
+            border: none;
+            background: transparent;
+            color: #475569;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .mode-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .mode-btn.active {
+            background: #0f172a;
+            color: #fff;
+        }
+
+        .toggle-btn {
+            padding: 6px 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            font-size: 12px;
+            color: #475569;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .toggle-btn:hover {
+            background: #f1f5f9;
+        }
+
+        .toggle-btn.active {
+            background: #0f172a;
+            color: #fff;
+            border-color: #0f172a;
+        }
+
+        .is-hidden {
+            display: none !important;
+        }
+
+        .cards.single-mode {
+            grid-template-columns: 1fr;
+        }
+
+        .journey-stops {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding-bottom: 2px;
+            scrollbar-width: thin;
+        }
+
+        .stop-chip {
+            flex-shrink: 0;
+            border: 1px solid #e2e8f0;
+            background: #f8fafc;
+            color: #475569;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .stop-chip:hover {
+            background: #e2e8f0;
+        }
+
+        .stop-chip.visited {
+            border-color: #fecdd3;
+            background: #fff1f2;
+            color: #9f1239;
+        }
+
+        .stop-chip.active {
+            background: #e11d48;
+            border-color: #e11d48;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .stop-tooltip {
+            background: rgba(15, 23, 42, 0.92);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 12px;
+            line-height: 1.45;
+            padding: 6px 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+        }
+
+        .stop-tooltip::before {
+            border-top-color: rgba(15, 23, 42, 0.92);
+        }
+
+        .picker {
+            position: relative;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .picker-input {
+            width: 100%;
+            padding: 6px 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            font: inherit;
+            font-size: 13px;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .picker-input::placeholder {
+            font-weight: 400;
+            color: #94a3b8;
+        }
+
+        .picker-menu {
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            right: 0;
+            min-width: 240px;
+            max-height: 280px;
+            overflow-y: auto;
+            list-style: none;
+            background: rgba(255, 255, 255, 0.98);
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+            padding: 4px;
+            z-index: 1200;
+        }
+
+        .picker-meta {
+            padding: 5px 8px;
+            font-size: 11px;
+            color: #64748b;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .picker-option {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 7px 9px;
+            border-radius: 7px;
+            font-size: 13px;
+            color: #0f172a;
+            cursor: pointer;
+        }
+
+        .picker-option:hover,
+        .picker-option.highlighted {
+            background: #eff6ff;
+        }
+
+        .picker-option.selected {
+            background: #f1f5f9;
+            font-weight: 700;
+        }
+
+        .picker-opt-main {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .picker-opt-sub {
+            font-size: 11px;
+            color: #64748b;
+            font-weight: 400;
+            margin-left: 4px;
+        }
+
+        .picker-opt-tags {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+
+        .stop-badge {
+            font-size: 11px;
+            padding: 1px 6px;
+            border-radius: 999px;
+            background: #f1f5f9;
+            color: #475569;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .overlap-badge {
+            font-size: 11px;
+            font-weight: 600;
+            padding: 1px 6px;
+            border-radius: 999px;
+            background: #dcfce7;
+            color: #166534;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .overlap-check {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 12px;
+            color: #334155;
+            white-space: nowrap;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .overlap-check input {
+            accent-color: #059669;
+            cursor: pointer;
+        }
+
+        .discover-btn {
+            border: 1px solid #fcd34d;
+            background: #fffbeb;
+            color: #b45309;
+            padding: 5px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .discover-btn:hover {
+            background: #fef3c7;
+        }
+
         @media (max-width: 600px) {
             .filter-bar {
                 flex-wrap: wrap;
@@ -470,6 +734,14 @@
 
             .filter-bar select {
                 min-width: 108px;
+            }
+
+            .selectors {
+                flex-wrap: wrap;
+            }
+
+            .select-wrap {
+                min-width: 140px;
             }
 
             .cards {
@@ -489,34 +761,54 @@
 
     <!-- 顶部选人面板 -->
     <div class="top-panel">
-        <div class="presets">
-            <span class="preset-label">经典同框：</span>
-            <button type="button" class="preset-btn active" data-a="cbdb_3767" data-b="cbdb_1762" data-year="1070">苏轼 × 王安石</button>
-            <button type="button" class="preset-btn" data-a="cbdb_32540" data-b="cbdb_32174" data-year="744">李白 × 王维</button>
-            <button type="button" class="preset-btn" data-a="cbdb_32227" data-b="cbdb_3332" data-year="819">白居易 × 韩愈</button>
-            <button type="button" class="preset-btn" data-a="cbdb_30359" data-b="cbdb_7055" data-year="1175">辛弃疾 × 吕祖谦</button>
+        <div class="top-row">
+            <div class="presets">
+                <span class="preset-label">经典同框：</span>
+                <button type="button" class="preset-btn active" data-a="cbdb_32540" data-b="cbdb_3915" data-year="744">李白 × 杜甫</button>
+                <button type="button" class="preset-btn" data-a="cbdb_30374" data-b="wd_Q762" data-year="1506">王守仁 × 达·芬奇</button>
+                <button type="button" class="preset-btn" data-a="cbdb_54819" data-b="wd_Q9061" data-year="1840">林则徐 × 马克思</button>
+                <button type="button" class="preset-btn" data-a="cbdb_19713" data-b="cbdb_8175" data-year="1129">李清照 × 岳飞</button>
+            </div>
+            <div class="mode-switch" role="group" aria-label="显示模式">
+                <button type="button" class="mode-btn active" data-mode="dual" aria-pressed="true">双人同框</button>
+                <button type="button" class="mode-btn" data-mode="single" aria-pressed="false">单人轨迹</button>
+            </div>
         </div>
         <search class="filter-bar">
-            <label for="eraFilter" class="visually-hidden">按朝代筛选</label>
+            <label for="sourceFilter" class="visually-hidden">按数据来源筛选</label>
+            <select id="sourceFilter" name="source" disabled>
+                <option value="all">加载中...</option>
+            </select>
+            <label for="eraFilter" class="visually-hidden">按朝代或地区筛选</label>
             <select id="eraFilter" name="era" disabled>
                 <option value="all">加载中...</option>
             </select>
-            <label for="searchInput" class="visually-hidden">搜索历史人物</label>
-            <input id="searchInput" name="q" type="search" placeholder="搜索人物姓名或朝代..." autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" disabled />
+            <label class="overlap-check" id="overlapCheckWrap">
+                <input type="checkbox" id="overlapOnly" disabled />
+                仅看与 A 同世
+            </label>
             <span class="filter-count" id="filterCount" role="status" aria-live="polite">加载数据中...</span>
+            <button type="button" class="discover-btn" id="discoverBtn" title="随机发现中外或同城“啊哈”同框组合" disabled>🎲 发现同框</button>
         </search>
         <div class="selectors">
             <div class="select-wrap">
                 <span class="dot dot-a"></span>
-                <label for="selectA" class="visually-hidden">人物 A</label>
-                <select id="selectA" name="personA" disabled></select>
+                <div class="picker" id="pickerA">
+                    <label for="inputA" class="visually-hidden">搜索并选择人物 A</label>
+                    <input id="inputA" class="picker-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="listboxA" placeholder="搜索人物 A（姓名/朝代/地名/年份）..." autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" disabled />
+                    <ul id="listboxA" class="picker-menu is-hidden" role="listbox" aria-label="人物 A 候选列表"></ul>
+                </div>
             </div>
-            <span class="vs-badge">VS</span>
-            <div class="select-wrap">
+            <span class="vs-badge" id="vsBadge">VS</span>
+            <div class="select-wrap" id="selectBWrap">
                 <span class="dot dot-b"></span>
-                <label for="selectB" class="visually-hidden">人物 B</label>
-                <select id="selectB" name="personB" disabled></select>
+                <div class="picker" id="pickerB">
+                    <label for="inputB" class="visually-hidden">搜索并选择人物 B</label>
+                    <input id="inputB" class="picker-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="listboxB" placeholder="搜索人物 B（姓名/朝代/地名/年份）..." autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" disabled />
+                    <ul id="listboxB" class="picker-menu is-hidden" role="listbox" aria-label="人物 B 候选列表"></ul>
+                </div>
             </div>
+            <button type="button" class="toggle-btn" id="trailBtn" aria-pressed="false" title="在双人模式下显示一生迁徙轨迹线">轨迹</button>
             <button type="button" class="fit-btn" id="fitBtn" title="重新居中视野">居中</button>
         </div>
     </div>
@@ -541,20 +833,26 @@
             </div>
         </div>
 
-        <div class="cards">
+        <div class="cards" id="cardsWrap">
             <div class="card card-a" id="cardA"></div>
             <div class="card card-b" id="cardB"></div>
         </div>
+        <div class="journey-stops is-hidden" id="journeyStops" aria-label="生平足迹节点"></div>
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
     <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
     <script>
-        // 1. 动态加载 ./data/people.json（CBDB 200 位历史人物时空轨迹数据）
-        const DEFAULT_PAIR = { a: "cbdb_3767", b: "cbdb_1762", year: 1070 };
+        // 1. 并行加载 ./data/people.json（CBDB 精选轨迹）与 ./data/world_people.json（Wikidata 离线 ETL）
+        const DEFAULT_PAIR = { a: "cbdb_32540", b: "cbdb_3915", year: 744 };
+        const MAX_DROPDOWN_ITEMS = 60;
         let PEOPLE_BY_ID = Object.create(null);
         let PEOPLE_LIST = [];
+        let CHINA_DISCOVERY_POOL = [];
+        let WORLD_DISCOVERY_POOL = [];
+        let selectedIdA = "";
+        let selectedIdB = "";
 
         // 2. 初始化 Leaflet 地图（默认使用 OpenFreeMap 矢量底图：中文优先、英语兜底，支持一键切换中/英/双语）
         const map = L.map("map", { zoomControl: false, minZoom: 2 }).setView([34, 110], 5);
@@ -732,7 +1030,10 @@
             esriTopoLayer.addTo(map);
         }
 
-        // 地图图层状态
+        // 地图图层与视图模式状态
+        const trajectoryLayer = L.layerGroup().addTo(map);
+        let viewMode = "dual";
+        let showDualTrail = false;
         let markerA = null;
         let markerB = null;
         let connectLine = null;
@@ -740,11 +1041,23 @@
         let playTimer = null;
 
         // DOM 元素
+        const sourceFilter = document.getElementById("sourceFilter");
         const eraFilter = document.getElementById("eraFilter");
-        const searchInput = document.getElementById("searchInput");
+        const overlapCheckWrap = document.getElementById("overlapCheckWrap");
+        const overlapOnly = document.getElementById("overlapOnly");
+        const discoverBtn = document.getElementById("discoverBtn");
         const filterCount = document.getElementById("filterCount");
-        const selectA = document.getElementById("selectA");
-        const selectB = document.getElementById("selectB");
+        const inputA = document.getElementById("inputA");
+        const inputB = document.getElementById("inputB");
+        const listboxA = document.getElementById("listboxA");
+        const listboxB = document.getElementById("listboxB");
+        const pickerAWrap = document.getElementById("pickerA");
+        const pickerBWrap = document.getElementById("pickerB");
+        const vsBadge = document.getElementById("vsBadge");
+        const selectBWrap = document.getElementById("selectBWrap");
+        const trailBtn = document.getElementById("trailBtn");
+        const cardsWrap = document.getElementById("cardsWrap");
+        const journeyStops = document.getElementById("journeyStops");
         const yearSlider = document.getElementById("yearSlider");
         const yearText = document.getElementById("yearText");
         const distancePill = document.getElementById("distancePill");
@@ -757,6 +1070,19 @@
         const playBtn = document.getElementById("playBtn");
         const fitBtn = document.getElementById("fitBtn");
 
+        // 工具函数：年份格式化（支持公元前负数年份）
+        function formatYear(year) {
+            return year < 0 ? `公元前 ${Math.abs(year)} 年` : `${year} 年`;
+        }
+
+        function formatYearShort(year) {
+            return year < 0 ? `前${Math.abs(year)}` : `${year}`;
+        }
+
+        function normalizeName(name) {
+            return String(name ?? "").replace(/[（(][^）)]*[）)]/g, "").trim();
+        }
+
         // 工具函数：HTML 转义（用于 Leaflet divIcon 字符串模板）
         function escapeHtml(value) {
             return String(value ?? "").replace(/[&<>"']/g, ch => ({
@@ -768,14 +1094,20 @@
             }[ch]));
         }
 
-        // 工具函数：提取头像单字（去除括号内庙号/谥号并兼容扩展汉字代理对）
+        // 工具函数：提取头像单字（优先使用合法 short，否则清洗姓名并兼容扩展汉字代理对）
         function getAvatarShort(person) {
-            const clean = String(person?.name ?? "").replace(/[（(][^）)]*[）)]/g, "").trim();
+            const rawShort = String(person?.short ?? "").trim();
+            if (rawShort) {
+                const firstChar = Array.from(rawShort)[0];
+                if (firstChar && !/[)）?？\s]/.test(firstChar)) {
+                    return firstChar;
+                }
+            }
+            const clean = normalizeName(person?.name);
             if (clean) {
                 return Array.from(clean).pop();
             }
-            const fallback = Array.from(String(person?.short ?? person?.name ?? "?"));
-            return fallback.pop() || "?";
+            return "?";
         }
 
         // 工具函数：安全分组（使用 Object.groupBy 返回的 null 原型对象）
@@ -783,79 +1115,377 @@
             return Object.groupBy(items, keyFn);
         }
 
-        // 填充人物下拉框（支持按朝代分组，并保留当前已选人物）
-        function populatePersonSelect(selectEl, filteredList, selectedId, selectedEra) {
-            const frag = document.createDocumentFragment();
-            const hasSelected = Boolean(selectedId && PEOPLE_BY_ID[selectedId]);
-            const inFiltered = filteredList.some(p => p.id === selectedId);
+        function formatPickerDisplay(p) {
+            if (!p) return "";
+            return `${p.name} · ${p.era} (${formatYearShort(p.birth)}–${formatYearShort(p.death)})`;
+        }
 
-            if (hasSelected && !inFiltered) {
-                const keepGroup = document.createElement("optgroup");
-                keepGroup.label = "当前已选";
-                const p = PEOPLE_BY_ID[selectedId];
-                keepGroup.append(new Option(`[${p.era}] ${p.name} (${p.birth}–${p.death})`, p.id));
-                frag.append(keepGroup);
+        function getOverlapYears(pA, pB) {
+            if (!pA || !pB) return 0;
+            const start = Math.max(pA.birth, pB.birth);
+            const end = Math.min(pA.death, pB.death);
+            return start <= end ? (end - start + 1) : 0;
+        }
+
+        function getSourceScopedList() {
+            const src = sourceFilter.value;
+            if (src === "all") return PEOPLE_LIST;
+            return PEOPLE_LIST.filter(p => p.source === src);
+        }
+
+        function rebuildEraFilter() {
+            const scoped = getSourceScopedList();
+            const byEra = groupByKey(scoped, p => p.era || "未知");
+            const eraOptions = [new Option(`全部朝代/地区 (${scoped.length})`, "all")];
+            const sortedEras = Object.entries(byEra).toSorted(
+                (a, b) => a[1][0].birth - b[1][0].birth || a[0].localeCompare(b[0], "zh-CN")
+            );
+            for (const [era, items] of sortedEras) {
+                eraOptions.push(new Option(`${era} (${items.length})`, era));
             }
+            eraFilter.replaceChildren(...eraOptions);
+            eraFilter.value = "all";
+        }
 
-            if (filteredList.length === 0) {
-                if (!hasSelected) {
-                    const emptyOpt = new Option("无匹配人物", "");
-                    emptyOpt.disabled = true;
-                    frag.append(emptyOpt);
-                }
-            } else if (selectedEra === "all") {
-                const grouped = groupByKey(filteredList, p => p.era || "未知");
-                const sortedEras = Object.entries(grouped).toSorted(
-                    (a, b) => a[1][0].birth - b[1][0].birth || a[0].localeCompare(b[0], "zh-CN")
-                );
-                for (const [era, items] of sortedEras) {
-                    const group = document.createElement("optgroup");
-                    group.label = `${era} (${items.length})`;
-                    for (const p of items) {
-                        group.append(new Option(`${p.name} (${p.birth}–${p.death})`, p.id));
-                    }
-                    frag.append(group);
-                }
+        function getFilterScopedList() {
+            const scoped = getSourceScopedList();
+            const selectedEra = eraFilter.value;
+            if (selectedEra === "all") return scoped;
+            return scoped.filter(p => p.era === selectedEra);
+        }
+
+        function updateFilterCount() {
+            const baseList = getFilterScopedList();
+            if (viewMode === "dual" && overlapOnly.checked && PEOPLE_BY_ID[selectedIdA]) {
+                const pA = PEOPLE_BY_ID[selectedIdA];
+                const cnt = baseList.filter(p => p.id !== pA.id && getOverlapYears(pA, p) > 0).length;
+                filterCount.textContent = `与${pA.name}同世：${cnt} 人`;
             } else {
-                for (const p of filteredList) {
-                    frag.append(new Option(`[${p.era}] ${p.name} (${p.birth}–${p.death})`, p.id));
-                }
-            }
-
-            selectEl.replaceChildren(frag);
-            if (hasSelected) {
-                selectEl.value = selectedId;
+                filterCount.textContent = `${baseList.length} / ${PEOPLE_LIST.length} 人`;
             }
         }
 
-        // 应用朝代与关键词筛选
-        function applyFilters() {
-            const selectedEra = eraFilter.value;
-            const query = searchInput.value.trim().toLowerCase();
-            const filtered = PEOPLE_LIST.filter(p => {
-                if (selectedEra !== "all" && p.era !== selectedEra) {
-                    return false;
+        // 轻量搜索选择器（每次最多渲染 60 条，避免数千人物导致下拉卡顿）
+        function createPersonPicker(side, wrapEl, inputEl, listboxEl) {
+            const defaultPlaceholder = inputEl.placeholder;
+            let isOpen = false;
+            let items = [];
+            let highlightedIndex = -1;
+
+            function getCurrentId() {
+                return side === "A" ? selectedIdA : selectedIdB;
+            }
+
+            function syncDisplay() {
+                inputEl.value = formatPickerDisplay(PEOPLE_BY_ID[getCurrentId()]);
+            }
+
+            function close() {
+                isOpen = false;
+                highlightedIndex = -1;
+                listboxEl.classList.add("is-hidden");
+                inputEl.setAttribute("aria-expanded", "false");
+                inputEl.removeAttribute("aria-activedescendant");
+                inputEl.placeholder = defaultPlaceholder;
+                syncDisplay();
+            }
+
+            function updateHighlight(nextIdx) {
+                const options = listboxEl.querySelectorAll(".picker-option");
+                if (options.length === 0) {
+                    highlightedIndex = -1;
+                    inputEl.removeAttribute("aria-activedescendant");
+                    return;
                 }
-                if (!query) {
-                    return true;
+                highlightedIndex = (nextIdx + options.length) % options.length;
+                options.forEach((opt, idx) => {
+                    const active = idx === highlightedIndex;
+                    opt.classList.toggle("highlighted", active);
+                    opt.setAttribute("aria-selected", String(active));
+                    if (active) {
+                        inputEl.setAttribute("aria-activedescendant", opt.id);
+                        opt.scrollIntoView({ block: "nearest" });
+                    }
+                });
+            }
+
+            function selectPerson(person) {
+                if (!person) return;
+                if (sourceFilter.value !== "all" && person.source !== sourceFilter.value) {
+                    sourceFilter.value = "all";
+                    rebuildEraFilter();
+                } else if (eraFilter.value !== "all" && person.era !== eraFilter.value) {
+                    eraFilter.value = "all";
                 }
-                return (
-                    p.name.toLowerCase().includes(query) ||
-                    p.era.toLowerCase().includes(query) ||
-                    String(p.birth).includes(query) ||
-                    String(p.death).includes(query)
-                );
+                if (side === "B" && overlapOnly.checked && PEOPLE_BY_ID[selectedIdA] && getOverlapYears(PEOPLE_BY_ID[selectedIdA], person) === 0) {
+                    overlapOnly.checked = false;
+                }
+                if (side === "A") {
+                    selectedIdA = person.id;
+                } else {
+                    selectedIdB = person.id;
+                }
+                close();
+                updateFilterCount();
+                if (viewMode === "dual") {
+                    syncActivePreset(selectedIdA, selectedIdB);
+                }
+                updatePairRange();
+            }
+
+            function renderOptions(rawQuery) {
+                const query = rawQuery.trim().toLowerCase();
+                const pA = PEOPLE_BY_ID[selectedIdA];
+                const filterOverlap = side === "B" && viewMode === "dual" && overlapOnly.checked && Boolean(pA);
+
+                let pool = getFilterScopedList();
+                if (filterOverlap) {
+                    pool = pool.filter(p => p.id !== pA.id && getOverlapYears(pA, p) > 0);
+                }
+                if (query) {
+                    pool = pool.filter(p => p._searchText.includes(query));
+                }
+
+                let usedGlobalFallback = false;
+                if (query && pool.length === 0) {
+                    pool = PEOPLE_LIST.filter(p => p._searchText.includes(query));
+                    usedGlobalFallback = pool.length > 0;
+                }
+
+                const sorted = pool.toSorted((a, b) => {
+                    if (query) {
+                        const aExact = a._normName === query ? 0 : (a._normName.startsWith(query) ? 1 : 2);
+                        const bExact = b._normName === query ? 0 : (b._normName.startsWith(query) ? 1 : 2);
+                        if (aExact !== bExact) return aExact - bExact;
+                    }
+                    if (filterOverlap && !usedGlobalFallback && pA) {
+                        const aCross = a.source !== pA.source ? 0 : 1;
+                        const bCross = b.source !== pA.source ? 0 : 1;
+                        if (aCross !== bCross) return aCross - bCross;
+                    }
+                    return b._rank - a._rank || a.birth - b.birth;
+                });
+
+                items = sorted.slice(0, MAX_DROPDOWN_ITEMS);
+                const nodes = [];
+
+                const metaLi = document.createElement("li");
+                metaLi.className = "picker-meta";
+                metaLi.setAttribute("role", "presentation");
+                if (usedGlobalFallback) {
+                    metaLi.textContent = sorted.length > MAX_DROPDOWN_ITEMS
+                        ? `当前筛选范围无结果，已自动显示全部范围前 ${MAX_DROPDOWN_ITEMS} 位（共 ${sorted.length} 人）`
+                        : `当前筛选范围无结果，已自动显示全部范围匹配的 ${sorted.length} 位人物`;
+                } else {
+                    metaLi.textContent = sorted.length > MAX_DROPDOWN_ITEMS
+                        ? `匹配 ${sorted.length} 人，显示前 ${MAX_DROPDOWN_ITEMS} 位（按热度与轨迹丰富度排序）`
+                        : (sorted.length > 0 ? `共匹配 ${sorted.length} 位人物` : "无匹配人物，请尝试其他关键词或放宽筛选");
+                }
+                nodes.push(metaLi);
+
+                const curId = getCurrentId();
+                items.forEach((p, idx) => {
+                    const li = document.createElement("li");
+                    li.id = `${listboxEl.id}-opt-${idx}`;
+                    li.className = `picker-option${p.id === curId ? " selected" : ""}`;
+                    li.setAttribute("role", "option");
+                    li.setAttribute("aria-selected", "false");
+
+                    const mainSpan = document.createElement("span");
+                    mainSpan.className = "picker-opt-main";
+                    mainSpan.textContent = p.name;
+
+                    const subSpan = document.createElement("span");
+                    subSpan.className = "picker-opt-sub";
+                    subSpan.textContent = `${p.era} · ${formatYearShort(p.birth)}–${formatYearShort(p.death)}`;
+                    mainSpan.append(subSpan);
+
+                    const tagsSpan = document.createElement("span");
+                    tagsSpan.className = "picker-opt-tags";
+
+                    if (side === "B" && viewMode === "dual" && pA) {
+                        const ov = getOverlapYears(pA, p);
+                        if (ov > 0 && p.id !== pA.id) {
+                            const ovBadge = document.createElement("span");
+                            ovBadge.className = "overlap-badge";
+                            ovBadge.textContent = `同世${ov}年`;
+                            tagsSpan.append(ovBadge);
+                        }
+                    }
+
+                    const stopBadge = document.createElement("span");
+                    stopBadge.className = "stop-badge";
+                    stopBadge.textContent = `${p.timeline.length}站`;
+                    tagsSpan.append(stopBadge);
+
+                    li.append(mainSpan, tagsSpan);
+                    li.addEventListener("mousedown", e => {
+                        e.preventDefault();
+                        selectPerson(p);
+                    });
+                    nodes.push(li);
+                });
+
+                listboxEl.replaceChildren(...nodes);
+                highlightedIndex = -1;
+                if (items.length > 0) {
+                    updateHighlight(0);
+                }
+            }
+
+            function open(useEmptyQuery = false) {
+                if (inputEl.disabled) return;
+                if (!isOpen) {
+                    isOpen = true;
+                    listboxEl.classList.remove("is-hidden");
+                    inputEl.setAttribute("aria-expanded", "true");
+                }
+                renderOptions(useEmptyQuery ? "" : inputEl.value);
+            }
+
+            inputEl.addEventListener("focus", () => {
+                const cur = PEOPLE_BY_ID[getCurrentId()];
+                inputEl.placeholder = cur ? `当前：${formatPickerDisplay(cur)}（输入关键词搜索）` : defaultPlaceholder;
+                inputEl.value = "";
+                open(true);
             });
 
-            filterCount.textContent = `${filtered.length} / ${PEOPLE_LIST.length} 人`;
-            populatePersonSelect(selectA, filtered, selectA.value, selectedEra);
-            populatePersonSelect(selectB, filtered, selectB.value, selectedEra);
+            inputEl.addEventListener("input", () => {
+                open(false);
+            });
+
+            inputEl.addEventListener("compositionend", () => {
+                open(false);
+            });
+
+            inputEl.addEventListener("blur", () => {
+                setTimeout(() => {
+                    if (isOpen && !wrapEl.contains(document.activeElement)) {
+                        close();
+                    }
+                }, 0);
+            });
+
+            inputEl.addEventListener("keydown", e => {
+                if (e.key === "ArrowDown") {
+                    e.preventDefault();
+                    if (!isOpen) open(true);
+                    else updateHighlight(highlightedIndex + 1);
+                } else if (e.key === "ArrowUp") {
+                    e.preventDefault();
+                    if (!isOpen) open(true);
+                    else updateHighlight(highlightedIndex - 1);
+                } else if (e.key === "Enter") {
+                    e.preventDefault();
+                    if (e.isComposing || e.keyCode === 229) return;
+                    if (isOpen && highlightedIndex >= 0 && items[highlightedIndex]) {
+                        selectPerson(items[highlightedIndex]);
+                    }
+                } else if (e.key === "Escape") {
+                    close();
+                    inputEl.blur();
+                }
+            });
+
+            document.addEventListener("click", e => {
+                if (isOpen && !wrapEl.contains(e.target)) {
+                    close();
+                }
+            });
+
+            return { close, syncDisplay, isOpen: () => isOpen, refresh: () => isOpen && renderOptions(inputEl.value) };
+        }
+
+        const pickerA = createPersonPicker("A", pickerAWrap, inputA, listboxA);
+        const pickerB = createPersonPicker("B", pickerBWrap, inputB, listboxB);
+
+        function syncPickerInputs() {
+            pickerA.syncDisplay();
+            pickerB.syncDisplay();
         }
 
         function syncActivePreset(idA, idB) {
             document.querySelectorAll(".preset-btn").forEach(btn => {
                 btn.classList.toggle("active", btn.dataset.a === idA && btn.dataset.b === idB);
             });
+        }
+
+        // 工具函数：寻找两人同框的最佳年份（优先同城相遇 <= 30km）
+        function findBestMeetingYear(pA, pB) {
+            const overlapStart = Math.max(pA.birth, pB.birth);
+            const overlapEnd = Math.min(pA.death, pB.death);
+            if (overlapStart > overlapEnd) {
+                return { year: Math.min(pA.birth, pB.birth), isSameCity: false };
+            }
+            const span = overlapEnd - overlapStart;
+            const step = span <= 80 ? 1 : 2;
+            for (let y = overlapStart; y <= overlapEnd; y += step) {
+                const sA = getStatusAtYear(pA, y);
+                const sB = getStatusAtYear(pB, y);
+                if (calcDistanceKm(sA.lat, sA.lng, sB.lat, sB.lng) <= 30) {
+                    return { year: y, isSameCity: true };
+                }
+            }
+            // 否则尽量选择双方都成年的区间年份
+            const adultStart = Math.max(overlapStart, pA.birth + 18, pB.birth + 18);
+            if (adultStart <= overlapEnd) {
+                return { year: Math.round((adultStart + overlapEnd) / 2), isSameCity: false };
+            }
+            return { year: overlapStart + Math.floor(span * 0.5), isSameCity: false };
+        }
+
+        function pickRandom(arr) {
+            return arr[Math.floor(Math.random() * arr.length)];
+        }
+
+        // “发现同框”：一键随机挖出中外跨文明或同城“啊哈”组合
+        function discoverAhaPair() {
+            if (PEOPLE_LIST.length < 2) return;
+            const wantCross = CHINA_DISCOVERY_POOL.length > 0 && WORLD_DISCOVERY_POOL.length > 0 && Math.random() < 0.65;
+            let bestPair = null;
+
+            for (let attempt = 0; attempt < 80; attempt++) {
+                let pA;
+                let pB;
+                if (wantCross) {
+                    pA = pickRandom(CHINA_DISCOVERY_POOL);
+                    pB = pickRandom(WORLD_DISCOVERY_POOL);
+                } else {
+                    const pool = Math.random() < 0.5 && WORLD_DISCOVERY_POOL.length >= 2
+                        ? WORLD_DISCOVERY_POOL
+                        : CHINA_DISCOVERY_POOL;
+                    pA = pickRandom(pool);
+                    pB = pickRandom(pool);
+                }
+                if (!pA || !pB || pA.id === pB.id) continue;
+                if ((pA.id === selectedIdA && pB.id === selectedIdB) || (pA.id === selectedIdB && pB.id === selectedIdA)) continue;
+
+                const ov = getOverlapYears(pA, pB);
+                if (ov < 10) continue;
+
+                const meeting = findBestMeetingYear(pA, pB);
+                const ageGap = Math.abs(pA.birth - pB.birth);
+                if (wantCross || meeting.isSameCity || ageGap >= 20) {
+                    bestPair = { pA, pB, year: meeting.year };
+                    break;
+                }
+                if (!bestPair) {
+                    bestPair = { pA, pB, year: meeting.year };
+                }
+            }
+
+            if (!bestPair) return;
+            viewMode = "dual";
+            applyModeUi();
+            sourceFilter.value = "all";
+            rebuildEraFilter();
+            overlapOnly.checked = false;
+            selectedIdA = bestPair.pA.id;
+            selectedIdB = bestPair.pB.id;
+            syncPickerInputs();
+            updateFilterCount();
+            syncActivePreset(selectedIdA, selectedIdB);
+            updatePairRange(bestPair.year);
         }
 
         // 工具函数：获取某人在某年的状态
@@ -866,7 +1496,7 @@
                     alive: false,
                     ageText: `出生前 ${person.birth - year} 年`,
                     place: `出生地：${first.place}`,
-                    note: `尚未出生（将于 ${person.birth} 年出生）`,
+                    note: `尚未出生（将于 ${formatYear(person.birth)}出生）`,
                     lat: first.lat,
                     lng: first.lng
                 };
@@ -877,7 +1507,7 @@
                     alive: false,
                     ageText: `逝世后 ${year - person.death} 年`,
                     place: `逝世地：${last.place}`,
-                    note: `已于 ${person.death} 年逝世（享年 ${person.death - person.birth} 岁）`,
+                    note: `已于 ${formatYear(person.death)}逝世（享年 ${person.death - person.birth} 岁）`,
                     lat: last.lat,
                     lng: last.lng
                 };
@@ -956,24 +1586,223 @@
             el.replaceChildren(topEl, placeEl, noteEl);
         }
 
+        // 计算人物一生迁徙总里程（公里）
+        function calcTotalTravelKm(timeline) {
+            let total = 0;
+            for (let i = 1; i < timeline.length; i++) {
+                total += calcDistanceKm(
+                    timeline[i - 1].lat,
+                    timeline[i - 1].lng,
+                    timeline[i].lat,
+                    timeline[i].lng
+                );
+            }
+            return total;
+        }
+
+        // 获取某人在指定年份所在的轨迹段索引（出生前返回 -1）
+        function findActiveSegmentIndex(person, year) {
+            if (year < person.birth) return -1;
+            if (year > person.death) return person.timeline.length - 1;
+            const idx = person.timeline.findIndex(t => year >= t.start && year <= t.end);
+            return idx >= 0 ? idx : 0;
+        }
+
+        // 绘制人物一生历史轨迹（已走过实线 + 未来虚线 + 可点击途经节点）
+        function drawPersonTrajectory(person, year, color) {
+            const timeline = person.timeline;
+            if (!timeline || timeline.length === 0) return;
+
+            const activeIdx = findActiveSegmentIndex(person, year);
+            if (timeline.length >= 2) {
+                if (activeIdx >= 0) {
+                    const pastCoords = timeline.slice(0, activeIdx + 1).map(t => [t.lat, t.lng]);
+                    if (pastCoords.length >= 2) {
+                        L.polyline(pastCoords, {
+                            color,
+                            weight: 3,
+                            opacity: 0.85,
+                            lineJoin: "round"
+                        }).addTo(trajectoryLayer);
+                    }
+                    const futureCoords = timeline.slice(activeIdx).map(t => [t.lat, t.lng]);
+                    if (futureCoords.length >= 2) {
+                        L.polyline(futureCoords, {
+                            color,
+                            weight: 2.2,
+                            dashArray: "5, 7",
+                            opacity: 0.45,
+                            lineJoin: "round"
+                        }).addTo(trajectoryLayer);
+                    }
+                } else {
+                    L.polyline(timeline.map(t => [t.lat, t.lng]), {
+                        color,
+                        weight: 2.2,
+                        dashArray: "5, 7",
+                        opacity: 0.45,
+                        lineJoin: "round"
+                    }).addTo(trajectoryLayer);
+                }
+            }
+
+            // 按相近坐标合并节点，避免重访城市时圆点重叠
+            const stopGroups = new Map();
+            timeline.forEach(seg => {
+                const key = `${seg.lat.toFixed(3)},${seg.lng.toFixed(3)}`;
+                if (!stopGroups.has(key)) {
+                    stopGroups.set(key, {
+                        lat: seg.lat,
+                        lng: seg.lng,
+                        place: seg.place,
+                        visits: []
+                    });
+                }
+                stopGroups.get(key).visits.push(seg);
+            });
+
+            for (const stop of stopGroups.values()) {
+                const visited = stop.visits.some(v => v.start <= year);
+                const isCurrent = activeIdx >= 0 && stop.visits.includes(timeline[activeIdx]);
+                const marker = L.circleMarker([stop.lat, stop.lng], {
+                    radius: isCurrent ? 7 : (visited ? 5.5 : 4.5),
+                    color: visited ? "#ffffff" : color,
+                    weight: 2,
+                    fillColor: visited ? color : "#ffffff",
+                    fillOpacity: visited ? 0.95 : 0.9
+                });
+
+                const visitLines = stop.visits
+                    .map(v => `${formatYearShort(v.start)}–${formatYearShort(v.end)}：${escapeHtml(v.note)}`)
+                    .join("<br/>");
+                marker.bindTooltip(
+                    `<strong>${escapeHtml(stop.place)}</strong><br/>${visitLines}`,
+                    { direction: "top", offset: [0, -6], className: "stop-tooltip" }
+                );
+
+                marker.on("click", () => {
+                    stopPlay();
+                    const curIdx = stop.visits.findIndex(v => year >= v.start && year <= v.end);
+                    const nextVisit = stop.visits[(curIdx + 1) % stop.visits.length] || stop.visits[0];
+                    const jumpYear = Math.min(Math.max(nextVisit.start, parseInt(yearSlider.min, 10)), parseInt(yearSlider.max, 10));
+                    yearSlider.value = jumpYear;
+                    render(jumpYear, false);
+                });
+
+                marker.addTo(trajectoryLayer);
+            }
+        }
+
+        // 渲染底部可点击的生平足迹节点条（单人模式）
+        function renderJourneyStops(person, year) {
+            const activeIdx = findActiveSegmentIndex(person, year);
+            let activeChip = null;
+            const chips = person.timeline.map((seg, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "stop-chip";
+                if (seg.start <= year) {
+                    btn.classList.add("visited");
+                }
+                if (idx === activeIdx) {
+                    btn.classList.add("active");
+                    btn.setAttribute("aria-current", "step");
+                    activeChip = btn;
+                }
+                btn.textContent = `${formatYearShort(seg.start)} ${seg.place}`;
+                btn.title = `${formatYearShort(seg.start)}–${formatYearShort(seg.end)} ${seg.note}`;
+                btn.addEventListener("click", () => {
+                    stopPlay();
+                    yearSlider.value = seg.start;
+                    render(seg.start, false);
+                });
+                return btn;
+            });
+
+            journeyStops.replaceChildren(...chips);
+            if (activeChip) {
+                activeChip.scrollIntoView({ block: "nearest", inline: "nearest" });
+            }
+        }
+
+        // 切换视图模式：dual = 双人同框，single = 单人轨迹
+        function applyModeUi() {
+            const isSingle = viewMode === "single";
+            document.querySelectorAll(".mode-btn").forEach(btn => {
+                const active = btn.dataset.mode === viewMode;
+                btn.classList.toggle("active", active);
+                btn.setAttribute("aria-pressed", String(active));
+            });
+            vsBadge.classList.toggle("is-hidden", isSingle);
+            selectBWrap.classList.toggle("is-hidden", isSingle);
+            cardB.classList.toggle("is-hidden", isSingle);
+            trailBtn.classList.toggle("is-hidden", isSingle);
+            overlapCheckWrap.classList.toggle("is-hidden", isSingle);
+            journeyStops.classList.toggle("is-hidden", !isSingle);
+            cardsWrap.classList.toggle("single-mode", isSingle);
+        }
+
+        function setViewMode(mode, targetYear = null) {
+            viewMode = mode === "single" ? "single" : "dual";
+            applyModeUi();
+            updateFilterCount();
+            if (viewMode === "single") {
+                document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+            } else {
+                syncActivePreset(selectedIdA, selectedIdB);
+            }
+            updatePairRange(targetYear);
+        }
+
         // 核心渲染函数
         function render(year, shouldFitBounds = false) {
-            const pA = PEOPLE_BY_ID[selectA.value];
-            const pB = PEOPLE_BY_ID[selectB.value];
-            if (!pA || !pB) return;
-
-            const sA = getStatusAtYear(pA, year);
-            const sB = getStatusAtYear(pB, year);
-
-            yearText.textContent = `${year} 年`;
-            renderCard(cardA, pA, sA);
-            renderCard(cardB, pB, sB);
+            const pA = PEOPLE_BY_ID[selectedIdA];
+            if (!pA) return;
 
             // 清理旧图层
+            trajectoryLayer.clearLayers();
             if (markerA) map.removeLayer(markerA);
             if (markerB) map.removeLayer(markerB);
             if (connectLine) map.removeLayer(connectLine);
             if (midTooltip) map.removeLayer(midTooltip);
+            markerA = null;
+            markerB = null;
+            connectLine = null;
+            midTooltip = null;
+
+            const sA = getStatusAtYear(pA, year);
+            yearText.textContent = formatYear(year);
+            renderCard(cardA, pA, sA);
+
+            if (viewMode === "single") {
+                renderJourneyStops(pA, year);
+                drawPersonTrajectory(pA, year, "#e11d48");
+                markerA = L.marker([sA.lat, sA.lng], { icon: createIcon(pA, sA, "avatar-a") }).addTo(map);
+
+                if (pA.timeline.length > 1) {
+                    const totalKm = calcTotalTravelKm(pA.timeline);
+                    distancePill.textContent = `共 ${pA.timeline.length} 站 · 累计迁徙约 ${totalKm.toLocaleString()} km`;
+                } else {
+                    distancePill.textContent = `1 处主要活动地（${pA.timeline[0].place}）`;
+                }
+                distancePill.className = "distance-pill";
+
+                if (shouldFitBounds) {
+                    fitCurrentPair();
+                }
+                return;
+            }
+
+            const pB = PEOPLE_BY_ID[selectedIdB];
+            if (!pB) return;
+
+            const sB = getStatusAtYear(pB, year);
+            renderCard(cardB, pB, sB);
+
+            if (showDualTrail) {
+                drawPersonTrajectory(pA, year, "#e11d48");
+                drawPersonTrajectory(pB, year, "#2563eb");
+            }
 
             // 如果两人坐标完全重合，给 B 加一点点视觉偏移避免完全盖住
             let latB = sB.lat;
@@ -1022,11 +1851,27 @@
             }
         }
 
-        // 自动调整地图视野覆盖两人所有轨迹点
+        // 自动调整地图视野覆盖当前模式下的所有轨迹点
         function fitCurrentPair() {
-            const pA = PEOPLE_BY_ID[selectA.value];
-            const pB = PEOPLE_BY_ID[selectB.value];
-            if (!pA || !pB) return;
+            const pA = PEOPLE_BY_ID[selectedIdA];
+            if (!pA) return;
+
+            if (viewMode === "single") {
+                const coords = pA.timeline.map(t => [t.lat, t.lng]);
+                const lats = coords.map(c => c[0]);
+                const lngs = coords.map(c => c[1]);
+                const latSpan = Math.max(...lats) - Math.min(...lats);
+                const lngSpan = Math.max(...lngs) - Math.min(...lngs);
+                if (latSpan < 0.01 && lngSpan < 0.01) {
+                    map.setView(coords[0], 6);
+                } else {
+                    map.fitBounds(coords, { paddingTopLeft: [60, 175], paddingBottomRight: [60, 270], maxZoom: 7 });
+                }
+                return;
+            }
+
+            const pB = PEOPLE_BY_ID[selectedIdB];
+            if (!pB) return;
 
             const coords = [
                 ...pA.timeline.map(t => [t.lat, t.lng]),
@@ -1035,12 +1880,34 @@
             map.fitBounds(coords, { paddingTopLeft: [60, 175], paddingBottomRight: [60, 230], maxZoom: 7 });
         }
 
-        // 切换人物时更新时间轴范围与交集高亮
+        // 切换人物或模式时更新时间轴范围与高亮
         function updatePairRange(targetYear = null) {
             stopPlay();
-            const pA = PEOPLE_BY_ID[selectA.value];
-            const pB = PEOPLE_BY_ID[selectB.value];
-            if (!pA || !pB) return;
+            const pA = PEOPLE_BY_ID[selectedIdA];
+            if (!pA) return;
+
+            if (viewMode === "single") {
+                yearSlider.min = pA.birth;
+                yearSlider.max = pA.death;
+                minYearLabel.textContent = formatYear(pA.birth);
+                maxYearLabel.textContent = formatYear(pA.death);
+
+                overlapTrack.style.display = "block";
+                overlapTrack.style.left = "0%";
+                overlapTrack.style.width = "100%";
+                overlapLabel.textContent = `生平区间：${formatYearShort(pA.birth)}–${formatYearShort(pA.death)} 年（享年 ${pA.death - pA.birth} 岁）`;
+
+                const defaultYear = targetYear !== null && Number.isFinite(targetYear)
+                    ? Math.min(Math.max(targetYear, pA.birth), pA.death)
+                    : pA.birth;
+
+                yearSlider.value = defaultYear;
+                render(defaultYear, true);
+                return;
+            }
+
+            const pB = PEOPLE_BY_ID[selectedIdB];
+            if (!pB) return;
 
             const minY = Math.min(pA.birth, pB.birth);
             const maxY = Math.max(pA.death, pB.death);
@@ -1049,8 +1916,8 @@
 
             yearSlider.min = minY;
             yearSlider.max = maxY;
-            minYearLabel.textContent = `${minY} 年`;
-            maxYearLabel.textContent = `${maxY} 年`;
+            minYearLabel.textContent = formatYear(minY);
+            maxYearLabel.textContent = formatYear(maxY);
 
             // 计算绿色交集条位置
             if (overlapStart <= overlapEnd) {
@@ -1060,13 +1927,13 @@
                 overlapTrack.style.display = "block";
                 overlapTrack.style.left = `${leftPct}%`;
                 overlapTrack.style.width = `${Math.max(widthPct, 1.5)}%`;
-                overlapLabel.textContent = `共同在世：${overlapStart}–${overlapEnd} 年`;
+                overlapLabel.textContent = `共同在世：${formatYearShort(overlapStart)}–${formatYearShort(overlapEnd)} 年`;
             } else {
                 overlapTrack.style.display = "none";
                 overlapLabel.textContent = "两人跨越时空，无生命交集";
             }
 
-            const defaultYear = targetYear !== null
+            const defaultYear = targetYear !== null && Number.isFinite(targetYear)
                 ? targetYear
                 : (overlapStart <= overlapEnd ? Math.round((overlapStart + overlapEnd) / 2) : minY);
 
@@ -1083,8 +1950,13 @@
             }
         }
 
+        function isSelectionReady() {
+            if (!PEOPLE_BY_ID[selectedIdA]) return false;
+            return viewMode === "single" || Boolean(PEOPLE_BY_ID[selectedIdB]);
+        }
+
         playBtn.addEventListener("click", () => {
-            if (!PEOPLE_BY_ID[selectA.value] || !PEOPLE_BY_ID[selectB.value]) return;
+            if (!isSelectionReady()) return;
             if (playTimer) {
                 stopPlay();
             } else {
@@ -1101,23 +1973,42 @@
         });
 
         // 事件绑定
-        eraFilter.addEventListener("change", applyFilters);
-        searchInput.addEventListener("input", applyFilters);
+        document.querySelectorAll(".mode-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                if (!PEOPLE_BY_ID[selectedIdA]) return;
+                setViewMode(btn.dataset.mode, parseInt(yearSlider.value, 10));
+            });
+        });
+
+        trailBtn.addEventListener("click", () => {
+            if (!isSelectionReady()) return;
+            showDualTrail = !showDualTrail;
+            trailBtn.classList.toggle("active", showDualTrail);
+            trailBtn.setAttribute("aria-pressed", String(showDualTrail));
+            render(parseInt(yearSlider.value, 10), false);
+        });
+
+        sourceFilter.addEventListener("change", () => {
+            rebuildEraFilter();
+            updateFilterCount();
+            pickerA.refresh();
+            pickerB.refresh();
+        });
+        eraFilter.addEventListener("change", () => {
+            updateFilterCount();
+            pickerA.refresh();
+            pickerB.refresh();
+        });
+        overlapOnly.addEventListener("change", () => {
+            updateFilterCount();
+            pickerB.refresh();
+        });
+        discoverBtn.addEventListener("click", discoverAhaPair);
 
         yearSlider.addEventListener("input", e => {
-            if (!PEOPLE_BY_ID[selectA.value] || !PEOPLE_BY_ID[selectB.value]) return;
+            if (!isSelectionReady()) return;
             stopPlay();
             render(parseInt(e.target.value, 10), false);
-        });
-
-        selectA.addEventListener("change", () => {
-            syncActivePreset(selectA.value, selectB.value);
-            updatePairRange();
-        });
-
-        selectB.addEventListener("change", () => {
-            syncActivePreset(selectA.value, selectB.value);
-            updatePairRange();
         });
 
         fitBtn.addEventListener("click", fitCurrentPair);
@@ -1127,32 +2018,86 @@
                 const idA = btn.dataset.a;
                 const idB = btn.dataset.b;
                 if (!PEOPLE_BY_ID[idA] || !PEOPLE_BY_ID[idB]) return;
-                eraFilter.value = "all";
-                searchInput.value = "";
-                applyFilters();
-                selectA.value = idA;
-                selectB.value = idB;
+                viewMode = "dual";
+                applyModeUi();
+                sourceFilter.value = "all";
+                rebuildEraFilter();
+                overlapOnly.checked = false;
+                selectedIdA = idA;
+                selectedIdB = idB;
+                syncPickerInputs();
+                updateFilterCount();
                 syncActivePreset(idA, idB);
                 updatePairRange(parseInt(btn.dataset.year, 10));
             });
         });
 
-        // 加载 ./data/people.json 并初始化页面
+        async function fetchJsonDataset(url) {
+            const res = await fetch(url, { cache: "no-cache", signal: AbortSignal.timeout(15000) });
+            if (!res.ok) {
+                throw new Error(`${url} HTTP ${res.status}`);
+            }
+            const data = await res.json();
+            if (!Array.isArray(data)) {
+                throw new Error(`${url} 格式错误`);
+            }
+            return data;
+        }
+
+        // 并行加载 CBDB 与 Wikidata 数据集并去重合并
         async function initPeople() {
             try {
-                const res = await fetch("./data/people.json", {
-                    signal: AbortSignal.timeout(15000)
-                });
-                if (!res.ok) {
-                    throw new Error(`HTTP ${res.status}`);
+                const [cbdbRes, wdRes] = await Promise.allSettled([
+                    fetchJsonDataset("./data/people.json?v=4691"),
+                    fetchJsonDataset("./data/world_people.json?v=150")
+                ]);
+
+                const cbdbList = cbdbRes.status === "fulfilled"
+                    ? cbdbRes.value
+                        .filter(p => p && p.id && p.name && Array.isArray(p.timeline) && p.timeline.length > 0)
+                        .map(p => ({ ...p, source: p.source || "cbdb" }))
+                    : [];
+
+                const wdRawList = wdRes.status === "fulfilled"
+                    ? wdRes.value
+                        .filter(p => p && p.id && p.name && Array.isArray(p.timeline) && p.timeline.length > 0)
+                        .map(p => ({ ...p, source: p.source || (String(p.id).startsWith("wd_") ? "wikidata" : "cbdb") }))
+                    : [];
+
+                if (cbdbRes.status === "rejected") {
+                    console.warn("加载 ./data/people.json 失败：", cbdbRes.reason);
                 }
-                const rawList = await res.json();
-                if (!Array.isArray(rawList) || rawList.length === 0) {
-                    throw new Error("people.json 数据为空");
+                if (wdRes.status === "rejected") {
+                    console.warn("加载 ./data/world_people.json 失败（可先运行 scripts/export_wikidata.py）：", wdRes.reason);
                 }
 
-                PEOPLE_LIST = rawList
-                    .filter(p => p && p.id && p.name && Array.isArray(p.timeline) && p.timeline.length > 0)
+                // 若同一个人同时出现在 CBDB 与 Wikidata（标准化姓名相同且出生年相差 <= 5 年），保留 CBDB 记录
+                const cbdbIndex = cbdbList.map(c => ({ key: normalizeName(c.name), birth: c.birth }));
+                const wdList = wdRawList.filter(w => {
+                    const key = normalizeName(w.name);
+                    return !cbdbIndex.some(c => c.key === key && Math.abs(c.birth - w.birth) <= 5);
+                });
+
+                const merged = [...cbdbList, ...wdList];
+                if (merged.length === 0) {
+                    throw new Error("未加载到任何人物数据");
+                }
+
+                PEOPLE_LIST = merged
+                    .map(p => ({
+                        ...p,
+                        _normName: normalizeName(p.name).toLowerCase(),
+                        _searchText: [
+                            p.name,
+                            p.era,
+                            String(p.birth),
+                            String(p.death),
+                            formatYearShort(p.birth),
+                            formatYearShort(p.death),
+                            ...new Set(p.timeline.map(t => t.place))
+                        ].join(" ").toLowerCase(),
+                        _rank: p.source === "wikidata" ? (p.sitelinks || 100) * 1.5 : (p.timeline.length * 10)
+                    }))
                     .toSorted((a, b) => a.birth - b.birth || a.name.localeCompare(b.name, "zh-CN"));
 
                 PEOPLE_BY_ID = Object.create(null);
@@ -1160,25 +2105,36 @@
                     PEOPLE_BY_ID[p.id] = p;
                 }
 
-                // 生成按时间顺序排列的朝代筛选选项
-                const byEra = groupByKey(PEOPLE_LIST, p => p.era || "未知");
-                const eraOptions = [new Option(`全部朝代 (${PEOPLE_LIST.length})`, "all")];
-                const sortedEras = Object.entries(byEra).toSorted(
-                    (a, b) => a[1][0].birth - b[1][0].birth || a[0].localeCompare(b[0], "zh-CN")
+                // 构建“发现同框”候选池（高轨迹中国人物 + 高知名度世界人物）
+                CHINA_DISCOVERY_POOL = PEOPLE_LIST
+                    .filter(p => p.source === "cbdb")
+                    .toSorted((a, b) => b.timeline.length - a.timeline.length || a.birth - b.birth)
+                    .slice(0, 300);
+                WORLD_DISCOVERY_POOL = PEOPLE_LIST.filter(
+                    p => p.source === "wikidata" && (p.timeline.length >= 2 || (p.sitelinks || 0) >= 220)
                 );
-                for (const [era, items] of sortedEras) {
-                    eraOptions.push(new Option(`${era} (${items.length})`, era));
-                }
-                eraFilter.replaceChildren(...eraOptions);
-                eraFilter.value = "all";
 
+                const cbdbCount = PEOPLE_LIST.filter(p => p.source === "cbdb").length;
+                const wdCount = PEOPLE_LIST.filter(p => p.source === "wikidata").length;
+                const srcOptions = [
+                    new Option(`全部来源 (${PEOPLE_LIST.length})`, "all"),
+                    new Option(`中国历代 (${cbdbCount})`, "cbdb"),
+                    new Option(`世界名人 (${wdCount})`, "wikidata")
+                ];
+                sourceFilter.replaceChildren(...srcOptions);
+                sourceFilter.value = "all";
+                rebuildEraFilter();
+
+                sourceFilter.disabled = false;
                 eraFilter.disabled = false;
-                searchInput.disabled = false;
-                selectA.disabled = false;
-                selectB.disabled = false;
+                overlapOnly.disabled = false;
+                discoverBtn.disabled = false;
+                inputA.disabled = false;
+                inputB.disabled = false;
 
-                // 读取 URL 参数 (?a=...&b=...&y=...)，否则使用默认预设组合
+                // 读取 URL 参数 (?mode=single&a=...&y=... 或 ?a=...&b=...&y=...)，否则使用默认预设组合
                 const params = new URLSearchParams(window.location.search);
+                const paramMode = params.get("mode");
                 const paramA = params.get("a");
                 const paramB = params.get("b");
                 const paramY = params.get("y");
@@ -1199,14 +2155,21 @@
                     initialYear = DEFAULT_PAIR.year;
                 }
 
-                applyFilters();
-                selectA.value = initialA;
-                selectB.value = initialB;
-                syncActivePreset(initialA, initialB);
-                updatePairRange(initialYear);
+                selectedIdA = initialA;
+                selectedIdB = initialB;
+                syncPickerInputs();
+                updateFilterCount();
+
+                const startSingle = paramMode === "single" || (Boolean(paramA && PEOPLE_BY_ID[paramA]) && !paramB);
+                if (startSingle) {
+                    setViewMode("single", paramY !== null && /^-?\d+$/.test(paramY) ? initialYear : null);
+                } else {
+                    syncActivePreset(initialA, initialB);
+                    updatePairRange(initialYear);
+                }
             } catch (err) {
-                console.error("加载 ./data/people.json 失败：", err);
-                const errMsg = "加载 ./data/people.json 失败，请通过本地 HTTP 服务访问，例如 python3 -m http.server 8000 -d docs";
+                console.error("加载人物数据失败：", err);
+                const errMsg = "加载 ./data/people.json 或 ./data/world_people.json 失败，请通过本地 HTTP 服务访问，例如 python3 -m http.server 8000 -d docs";
                 filterCount.textContent = "加载失败";
                 distancePill.textContent = "数据未加载";
                 const errTitle = document.createElement("div");

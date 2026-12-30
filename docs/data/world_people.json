@@ -1,0 +1,6272 @@
+[
+  {
+    "id": "wd_Q302",
+    "qid": "Q302",
+    "source": "wikidata",
+    "sitelinks": 349,
+    "name": "耶稣",
+    "short": "耶",
+    "era": "大希律王国",
+    "birth": -5,
+    "death": 32,
+    "timeline": [
+      {
+        "start": -5,
+        "end": 12,
+        "place": "拿撒勒",
+        "lat": 32.7021,
+        "lng": 35.2978,
+        "note": "出生于拿撒勒 · 基督教的中心人物"
+      },
+      {
+        "start": 13,
+        "end": 31,
+        "place": "加利利",
+        "lat": 33.0,
+        "lng": 35.3,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 32,
+        "end": 32,
+        "place": "各各他",
+        "lat": 31.7786,
+        "lng": 35.2294,
+        "note": "晚年/逝世于各各他"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q692",
+    "qid": "Q692",
+    "source": "wikidata",
+    "sitelinks": 336,
+    "name": "威廉·莎士比亚",
+    "short": "莎",
+    "era": "英国",
+    "birth": 1564,
+    "death": 1616,
+    "timeline": [
+      {
+        "start": 1564,
+        "end": 1616,
+        "place": "埃文河畔斯特拉特福",
+        "lat": 52.1928,
+        "lng": -1.7064,
+        "note": "居于埃文河畔斯特拉特福 · 英国戏剧家、作家、文学家"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q352",
+    "qid": "Q352",
+    "source": "wikidata",
+    "sitelinks": 330,
+    "name": "阿道夫·希特勒",
+    "short": "希",
+    "era": "德意志国",
+    "birth": 1889,
+    "death": 1945,
+    "timeline": [
+      {
+        "start": 1889,
+        "end": 1913,
+        "place": "希特勒出生地纪念石",
+        "lat": 48.2564,
+        "lng": 13.0361,
+        "note": "出生于希特勒出生地纪念石 · 纳粹党领袖、德国元首兼总理"
+      },
+      {
+        "start": 1914,
+        "end": 1929,
+        "place": "Baracken Kasernement Oberwiesenfeld",
+        "lat": 48.1569,
+        "lng": 11.5561,
+        "note": "居于Baracken Kasernement Oberwiesenfeld"
+      },
+      {
+        "start": 1930,
+        "end": 1938,
+        "place": "贝格霍夫",
+        "lat": 47.6336,
+        "lng": 13.0419,
+        "note": "居于贝格霍夫"
+      },
+      {
+        "start": 1939,
+        "end": 1940,
+        "place": "新德国总理府",
+        "lat": 52.5112,
+        "lng": 13.3801,
+        "note": "居于新德国总理府"
+      },
+      {
+        "start": 1941,
+        "end": 1943,
+        "place": "狼穴",
+        "lat": 54.0794,
+        "lng": 21.4936,
+        "note": "居于狼穴"
+      },
+      {
+        "start": 1944,
+        "end": 1944,
+        "place": "Kransberg Castle",
+        "lat": 50.3453,
+        "lng": 8.5904,
+        "note": "居于Kransberg Castle"
+      },
+      {
+        "start": 1945,
+        "end": 1945,
+        "place": "元首地堡",
+        "lat": 52.5125,
+        "lng": 13.3815,
+        "note": "居于元首地堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q2831",
+    "qid": "Q2831",
+    "source": "wikidata",
+    "sitelinks": 326,
+    "name": "迈克尔·杰克逊",
+    "short": "杰",
+    "era": "美国",
+    "birth": 1958,
+    "death": 2009,
+    "timeline": [
+      {
+        "start": 1958,
+        "end": 1970,
+        "place": "Michael Jackson Childhood Home",
+        "lat": 41.5767,
+        "lng": -87.3438,
+        "note": "居于Michael Jackson Childhood Home · 美国歌手、词曲作者和舞蹈家 (1958—20…"
+      },
+      {
+        "start": 1971,
+        "end": 1987,
+        "place": "Hayvenhurst",
+        "lat": 34.1547,
+        "lng": -118.4934,
+        "note": "居于Hayvenhurst"
+      },
+      {
+        "start": 1988,
+        "end": 2007,
+        "place": "梦幻乐园",
+        "lat": 34.7454,
+        "lng": -120.0883,
+        "note": "居于梦幻乐园"
+      },
+      {
+        "start": 2008,
+        "end": 2009,
+        "place": "荷尔贝山",
+        "lat": 34.0896,
+        "lng": -118.424,
+        "note": "居于荷尔贝山"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q937",
+    "qid": "Q937",
+    "source": "wikidata",
+    "sitelinks": 323,
+    "name": "阿尔伯特·爱因斯坦",
+    "short": "爱",
+    "era": "符腾堡王国",
+    "birth": 1879,
+    "death": 1955,
+    "timeline": [
+      {
+        "start": 1879,
+        "end": 1887,
+        "place": "乌尔姆",
+        "lat": 48.3986,
+        "lng": 9.9911,
+        "note": "出生于乌尔姆 · 犹太裔美国物理学家，相对论的创立者"
+      },
+      {
+        "start": 1888,
+        "end": 1894,
+        "place": "路特波德文科中学",
+        "lat": 48.132,
+        "lng": 11.5733,
+        "note": "求学于路特波德文科中学"
+      },
+      {
+        "start": 1895,
+        "end": 1895,
+        "place": "阿劳州立中学",
+        "lat": 47.3933,
+        "lng": 8.0532,
+        "note": "求学于阿劳州立中学"
+      },
+      {
+        "start": 1896,
+        "end": 1900,
+        "place": "苏黎世联邦理工学院",
+        "lat": 47.3764,
+        "lng": 8.5479,
+        "note": "求学于苏黎世联邦理工学院"
+      },
+      {
+        "start": 1901,
+        "end": 1901,
+        "place": "沙夫豪森",
+        "lat": 47.6965,
+        "lng": 8.6339,
+        "note": "居于沙夫豪森"
+      },
+      {
+        "start": 1902,
+        "end": 1904,
+        "place": "伯尔尼",
+        "lat": 46.948,
+        "lng": 7.4474,
+        "note": "工作于伯尔尼"
+      },
+      {
+        "start": 1905,
+        "end": 1910,
+        "place": "苏黎世大学",
+        "lat": 47.3747,
+        "lng": 8.5483,
+        "note": "求学于苏黎世大学"
+      },
+      {
+        "start": 1911,
+        "end": 1911,
+        "place": "斯米霍夫",
+        "lat": 50.0753,
+        "lng": 14.4056,
+        "note": "居于斯米霍夫"
+      },
+      {
+        "start": 1912,
+        "end": 1913,
+        "place": "苏黎世",
+        "lat": 47.3744,
+        "lng": 8.5411,
+        "note": "工作于苏黎世"
+      },
+      {
+        "start": 1914,
+        "end": 1928,
+        "place": "柏林",
+        "lat": 52.5167,
+        "lng": 13.3833,
+        "note": "工作于柏林"
+      },
+      {
+        "start": 1929,
+        "end": 1932,
+        "place": "Einsteinhaus Caputh",
+        "lat": 52.35,
+        "lng": 13.0141,
+        "note": "居于Einsteinhaus Caputh"
+      },
+      {
+        "start": 1933,
+        "end": 1955,
+        "place": "普林斯顿",
+        "lat": 40.3522,
+        "lng": -74.6569,
+        "note": "晚年/逝世于普林斯顿"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q868",
+    "qid": "Q868",
+    "source": "wikidata",
+    "sitelinks": 321,
+    "name": "亚里士多德",
+    "short": "亚",
+    "era": "古代世界",
+    "birth": -383,
+    "death": -321,
+    "timeline": [
+      {
+        "start": -383,
+        "end": -366,
+        "place": "斯塔伊拉",
+        "lat": 40.5908,
+        "lng": 23.7942,
+        "note": "出生于斯塔伊拉 · 古希腊哲学家"
+      },
+      {
+        "start": -365,
+        "end": -347,
+        "place": "雅典",
+        "lat": 37.9842,
+        "lng": 23.7281,
+        "note": "居于雅典"
+      },
+      {
+        "start": -346,
+        "end": -335,
+        "place": "贝赫拉姆卡莱",
+        "lat": 39.4906,
+        "lng": 26.3367,
+        "note": "居于贝赫拉姆卡莱"
+      },
+      {
+        "start": -334,
+        "end": -322,
+        "place": "雅典",
+        "lat": 37.9842,
+        "lng": 23.7281,
+        "note": "居于雅典"
+      },
+      {
+        "start": -321,
+        "end": -321,
+        "place": "Chalcis",
+        "lat": 38.4624,
+        "lng": 23.5971,
+        "note": "晚年/逝世于Chalcis"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q4604",
+    "qid": "Q4604",
+    "source": "wikidata",
+    "sitelinks": 316,
+    "name": "孔子",
+    "short": "孔",
+    "era": "鲁国",
+    "birth": -550,
+    "death": -478,
+    "timeline": [
+      {
+        "start": -550,
+        "end": -514,
+        "place": "曲阜市",
+        "lat": 35.6,
+        "lng": 116.9833,
+        "note": "出生于曲阜市 · 中国古代思想家"
+      },
+      {
+        "start": -513,
+        "end": -478,
+        "place": "泗水",
+        "lat": 35.2253,
+        "lng": 116.6536,
+        "note": "晚年/逝世于泗水"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9061",
+    "qid": "Q9061",
+    "source": "wikidata",
+    "sitelinks": 314,
+    "name": "卡尔·马克思",
+    "short": "马",
+    "era": "无国籍",
+    "birth": 1818,
+    "death": 1883,
+    "timeline": [
+      {
+        "start": 1818,
+        "end": 1834,
+        "place": "特里尔",
+        "lat": 49.7557,
+        "lng": 6.6394,
+        "note": "出生于特里尔 · 德国哲学家、经济学家、历史学家、社会学家、政…"
+      },
+      {
+        "start": 1835,
+        "end": 1835,
+        "place": "波恩大学",
+        "lat": 50.7339,
+        "lng": 7.1022,
+        "note": "求学于波恩大学"
+      },
+      {
+        "start": 1836,
+        "end": 1842,
+        "place": "柏林洪堡大学",
+        "lat": 52.5181,
+        "lng": 13.3933,
+        "note": "求学于柏林洪堡大学"
+      },
+      {
+        "start": 1843,
+        "end": 1844,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      },
+      {
+        "start": 1845,
+        "end": 1847,
+        "place": "The Swan",
+        "lat": 50.8462,
+        "lng": 4.3525,
+        "note": "居于The Swan"
+      },
+      {
+        "start": 1848,
+        "end": 1848,
+        "place": "科隆",
+        "lat": 50.9422,
+        "lng": 6.9578,
+        "note": "工作于科隆"
+      },
+      {
+        "start": 1849,
+        "end": 1883,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "居于伦敦"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q762",
+    "qid": "Q762",
+    "source": "wikidata",
+    "sitelinks": 309,
+    "name": "列奥纳多·达·芬奇",
+    "short": "芬",
+    "era": "意大利",
+    "birth": 1452,
+    "death": 1519,
+    "timeline": [
+      {
+        "start": 1452,
+        "end": 1468,
+        "place": "Anchiano",
+        "lat": 43.7992,
+        "lng": 10.9381,
+        "note": "出生于Anchiano · 意大利文艺复兴时期的画家、雕刻家、建筑师、音…"
+      },
+      {
+        "start": 1469,
+        "end": 1481,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "居于佛罗伦萨"
+      },
+      {
+        "start": 1482,
+        "end": 1499,
+        "place": "米兰",
+        "lat": 45.4669,
+        "lng": 9.19,
+        "note": "居于米兰"
+      },
+      {
+        "start": 1500,
+        "end": 1500,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "居于佛罗伦萨"
+      },
+      {
+        "start": 1501,
+        "end": 1519,
+        "place": "克洛吕塞城堡",
+        "lat": 47.4102,
+        "lng": 0.992,
+        "note": "晚年/逝世于克洛吕塞城堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9960",
+    "qid": "Q9960",
+    "source": "wikidata",
+    "sitelinks": 306,
+    "name": "罗纳德·里根",
+    "short": "里",
+    "era": "美国",
+    "birth": 1911,
+    "death": 2004,
+    "timeline": [
+      {
+        "start": 1911,
+        "end": 1919,
+        "place": "隆纳·雷根出生地",
+        "lat": 41.6311,
+        "lng": -89.7858,
+        "note": "出生于隆纳·雷根出生地 · 第四十任美国总统"
+      },
+      {
+        "start": 1920,
+        "end": 1927,
+        "place": "Ronald Reagan Boyhood Home",
+        "lat": 41.8365,
+        "lng": -89.4809,
+        "note": "居于Ronald Reagan Boyhood Home"
+      },
+      {
+        "start": 1928,
+        "end": 1932,
+        "place": "尤里卡学院",
+        "lat": 40.7139,
+        "lng": -89.2675,
+        "note": "求学于尤里卡学院"
+      },
+      {
+        "start": 1933,
+        "end": 1936,
+        "place": "得梅因",
+        "lat": 41.5908,
+        "lng": -93.6208,
+        "note": "工作于得梅因"
+      },
+      {
+        "start": 1937,
+        "end": 1941,
+        "place": "好莱坞",
+        "lat": 34.0983,
+        "lng": -118.3267,
+        "note": "工作于好莱坞"
+      },
+      {
+        "start": 1942,
+        "end": 1944,
+        "place": "梅森堡",
+        "lat": 37.8078,
+        "lng": -122.4297,
+        "note": "工作于梅森堡"
+      },
+      {
+        "start": 1945,
+        "end": 1966,
+        "place": "麦克阿瑟堡",
+        "lat": 33.712,
+        "lng": -118.2962,
+        "note": "工作于麦克阿瑟堡"
+      },
+      {
+        "start": 1967,
+        "end": 1980,
+        "place": "萨克拉门托",
+        "lat": 38.5811,
+        "lng": -121.4939,
+        "note": "工作于萨克拉门托"
+      },
+      {
+        "start": 1981,
+        "end": 1989,
+        "place": "华盛顿哥伦比亚特区",
+        "lat": 38.895,
+        "lng": -77.0367,
+        "note": "工作于华盛顿哥伦比亚特区"
+      },
+      {
+        "start": 1990,
+        "end": 2004,
+        "place": "贝沙湾",
+        "lat": 34.0833,
+        "lng": -118.4478,
+        "note": "晚年/逝世于贝沙湾"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q935",
+    "qid": "Q935",
+    "source": "wikidata",
+    "sitelinks": 305,
+    "name": "艾萨克·牛顿",
+    "short": "牛",
+    "era": "英国",
+    "birth": 1643,
+    "death": 1727,
+    "timeline": [
+      {
+        "start": 1643,
+        "end": 1654,
+        "place": "伍尔索普庄园",
+        "lat": 52.8092,
+        "lng": -0.6306,
+        "note": "出生于伍尔索普庄园 · 英格兰物理学家、数学家、天文学家和自然哲学家"
+      },
+      {
+        "start": 1655,
+        "end": 1660,
+        "place": "国王中学",
+        "lat": 52.9156,
+        "lng": -0.6409,
+        "note": "求学于国王中学"
+      },
+      {
+        "start": 1661,
+        "end": 1668,
+        "place": "剑桥大学三一学院",
+        "lat": 52.2069,
+        "lng": 0.1169,
+        "note": "求学于剑桥大学三一学院"
+      },
+      {
+        "start": 1669,
+        "end": 1727,
+        "place": "肯辛顿",
+        "lat": 51.5004,
+        "lng": -0.1909,
+        "note": "晚年/逝世于肯辛顿"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q859",
+    "qid": "Q859",
+    "source": "wikidata",
+    "sitelinks": 304,
+    "name": "柏拉图",
+    "short": "柏",
+    "era": "古雅典",
+    "birth": -428,
+    "death": -348,
+    "timeline": [
+      {
+        "start": -428,
+        "end": -348,
+        "place": "雅典",
+        "lat": 37.9842,
+        "lng": 23.7281,
+        "note": "生平主要关联地：雅典 · 古希腊哲学家"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q91",
+    "qid": "Q91",
+    "source": "wikidata",
+    "sitelinks": 299,
+    "name": "亚伯拉罕·林肯",
+    "short": "林",
+    "era": "美国",
+    "birth": 1809,
+    "death": 1865,
+    "timeline": [
+      {
+        "start": 1809,
+        "end": 1826,
+        "place": "霍金维尔",
+        "lat": 37.5711,
+        "lng": -85.7386,
+        "note": "出生于霍金维尔 · 第16任美国总统"
+      },
+      {
+        "start": 1827,
+        "end": 1864,
+        "place": "斯普林菲尔德",
+        "lat": 39.7975,
+        "lng": -89.645,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1865,
+        "end": 1865,
+        "place": "华盛顿哥伦比亚特区",
+        "lat": 38.895,
+        "lng": -77.0367,
+        "note": "晚年/逝世于华盛顿哥伦比亚特区"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8023",
+    "qid": "Q8023",
+    "source": "wikidata",
+    "sitelinks": 299,
+    "name": "纳尔逊·曼德拉",
+    "short": "曼",
+    "era": "南非",
+    "birth": 1918,
+    "death": 2013,
+    "timeline": [
+      {
+        "start": 1918,
+        "end": 1948,
+        "place": "姆维佐",
+        "lat": -31.95,
+        "lng": 28.516,
+        "note": "出生于姆维佐 · 第1任南非总统、反种族隔离革命家"
+      },
+      {
+        "start": 1949,
+        "end": 2012,
+        "place": "南非",
+        "lat": -29.0,
+        "lng": 24.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 2013,
+        "end": 2013,
+        "place": "约翰内斯堡",
+        "lat": -26.2044,
+        "lng": 28.0416,
+        "note": "晚年/逝世于约翰内斯堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1394",
+    "qid": "Q1394",
+    "source": "wikidata",
+    "sitelinks": 297,
+    "name": "列宁",
+    "short": "列",
+    "era": "俄国",
+    "birth": 1870,
+    "death": 1924,
+    "timeline": [
+      {
+        "start": 1870,
+        "end": 1887,
+        "place": "乌里扬诺夫斯克",
+        "lat": 54.3167,
+        "lng": 48.3667,
+        "note": "出生于乌里扬诺夫斯克 · 俄国无产阶级革命家、苏联缔造者"
+      },
+      {
+        "start": 1888,
+        "end": 1889,
+        "place": "帝国喀山大学",
+        "lat": 55.7908,
+        "lng": 49.1215,
+        "note": "求学于帝国喀山大学"
+      },
+      {
+        "start": 1890,
+        "end": 1896,
+        "place": "Faculty of Law, Saint Petersburg State University",
+        "lat": 59.9342,
+        "lng": 30.2622,
+        "note": "求学于Faculty of Law, Saint Petersburg State University"
+      },
+      {
+        "start": 1897,
+        "end": 1899,
+        "place": "舒申斯克",
+        "lat": 53.3258,
+        "lng": 91.9394,
+        "note": "居于舒申斯克"
+      },
+      {
+        "start": 1900,
+        "end": 1901,
+        "place": "波多利斯克",
+        "lat": 55.4311,
+        "lng": 37.5456,
+        "note": "居于波多利斯克"
+      },
+      {
+        "start": 1902,
+        "end": 1903,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "居于伦敦"
+      },
+      {
+        "start": 1904,
+        "end": 1924,
+        "place": "高尔基列宁斯克庄园",
+        "lat": 55.5047,
+        "lng": 37.7645,
+        "note": "晚年/逝世于高尔基列宁斯克庄园"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9458",
+    "qid": "Q9458",
+    "source": "wikidata",
+    "sitelinks": 293,
+    "name": "穆罕默德",
+    "short": "穆",
+    "era": "世界",
+    "birth": 571,
+    "death": 632,
+    "timeline": [
+      {
+        "start": 571,
+        "end": 621,
+        "place": "麦加",
+        "lat": 21.4225,
+        "lng": 39.8261,
+        "note": "出生于麦加 · 阿拉伯政治领袖和伊斯兰教的创始人"
+      },
+      {
+        "start": 622,
+        "end": 632,
+        "place": "麦地那",
+        "lat": 24.47,
+        "lng": 39.61,
+        "note": "居于麦地那"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q517",
+    "qid": "Q517",
+    "source": "wikidata",
+    "sitelinks": 289,
+    "name": "拿破仑",
+    "short": "拿",
+    "era": "法国",
+    "birth": 1769,
+    "death": 1821,
+    "timeline": [
+      {
+        "start": 1769,
+        "end": 1783,
+        "place": "阿雅克肖",
+        "lat": 41.9256,
+        "lng": 8.7364,
+        "note": "居于阿雅克肖 · 法国军事家与政治家"
+      },
+      {
+        "start": 1784,
+        "end": 1813,
+        "place": "军事学校",
+        "lat": 48.8525,
+        "lng": 2.3036,
+        "note": "求学于军事学校"
+      },
+      {
+        "start": 1814,
+        "end": 1814,
+        "place": "厄尔巴岛",
+        "lat": 42.78,
+        "lng": 10.275,
+        "note": "居于厄尔巴岛"
+      },
+      {
+        "start": 1815,
+        "end": 1821,
+        "place": "圣赫勒拿",
+        "lat": -15.965,
+        "lng": -5.715,
+        "note": "居于圣赫勒拿"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1001",
+    "qid": "Q1001",
+    "source": "wikidata",
+    "sitelinks": 289,
+    "name": "圣雄甘地",
+    "short": "圣",
+    "era": "印度",
+    "birth": 1869,
+    "death": 1948,
+    "timeline": [
+      {
+        "start": 1869,
+        "end": 1876,
+        "place": "坡尔班达尔",
+        "lat": 21.6425,
+        "lng": 69.6047,
+        "note": "出生于坡尔班达尔 · 印度民族主义运动和国大党领袖"
+      },
+      {
+        "start": 1877,
+        "end": 1887,
+        "place": "Mahatma Gandhi Museum",
+        "lat": 22.2985,
+        "lng": 70.8021,
+        "note": "求学于Mahatma Gandhi Museum"
+      },
+      {
+        "start": 1888,
+        "end": 1890,
+        "place": "伦敦大学学院",
+        "lat": 51.5247,
+        "lng": -0.1336,
+        "note": "求学于伦敦大学学院"
+      },
+      {
+        "start": 1891,
+        "end": 1892,
+        "place": "印度",
+        "lat": 22.8,
+        "lng": 83.0,
+        "note": "居于印度"
+      },
+      {
+        "start": 1893,
+        "end": 1915,
+        "place": "南非",
+        "lat": -29.0,
+        "lng": 24.0,
+        "note": "居于南非"
+      },
+      {
+        "start": 1916,
+        "end": 1948,
+        "place": "甘地纪念馆",
+        "lat": 28.6019,
+        "lng": 77.2144,
+        "note": "晚年/逝世于甘地纪念馆"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1048",
+    "qid": "Q1048",
+    "source": "wikidata",
+    "sitelinks": 286,
+    "name": "凯撒",
+    "short": "凯",
+    "era": "古罗马",
+    "birth": -99,
+    "death": -43,
+    "timeline": [
+      {
+        "start": -99,
+        "end": -43,
+        "place": "苏布拉",
+        "lat": 41.8967,
+        "lng": 12.4967,
+        "note": "生平主要关联地：苏布拉 · 古罗马帝国的奠基者和独裁者"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7243",
+    "qid": "Q7243",
+    "source": "wikidata",
+    "sitelinks": 283,
+    "name": "列夫·托尔斯泰",
+    "short": "托",
+    "era": "俄国",
+    "birth": 1828,
+    "death": 1910,
+    "timeline": [
+      {
+        "start": 1828,
+        "end": 1844,
+        "place": "亚斯纳亚波利亚纳",
+        "lat": 54.0751,
+        "lng": 37.5264,
+        "note": "出生于亚斯纳亚波利亚纳 · 俄国作家（1828－1910）"
+      },
+      {
+        "start": 1845,
+        "end": 1846,
+        "place": "Tolstoy Urama, 25/68",
+        "lat": 55.796,
+        "lng": 49.1387,
+        "note": "居于Tolstoy Urama, 25/68"
+      },
+      {
+        "start": 1847,
+        "end": 1910,
+        "place": "阿斯塔波沃",
+        "lat": 53.2075,
+        "lng": 39.5375,
+        "note": "晚年/逝世于阿斯塔波沃"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5879",
+    "qid": "Q5879",
+    "source": "wikidata",
+    "sitelinks": 281,
+    "name": "约翰·沃尔夫冈·冯·歌德",
+    "short": "歌",
+    "era": "萨克森-魏玛-艾森纳赫",
+    "birth": 1749,
+    "death": 1832,
+    "timeline": [
+      {
+        "start": 1749,
+        "end": 1769,
+        "place": "美因河畔法兰克福",
+        "lat": 50.1106,
+        "lng": 8.6822,
+        "note": "出生于美因河畔法兰克福 · 德国作家、艺术家、政治家（1749－1832…"
+      },
+      {
+        "start": 1770,
+        "end": 1771,
+        "place": "斯特拉斯堡大学",
+        "lat": 48.5803,
+        "lng": 7.7644,
+        "note": "求学于斯特拉斯堡大学"
+      },
+      {
+        "start": 1772,
+        "end": 1832,
+        "place": "魏玛",
+        "lat": 50.9811,
+        "lng": 11.3294,
+        "note": "晚年/逝世于魏玛"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1035",
+    "qid": "Q1035",
+    "source": "wikidata",
+    "sitelinks": 281,
+    "name": "查尔斯·达尔文",
+    "short": "达",
+    "era": "英国",
+    "birth": 1809,
+    "death": 1882,
+    "timeline": [
+      {
+        "start": 1809,
+        "end": 1824,
+        "place": "什鲁斯伯里",
+        "lat": 52.7081,
+        "lng": -2.7544,
+        "note": "出生于什鲁斯伯里 · 19世纪英国博物学家和生物学家"
+      },
+      {
+        "start": 1825,
+        "end": 1827,
+        "place": "爱丁堡大学",
+        "lat": 55.9474,
+        "lng": -3.1872,
+        "note": "求学于爱丁堡大学"
+      },
+      {
+        "start": 1828,
+        "end": 1828,
+        "place": "剑桥大学",
+        "lat": 52.2054,
+        "lng": 0.1132,
+        "note": "求学于剑桥大学"
+      },
+      {
+        "start": 1829,
+        "end": 1882,
+        "place": "什鲁斯伯里",
+        "lat": 52.7081,
+        "lng": -2.7544,
+        "note": "晚年/逝世于什鲁斯伯里"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q855",
+    "qid": "Q855",
+    "source": "wikidata",
+    "sitelinks": 281,
+    "name": "约瑟夫·斯大林",
+    "short": "斯",
+    "era": "俄国",
+    "birth": 1878,
+    "death": 1953,
+    "timeline": [
+      {
+        "start": 1878,
+        "end": 1893,
+        "place": "哥里",
+        "lat": 41.9817,
+        "lng": 44.1124,
+        "note": "出生于哥里 · 苏联共产党中央委员会总书记"
+      },
+      {
+        "start": 1894,
+        "end": 1899,
+        "place": "第比利斯圣灵神学校",
+        "lat": 41.6911,
+        "lng": 44.8068,
+        "note": "求学于第比利斯圣灵神学校"
+      },
+      {
+        "start": 1900,
+        "end": 1953,
+        "place": "昆次伏别墅",
+        "lat": 55.7243,
+        "lng": 37.4853,
+        "note": "晚年/逝世于昆次伏别墅"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q913",
+    "qid": "Q913",
+    "source": "wikidata",
+    "sitelinks": 278,
+    "name": "苏格拉底",
+    "short": "苏",
+    "era": "古雅典",
+    "birth": -469,
+    "death": -398,
+    "timeline": [
+      {
+        "start": -469,
+        "end": -398,
+        "place": "阿罗裴克",
+        "lat": 37.95,
+        "lng": 23.75,
+        "note": "生平主要关联地：阿罗裴克 · 古希腊哲学家"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q23",
+    "qid": "Q23",
+    "source": "wikidata",
+    "sitelinks": 275,
+    "name": "乔治·华盛顿",
+    "short": "华",
+    "era": "英国",
+    "birth": 1732,
+    "death": 1799,
+    "timeline": [
+      {
+        "start": 1732,
+        "end": 1753,
+        "place": "乔治·华盛顿出生地国家名胜",
+        "lat": 38.1861,
+        "lng": -76.9306,
+        "note": "出生于乔治·华盛顿出生地国家名胜 · 第1任美国总统"
+      },
+      {
+        "start": 1754,
+        "end": 1798,
+        "place": "费城",
+        "lat": 39.9528,
+        "lng": -75.1636,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1799,
+        "end": 1799,
+        "place": "维农山庄",
+        "lat": 38.7078,
+        "lng": -77.0861,
+        "note": "晚年/逝世于维农山庄"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q254",
+    "qid": "Q254",
+    "source": "wikidata",
+    "sitelinks": 275,
+    "name": "沃尔夫冈·阿玛多伊斯·莫扎特",
+    "short": "莫",
+    "era": "萨尔茨堡大主教国",
+    "birth": 1756,
+    "death": 1791,
+    "timeline": [
+      {
+        "start": 1756,
+        "end": 1773,
+        "place": "萨尔茨堡",
+        "lat": 47.8,
+        "lng": 13.045,
+        "note": "出生于萨尔茨堡 · 欧洲古典主义音乐作曲家"
+      },
+      {
+        "start": 1774,
+        "end": 1790,
+        "place": "奥洛穆茨",
+        "lat": 49.5939,
+        "lng": 17.2508,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1791,
+        "end": 1791,
+        "place": "维也纳",
+        "lat": 48.2083,
+        "lng": 16.3725,
+        "note": "晚年/逝世于维也纳"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q255",
+    "qid": "Q255",
+    "source": "wikidata",
+    "sitelinks": 275,
+    "name": "路德维希·范·贝多芬",
+    "short": "贝",
+    "era": "奥地利",
+    "birth": 1770,
+    "death": 1827,
+    "timeline": [
+      {
+        "start": 1770,
+        "end": 1788,
+        "place": "波恩",
+        "lat": 50.7353,
+        "lng": 7.1022,
+        "note": "出生于波恩 · 德意志作曲家、钢琴演奏家"
+      },
+      {
+        "start": 1789,
+        "end": 1826,
+        "place": "默德灵",
+        "lat": 48.0856,
+        "lng": 16.2831,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1827,
+        "end": 1827,
+        "place": "维也纳",
+        "lat": 48.2083,
+        "lng": 16.3725,
+        "note": "晚年/逝世于维也纳"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1067",
+    "qid": "Q1067",
+    "source": "wikidata",
+    "sitelinks": 273,
+    "name": "但丁·阿利吉耶里",
+    "short": "阿",
+    "era": "意大利",
+    "birth": 1265,
+    "death": 1321,
+    "timeline": [
+      {
+        "start": 1265,
+        "end": 1285,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "出生于佛罗伦萨 · 意大利中世纪诗人"
+      },
+      {
+        "start": 1286,
+        "end": 1308,
+        "place": "博洛尼亚",
+        "lat": 44.4939,
+        "lng": 11.3428,
+        "note": "居于博洛尼亚"
+      },
+      {
+        "start": 1309,
+        "end": 1312,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      },
+      {
+        "start": 1313,
+        "end": 1317,
+        "place": "维罗纳",
+        "lat": 45.4386,
+        "lng": 10.9928,
+        "note": "居于维罗纳"
+      },
+      {
+        "start": 1318,
+        "end": 1321,
+        "place": "拉韦纳",
+        "lat": 44.4161,
+        "lng": 12.2017,
+        "note": "居于拉韦纳"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q307",
+    "qid": "Q307",
+    "source": "wikidata",
+    "sitelinks": 271,
+    "name": "伽利略·伽利莱",
+    "short": "伽",
+    "era": "托斯卡纳大公国",
+    "birth": 1564,
+    "death": 1642,
+    "timeline": [
+      {
+        "start": 1564,
+        "end": 1585,
+        "place": "比萨",
+        "lat": 43.7167,
+        "lng": 10.4,
+        "note": "出生于比萨 · 意大利物理学家、数学家、天文学家及哲学家"
+      },
+      {
+        "start": 1586,
+        "end": 1642,
+        "place": "阿切特里",
+        "lat": 43.7548,
+        "lng": 11.2518,
+        "note": "晚年/逝世于阿切特里"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q535",
+    "qid": "Q535",
+    "source": "wikidata",
+    "sitelinks": 269,
+    "name": "维克多·雨果",
+    "short": "雨",
+    "era": "法国",
+    "birth": 1802,
+    "death": 1885,
+    "timeline": [
+      {
+        "start": 1802,
+        "end": 1810,
+        "place": "贝桑松",
+        "lat": 47.2422,
+        "lng": 6.0214,
+        "note": "出生于贝桑松 · 法国浪漫主义作家"
+      },
+      {
+        "start": 1811,
+        "end": 1831,
+        "place": "Calle de la Reina, Madrid",
+        "lat": 40.42,
+        "lng": -3.699,
+        "note": "居于Calle de la Reina, Madrid"
+      },
+      {
+        "start": 1832,
+        "end": 1851,
+        "place": "孚日广场",
+        "lat": 48.8556,
+        "lng": 2.3656,
+        "note": "居于孚日广场"
+      },
+      {
+        "start": 1852,
+        "end": 1855,
+        "place": "Maison du Moulin à vent - De Windmolen",
+        "lat": 50.8463,
+        "lng": 4.3532,
+        "note": "居于Maison du Moulin à vent - De Windmolen"
+      },
+      {
+        "start": 1856,
+        "end": 1877,
+        "place": "Hauteville House",
+        "lat": 49.4513,
+        "lng": -2.5377,
+        "note": "居于Hauteville House"
+      },
+      {
+        "start": 1878,
+        "end": 1885,
+        "place": "雨果大街",
+        "lat": 48.869,
+        "lng": 2.2838,
+        "note": "居于雨果大街"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5582",
+    "qid": "Q5582",
+    "source": "wikidata",
+    "sitelinks": 268,
+    "name": "文森特·梵高",
+    "short": "梵",
+    "era": "荷兰",
+    "birth": 1853,
+    "death": 1890,
+    "timeline": [
+      {
+        "start": 1853,
+        "end": 1865,
+        "place": "津德尔特",
+        "lat": 51.4703,
+        "lng": 4.66,
+        "note": "出生于津德尔特 · 后印象派荷兰艺术家（1853－1890）"
+      },
+      {
+        "start": 1866,
+        "end": 1868,
+        "place": "蒂尔堡",
+        "lat": 51.5572,
+        "lng": 5.0911,
+        "note": "工作于蒂尔堡"
+      },
+      {
+        "start": 1869,
+        "end": 1872,
+        "place": "海牙",
+        "lat": 52.08,
+        "lng": 4.31,
+        "note": "工作于海牙"
+      },
+      {
+        "start": 1873,
+        "end": 1874,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "工作于伦敦"
+      },
+      {
+        "start": 1875,
+        "end": 1875,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "工作于巴黎"
+      },
+      {
+        "start": 1876,
+        "end": 1876,
+        "place": "拉姆斯盖特",
+        "lat": 51.3439,
+        "lng": 1.404,
+        "note": "工作于拉姆斯盖特"
+      },
+      {
+        "start": 1877,
+        "end": 1877,
+        "place": "多德雷赫特",
+        "lat": 51.7958,
+        "lng": 4.6783,
+        "note": "工作于多德雷赫特"
+      },
+      {
+        "start": 1878,
+        "end": 1878,
+        "place": "博里纳日",
+        "lat": 50.4333,
+        "lng": 3.8333,
+        "note": "工作于博里纳日"
+      },
+      {
+        "start": 1879,
+        "end": 1879,
+        "place": "Maison Van Gogh",
+        "lat": 50.4414,
+        "lng": 3.9253,
+        "note": "工作于Maison Van Gogh"
+      },
+      {
+        "start": 1880,
+        "end": 1880,
+        "place": "布鲁塞尔",
+        "lat": 50.8467,
+        "lng": 4.3517,
+        "note": "工作于布鲁塞尔"
+      },
+      {
+        "start": 1881,
+        "end": 1882,
+        "place": "埃滕-勒尔",
+        "lat": 51.5706,
+        "lng": 4.6356,
+        "note": "工作于埃滕-勒尔"
+      },
+      {
+        "start": 1883,
+        "end": 1884,
+        "place": "霍赫芬",
+        "lat": 52.7167,
+        "lng": 6.4667,
+        "note": "工作于霍赫芬"
+      },
+      {
+        "start": 1885,
+        "end": 1885,
+        "place": "安特卫普",
+        "lat": 51.2211,
+        "lng": 4.3997,
+        "note": "工作于安特卫普"
+      },
+      {
+        "start": 1886,
+        "end": 1887,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "工作于巴黎"
+      },
+      {
+        "start": 1888,
+        "end": 1888,
+        "place": "阿尔勒",
+        "lat": 43.6769,
+        "lng": 4.6286,
+        "note": "工作于阿尔勒"
+      },
+      {
+        "start": 1889,
+        "end": 1889,
+        "place": "普罗旺斯地区圣雷米",
+        "lat": 43.7894,
+        "lng": 4.8317,
+        "note": "工作于普罗旺斯地区圣雷米"
+      },
+      {
+        "start": 1890,
+        "end": 1890,
+        "place": "瓦兹河畔欧韦尔",
+        "lat": 49.0717,
+        "lng": 2.1742,
+        "note": "工作于瓦兹河畔欧韦尔"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8409",
+    "qid": "Q8409",
+    "source": "wikidata",
+    "sitelinks": 267,
+    "name": "亚历山大大帝",
+    "short": "亚",
+    "era": "古希腊",
+    "birth": -355,
+    "death": -322,
+    "timeline": [
+      {
+        "start": -355,
+        "end": -339,
+        "place": "培拉",
+        "lat": 40.76,
+        "lng": 22.5256,
+        "note": "出生于培拉 · 前336年至前323年马其顿国王"
+      },
+      {
+        "start": -338,
+        "end": -322,
+        "place": "巴比伦",
+        "lat": 32.5229,
+        "lng": 44.4241,
+        "note": "晚年/逝世于巴比伦"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8016",
+    "qid": "Q8016",
+    "source": "wikidata",
+    "sitelinks": 266,
+    "name": "温斯顿·丘吉尔",
+    "short": "丘",
+    "era": "英国",
+    "birth": 1874,
+    "death": 1965,
+    "timeline": [
+      {
+        "start": 1874,
+        "end": 1903,
+        "place": "布莱尼姆宫",
+        "lat": 51.8414,
+        "lng": -1.3609,
+        "note": "出生于布莱尼姆宫 · 英国政治家、军事家、作家、前首相"
+      },
+      {
+        "start": 1904,
+        "end": 1964,
+        "place": "都柏林",
+        "lat": 53.3497,
+        "lng": -6.2603,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1965,
+        "end": 1965,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "晚年/逝世于伦敦"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5593",
+    "qid": "Q5593",
+    "source": "wikidata",
+    "sitelinks": 266,
+    "name": "巴勃罗·毕加索",
+    "short": "毕",
+    "era": "西班牙",
+    "birth": 1881,
+    "death": 1973,
+    "timeline": [
+      {
+        "start": 1881,
+        "end": 1894,
+        "place": "马拉加",
+        "lat": 36.7167,
+        "lng": -4.4167,
+        "note": "出生于马拉加 · 西班牙画家"
+      },
+      {
+        "start": 1895,
+        "end": 1896,
+        "place": "巴塞罗那",
+        "lat": 41.3825,
+        "lng": 2.1769,
+        "note": "居于巴塞罗那"
+      },
+      {
+        "start": 1897,
+        "end": 1957,
+        "place": "皇家圣费尔南多美术学院",
+        "lat": 40.4178,
+        "lng": -3.7007,
+        "note": "求学于皇家圣费尔南多美术学院"
+      },
+      {
+        "start": 1958,
+        "end": 1960,
+        "place": "沃韦纳尔盖城堡",
+        "lat": 43.5539,
+        "lng": 5.6039,
+        "note": "居于沃韦纳尔盖城堡"
+      },
+      {
+        "start": 1961,
+        "end": 1973,
+        "place": "Mas Notre-Dame-de-Vie de Mougins",
+        "lat": 43.5949,
+        "lng": 7.0051,
+        "note": "居于Mas Notre-Dame-de-Vie de Mougins"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q882",
+    "qid": "Q882",
+    "source": "wikidata",
+    "sitelinks": 266,
+    "name": "查理·卓别林",
+    "short": "卓",
+    "era": "英国",
+    "birth": 1889,
+    "death": 1977,
+    "timeline": [
+      {
+        "start": 1889,
+        "end": 1913,
+        "place": "沃尔沃思",
+        "lat": 51.4898,
+        "lng": -0.0905,
+        "note": "出生于沃尔沃思 · 英国喜剧演员 (1889–1977)"
+      },
+      {
+        "start": 1914,
+        "end": 1952,
+        "place": "洛杉矶",
+        "lat": 34.0522,
+        "lng": -118.2437,
+        "note": "工作于洛杉矶"
+      },
+      {
+        "start": 1953,
+        "end": 1977,
+        "place": "Manoir de Ban: Manor house and park",
+        "lat": 46.4754,
+        "lng": 6.8514,
+        "note": "居于Manoir de Ban: Manor house and park"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9554",
+    "qid": "Q9554",
+    "source": "wikidata",
+    "sitelinks": 261,
+    "name": "马丁·路德",
+    "short": "路",
+    "era": "德国",
+    "birth": 1483,
+    "death": 1546,
+    "timeline": [
+      {
+        "start": 1483,
+        "end": 1496,
+        "place": "艾斯莱本",
+        "lat": 51.5167,
+        "lng": 11.55,
+        "note": "出生于艾斯莱本 · 神学家（1483—1546）"
+      },
+      {
+        "start": 1497,
+        "end": 1497,
+        "place": "马格德堡",
+        "lat": 52.1316,
+        "lng": 11.64,
+        "note": "居于马格德堡"
+      },
+      {
+        "start": 1498,
+        "end": 1500,
+        "place": "爱森纳赫",
+        "lat": 50.9747,
+        "lng": 10.3244,
+        "note": "居于爱森纳赫"
+      },
+      {
+        "start": 1501,
+        "end": 1507,
+        "place": "爱尔福特",
+        "lat": 50.9781,
+        "lng": 11.0289,
+        "note": "居于爱尔福特"
+      },
+      {
+        "start": 1508,
+        "end": 1520,
+        "place": "维滕贝格",
+        "lat": 51.8671,
+        "lng": 12.6484,
+        "note": "居于维滕贝格"
+      },
+      {
+        "start": 1521,
+        "end": 1522,
+        "place": "瓦尔特堡",
+        "lat": 50.9661,
+        "lng": 10.3064,
+        "note": "居于瓦尔特堡"
+      },
+      {
+        "start": 1523,
+        "end": 1546,
+        "place": "艾斯莱本",
+        "lat": 51.5167,
+        "lng": 11.55,
+        "note": "晚年/逝世于艾斯莱本"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5592",
+    "qid": "Q5592",
+    "source": "wikidata",
+    "sitelinks": 260,
+    "name": "米开朗琪罗",
+    "short": "米",
+    "era": "意大利",
+    "birth": 1475,
+    "death": 1564,
+    "timeline": [
+      {
+        "start": 1475,
+        "end": 1486,
+        "place": "卡普雷塞-米开朗基罗",
+        "lat": 43.6408,
+        "lng": 11.9858,
+        "note": "出生于卡普雷塞-米开朗基罗 · 意大利艺术家、雕刻家、画家和建筑师（1475…"
+      },
+      {
+        "start": 1487,
+        "end": 1493,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "工作于佛罗伦萨"
+      },
+      {
+        "start": 1494,
+        "end": 1495,
+        "place": "博洛尼亚",
+        "lat": 44.4939,
+        "lng": 11.3428,
+        "note": "工作于博洛尼亚"
+      },
+      {
+        "start": 1496,
+        "end": 1500,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "工作于罗马"
+      },
+      {
+        "start": 1501,
+        "end": 1504,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "工作于佛罗伦萨"
+      },
+      {
+        "start": 1505,
+        "end": 1505,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "工作于罗马"
+      },
+      {
+        "start": 1506,
+        "end": 1507,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "工作于佛罗伦萨"
+      },
+      {
+        "start": 1508,
+        "end": 1515,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "工作于罗马"
+      },
+      {
+        "start": 1516,
+        "end": 1531,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "工作于佛罗伦萨"
+      },
+      {
+        "start": 1532,
+        "end": 1532,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "工作于罗马"
+      },
+      {
+        "start": 1533,
+        "end": 1533,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "工作于佛罗伦萨"
+      },
+      {
+        "start": 1534,
+        "end": 1564,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "工作于罗马"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1339",
+    "qid": "Q1339",
+    "source": "wikidata",
+    "sitelinks": 259,
+    "name": "约翰·塞巴斯蒂安·巴赫",
+    "short": "巴",
+    "era": "德国",
+    "birth": 1685,
+    "death": 1750,
+    "timeline": [
+      {
+        "start": 1685,
+        "end": 1705,
+        "place": "爱森纳赫",
+        "lat": 50.9747,
+        "lng": 10.3244,
+        "note": "出生于爱森纳赫 · 巴洛克时期德国作曲家（1685－1750）"
+      },
+      {
+        "start": 1706,
+        "end": 1749,
+        "place": "米尔豪森",
+        "lat": 51.2167,
+        "lng": 10.45,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1750,
+        "end": 1750,
+        "place": "莱比锡",
+        "lat": 51.3406,
+        "lng": 12.3747,
+        "note": "晚年/逝世于莱比锡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9068",
+    "qid": "Q9068",
+    "source": "wikidata",
+    "sitelinks": 259,
+    "name": "伏尔泰",
+    "short": "伏",
+    "era": "法国",
+    "birth": 1694,
+    "death": 1778,
+    "timeline": [
+      {
+        "start": 1694,
+        "end": 1721,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "出生于巴黎 · 法国启蒙时代思想家、哲学家、文学家"
+      },
+      {
+        "start": 1722,
+        "end": 1777,
+        "place": "比克堡",
+        "lat": 52.2608,
+        "lng": 9.0492,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1778,
+        "end": 1778,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "晚年/逝世于巴黎"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q991",
+    "qid": "Q991",
+    "source": "wikidata",
+    "sitelinks": 258,
+    "name": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+    "short": "陀",
+    "era": "俄国",
+    "birth": 1821,
+    "death": 1881,
+    "timeline": [
+      {
+        "start": 1821,
+        "end": 1851,
+        "place": "莫斯科",
+        "lat": 55.7506,
+        "lng": 37.6175,
+        "note": "出生于莫斯科 · 俄国作家"
+      },
+      {
+        "start": 1852,
+        "end": 1881,
+        "place": "圣彼得堡",
+        "lat": 59.95,
+        "lng": 30.3167,
+        "note": "晚年/逝世于圣彼得堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9191",
+    "qid": "Q9191",
+    "source": "wikidata",
+    "sitelinks": 257,
+    "name": "勒内·笛卡儿",
+    "short": "笛",
+    "era": "法国",
+    "birth": 1596,
+    "death": 1650,
+    "timeline": [
+      {
+        "start": 1596,
+        "end": 1613,
+        "place": "笛卡尔",
+        "lat": 46.9736,
+        "lng": 0.6978,
+        "note": "出生于笛卡尔 · 法国哲学家、数学家（1596－1650）"
+      },
+      {
+        "start": 1614,
+        "end": 1649,
+        "place": "拉弗莱什",
+        "lat": 47.6997,
+        "lng": -0.0761,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1650,
+        "end": 1650,
+        "place": "斯德哥尔摩城",
+        "lat": 59.325,
+        "lng": 18.0708,
+        "note": "晚年/逝世于斯德哥尔摩城"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9312",
+    "qid": "Q9312",
+    "source": "wikidata",
+    "sitelinks": 257,
+    "name": "伊曼努尔·康德",
+    "short": "康",
+    "era": "德国",
+    "birth": 1724,
+    "death": 1804,
+    "timeline": [
+      {
+        "start": 1724,
+        "end": 1804,
+        "place": "柯尼斯堡",
+        "lat": 54.7115,
+        "lng": 20.5093,
+        "note": "出生于柯尼斯堡 · 德国哲学家（1724—1804）"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9358",
+    "qid": "Q9358",
+    "source": "wikidata",
+    "sitelinks": 257,
+    "name": "弗里德里希·尼采",
+    "short": "尼",
+    "era": "德国",
+    "birth": 1844,
+    "death": 1900,
+    "timeline": [
+      {
+        "start": 1844,
+        "end": 1849,
+        "place": "勒肯",
+        "lat": 51.2408,
+        "lng": 12.1161,
+        "note": "出生于勒肯 · 德国哲学家"
+      },
+      {
+        "start": 1850,
+        "end": 1863,
+        "place": "萨勒河畔瑙姆堡",
+        "lat": 51.1521,
+        "lng": 11.8098,
+        "note": "居于萨勒河畔瑙姆堡"
+      },
+      {
+        "start": 1864,
+        "end": 1865,
+        "place": "波恩大学",
+        "lat": 50.7339,
+        "lng": 7.1022,
+        "note": "求学于波恩大学"
+      },
+      {
+        "start": 1866,
+        "end": 1900,
+        "place": "魏玛",
+        "lat": 50.9811,
+        "lng": 11.3294,
+        "note": "晚年/逝世于魏玛"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8743",
+    "qid": "Q8743",
+    "source": "wikidata",
+    "sitelinks": 257,
+    "name": "托马斯·爱迪生",
+    "short": "爱",
+    "era": "美国",
+    "birth": 1847,
+    "death": 1931,
+    "timeline": [
+      {
+        "start": 1847,
+        "end": 1874,
+        "place": "米兰",
+        "lat": 41.2931,
+        "lng": -82.6011,
+        "note": "出生于米兰 · 美国科学家、企业家、发明家、工程师（Thom…"
+      },
+      {
+        "start": 1875,
+        "end": 1879,
+        "place": "库伯联盟学院",
+        "lat": 40.7293,
+        "lng": -73.9906,
+        "note": "求学于库伯联盟学院"
+      },
+      {
+        "start": 1880,
+        "end": 1931,
+        "place": "西奥兰治",
+        "lat": 40.7986,
+        "lng": -74.2392,
+        "note": "晚年/逝世于西奥兰治"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9682",
+    "qid": "Q9682",
+    "source": "wikidata",
+    "sitelinks": 257,
+    "name": "伊丽莎白二世",
+    "short": "伊",
+    "era": "英国",
+    "birth": 1926,
+    "death": 2022,
+    "timeline": [
+      {
+        "start": 1926,
+        "end": 1957,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "出生于伦敦 · 前大不列颠及北爱尔兰联合王国女王"
+      },
+      {
+        "start": 1958,
+        "end": 2021,
+        "place": "温莎城堡",
+        "lat": 51.4839,
+        "lng": -0.6044,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 2022,
+        "end": 2022,
+        "place": "巴尔莫勒尔城堡",
+        "lat": 57.0407,
+        "lng": -3.2302,
+        "note": "晚年/逝世于巴尔莫勒尔城堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8027",
+    "qid": "Q8027",
+    "source": "wikidata",
+    "sitelinks": 255,
+    "name": "马丁·路德·金",
+    "short": "金",
+    "era": "美国",
+    "birth": 1929,
+    "death": 1968,
+    "timeline": [
+      {
+        "start": 1929,
+        "end": 1947,
+        "place": "亚特兰大",
+        "lat": 33.7544,
+        "lng": -84.3897,
+        "note": "出生于亚特兰大 · 美国牧师和社会运动者"
+      },
+      {
+        "start": 1948,
+        "end": 1950,
+        "place": "克鲁塞斯神学院",
+        "lat": 39.8558,
+        "lng": -75.3714,
+        "note": "求学于克鲁塞斯神学院"
+      },
+      {
+        "start": 1951,
+        "end": 1955,
+        "place": "波士顿大学",
+        "lat": 42.3489,
+        "lng": -71.1003,
+        "note": "求学于波士顿大学"
+      },
+      {
+        "start": 1956,
+        "end": 1968,
+        "place": "孟菲斯",
+        "lat": 35.1461,
+        "lng": -90.0519,
+        "note": "晚年/逝世于孟菲斯"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9215",
+    "qid": "Q9215",
+    "source": "wikidata",
+    "sitelinks": 254,
+    "name": "西格蒙德·弗洛伊德",
+    "short": "弗",
+    "era": "奥地利",
+    "birth": 1856,
+    "death": 1939,
+    "timeline": [
+      {
+        "start": 1856,
+        "end": 1882,
+        "place": "普日博尔",
+        "lat": 49.6409,
+        "lng": 18.145,
+        "note": "出生于普日博尔 · 奥地利心理学家、精神分析学家、哲学家（185…"
+      },
+      {
+        "start": 1883,
+        "end": 1938,
+        "place": "维也纳",
+        "lat": 48.2083,
+        "lng": 16.3725,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1939,
+        "end": 1939,
+        "place": "汉普斯特得",
+        "lat": 51.5541,
+        "lng": -0.1744,
+        "note": "晚年/逝世于汉普斯特得"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7245",
+    "qid": "Q7245",
+    "source": "wikidata",
+    "sitelinks": 253,
+    "name": "马克·吐温",
+    "short": "吐",
+    "era": "美国",
+    "birth": 1835,
+    "death": 1910,
+    "timeline": [
+      {
+        "start": 1835,
+        "end": 1873,
+        "place": "Mark Twain Birthplace State Historic Site",
+        "lat": 39.4936,
+        "lng": -91.7864,
+        "note": "居于Mark Twain Birthplace State Historic Site · 美国幽默作家"
+      },
+      {
+        "start": 1874,
+        "end": 1891,
+        "place": "Mark Twain House",
+        "lat": 41.7671,
+        "lng": -72.7005,
+        "note": "居于Mark Twain House"
+      },
+      {
+        "start": 1892,
+        "end": 1910,
+        "place": "康乃狄克州",
+        "lat": 41.3044,
+        "lng": -73.3928,
+        "note": "晚年/逝世于康乃狄克州"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5152",
+    "qid": "Q5152",
+    "source": "wikidata",
+    "sitelinks": 253,
+    "name": "穆斯塔法·凯末尔·阿塔图尔克",
+    "short": "阿",
+    "era": "奥斯曼",
+    "birth": 1881,
+    "death": 1938,
+    "timeline": [
+      {
+        "start": 1881,
+        "end": 1895,
+        "place": "塞萨洛尼基",
+        "lat": 40.6403,
+        "lng": 22.9356,
+        "note": "出生于塞萨洛尼基 · 土耳其国父（1881年—1938年）"
+      },
+      {
+        "start": 1896,
+        "end": 1898,
+        "place": "莫纳斯提尔军事高中",
+        "lat": 41.0239,
+        "lng": 21.3357,
+        "note": "求学于莫纳斯提尔军事高中"
+      },
+      {
+        "start": 1899,
+        "end": 1902,
+        "place": "土耳其军事学院",
+        "lat": 39.9092,
+        "lng": 32.8456,
+        "note": "求学于土耳其军事学院"
+      },
+      {
+        "start": 1903,
+        "end": 1938,
+        "place": "多尔玛巴赫切宫",
+        "lat": 41.0394,
+        "lng": 29.0017,
+        "note": "晚年/逝世于多尔玛巴赫切宫"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9696",
+    "qid": "Q9696",
+    "source": "wikidata",
+    "sitelinks": 253,
+    "name": "约翰·肯尼迪",
+    "short": "肯",
+    "era": "美国",
+    "birth": 1917,
+    "death": 1963,
+    "timeline": [
+      {
+        "start": 1917,
+        "end": 1929,
+        "place": "比尔街83号",
+        "lat": 42.3458,
+        "lng": -71.1244,
+        "note": "居于比尔街83号 · 1961年至1963年美国第35任总统"
+      },
+      {
+        "start": 1930,
+        "end": 1930,
+        "place": "坎特伯雷中学",
+        "lat": 41.5864,
+        "lng": -73.4126,
+        "note": "求学于坎特伯雷中学"
+      },
+      {
+        "start": 1931,
+        "end": 1934,
+        "place": "乔特学校",
+        "lat": 41.4577,
+        "lng": -72.8097,
+        "note": "求学于乔特学校"
+      },
+      {
+        "start": 1935,
+        "end": 1935,
+        "place": "普林斯顿大学",
+        "lat": 40.3453,
+        "lng": -74.6561,
+        "note": "求学于普林斯顿大学"
+      },
+      {
+        "start": 1936,
+        "end": 1939,
+        "place": "哈佛学院",
+        "lat": 42.374,
+        "lng": -71.117,
+        "note": "求学于哈佛学院"
+      },
+      {
+        "start": 1940,
+        "end": 1941,
+        "place": "斯坦福商学院",
+        "lat": 37.428,
+        "lng": -122.162,
+        "note": "求学于斯坦福商学院"
+      },
+      {
+        "start": 1942,
+        "end": 1963,
+        "place": "帕克兰纪念医院",
+        "lat": 32.8111,
+        "lng": -96.8383,
+        "note": "晚年/逝世于帕克兰纪念医院"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5686",
+    "qid": "Q5686",
+    "source": "wikidata",
+    "sitelinks": 252,
+    "name": "查尔斯·狄更斯",
+    "short": "狄",
+    "era": "英国",
+    "birth": 1812,
+    "death": 1870,
+    "timeline": [
+      {
+        "start": 1812,
+        "end": 1836,
+        "place": "朴次茅斯",
+        "lat": 50.8058,
+        "lng": -1.0872,
+        "note": "出生于朴次茅斯 · 英国作家 (1812–1870)"
+      },
+      {
+        "start": 1837,
+        "end": 1839,
+        "place": "狄更斯博物馆",
+        "lat": 51.5236,
+        "lng": -0.1163,
+        "note": "居于狄更斯博物馆"
+      },
+      {
+        "start": 1840,
+        "end": 1870,
+        "place": "海厄姆",
+        "lat": 51.415,
+        "lng": 0.463,
+        "note": "晚年/逝世于海厄姆"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7186",
+    "qid": "Q7186",
+    "source": "wikidata",
+    "sitelinks": 252,
+    "name": "玛丽·居里",
+    "short": "居",
+    "era": "法国",
+    "birth": 1867,
+    "death": 1934,
+    "timeline": [
+      {
+        "start": 1867,
+        "end": 1890,
+        "place": "华沙",
+        "lat": 52.23,
+        "lng": 21.0111,
+        "note": "居于华沙 · 波兰裔法国籍物理学家、化学家"
+      },
+      {
+        "start": 1891,
+        "end": 1894,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      },
+      {
+        "start": 1895,
+        "end": 1934,
+        "place": "Sancellemoz",
+        "lat": 45.9392,
+        "lng": 6.7152,
+        "note": "晚年/逝世于Sancellemoz"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5682",
+    "qid": "Q5682",
+    "source": "wikidata",
+    "sitelinks": 251,
+    "name": "米格尔·德·塞万提斯",
+    "short": "塞",
+    "era": "卡斯提尔联合王国",
+    "birth": 1547,
+    "death": 1616,
+    "timeline": [
+      {
+        "start": 1547,
+        "end": 1581,
+        "place": "埃纳雷斯堡",
+        "lat": 40.4818,
+        "lng": -3.3643,
+        "note": "出生于埃纳雷斯堡 · 西班牙小说家、剧作家、诗人（1547—161…"
+      },
+      {
+        "start": 1582,
+        "end": 1616,
+        "place": "马德里",
+        "lat": 40.4169,
+        "lng": -3.7033,
+        "note": "晚年/逝世于马德里"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7241",
+    "qid": "Q7241",
+    "source": "wikidata",
+    "sitelinks": 251,
+    "name": "罗宾德拉纳特·泰戈尔",
+    "short": "泰",
+    "era": "印度",
+    "birth": 1861,
+    "death": 1941,
+    "timeline": [
+      {
+        "start": 1861,
+        "end": 1941,
+        "place": "加尔各答",
+        "lat": 22.5675,
+        "lng": 88.37,
+        "note": "生平主要关联地：加尔各答 · 印度诗人"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8007",
+    "qid": "Q8007",
+    "source": "wikidata",
+    "sitelinks": 250,
+    "name": "富兰克林·德拉诺·罗斯福",
+    "short": "罗",
+    "era": "美国",
+    "birth": 1882,
+    "death": 1945,
+    "timeline": [
+      {
+        "start": 1882,
+        "end": 1899,
+        "place": "富兰克林·D·罗斯福故居",
+        "lat": 41.7672,
+        "lng": -73.9356,
+        "note": "出生于富兰克林·D·罗斯福故居 · 第32任美国总统（1933-1945）"
+      },
+      {
+        "start": 1900,
+        "end": 1903,
+        "place": "格罗顿学校",
+        "lat": 42.5933,
+        "lng": -71.5842,
+        "note": "求学于格罗顿学校"
+      },
+      {
+        "start": 1904,
+        "end": 1907,
+        "place": "哥伦比亚法学院",
+        "lat": 40.8069,
+        "lng": -73.9603,
+        "note": "求学于哥伦比亚法学院"
+      },
+      {
+        "start": 1908,
+        "end": 1945,
+        "place": "沃姆斯普林斯",
+        "lat": 32.8886,
+        "lng": -84.68,
+        "note": "晚年/逝世于沃姆斯普林斯"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8739",
+    "qid": "Q8739",
+    "source": "wikidata",
+    "sitelinks": 248,
+    "name": "阿基米德",
+    "short": "阿",
+    "era": "Syracuse",
+    "birth": -286,
+    "death": -211,
+    "timeline": [
+      {
+        "start": -286,
+        "end": -211,
+        "place": "Syracuse",
+        "lat": 37.0833,
+        "lng": 15.2833,
+        "note": "生平主要关联地：Syracuse · 古希腊数学家、物理学家、工程师、发明家、天文…"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1398",
+    "qid": "Q1398",
+    "source": "wikidata",
+    "sitelinks": 248,
+    "name": "维吉尔",
+    "short": "维",
+    "era": "古罗马",
+    "birth": -69,
+    "death": -18,
+    "timeline": [
+      {
+        "start": -69,
+        "end": -44,
+        "place": "曼托瓦",
+        "lat": 45.1564,
+        "lng": 10.7911,
+        "note": "出生于曼托瓦 · 奥古斯都时代的古罗马诗人"
+      },
+      {
+        "start": -43,
+        "end": -18,
+        "place": "布林迪西",
+        "lat": 40.6383,
+        "lng": 17.9458,
+        "note": "晚年/逝世于布林迪西"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1405",
+    "qid": "Q1405",
+    "source": "wikidata",
+    "sitelinks": 248,
+    "name": "奥古斯都",
+    "short": "奥",
+    "era": "古罗马",
+    "birth": -62,
+    "death": 14,
+    "timeline": [
+      {
+        "start": -62,
+        "end": -24,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "出生于罗马 · 罗马帝国的开国君主"
+      },
+      {
+        "start": -23,
+        "end": 14,
+        "place": "诺拉",
+        "lat": 40.9333,
+        "lng": 14.5333,
+        "note": "晚年/逝世于诺拉"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5577",
+    "qid": "Q5577",
+    "source": "wikidata",
+    "sitelinks": 248,
+    "name": "萨尔瓦多·达利",
+    "short": "达",
+    "era": "西班牙",
+    "birth": 1904,
+    "death": 1989,
+    "timeline": [
+      {
+        "start": 1904,
+        "end": 1921,
+        "place": "菲格拉斯",
+        "lat": 42.2667,
+        "lng": 2.95,
+        "note": "出生于菲格拉斯 · 超现实主义西班牙画家（1904－1989）"
+      },
+      {
+        "start": 1922,
+        "end": 1925,
+        "place": "马德里",
+        "lat": 40.4169,
+        "lng": -3.7033,
+        "note": "工作于马德里"
+      },
+      {
+        "start": 1926,
+        "end": 1933,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "工作于巴黎"
+      },
+      {
+        "start": 1934,
+        "end": 1947,
+        "place": "美国",
+        "lat": 39.8282,
+        "lng": -98.5795,
+        "note": "工作于美国"
+      },
+      {
+        "start": 1948,
+        "end": 1988,
+        "place": "西班牙",
+        "lat": 40.2,
+        "lng": -3.5,
+        "note": "工作于西班牙"
+      },
+      {
+        "start": 1989,
+        "end": 1989,
+        "place": "菲格拉斯",
+        "lat": 42.2667,
+        "lng": 2.95,
+        "note": "逝世于菲格拉斯"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5673",
+    "qid": "Q5673",
+    "source": "wikidata",
+    "sitelinks": 247,
+    "name": "安徒生",
+    "short": "安",
+    "era": "丹麦",
+    "birth": 1805,
+    "death": 1875,
+    "timeline": [
+      {
+        "start": 1805,
+        "end": 1821,
+        "place": "欧登塞",
+        "lat": 55.4,
+        "lng": 10.3833,
+        "note": "出生于欧登塞 · 丹麦童话作家、诗人（1805－1875）"
+      },
+      {
+        "start": 1822,
+        "end": 1826,
+        "place": "Slagelse Gymnasium",
+        "lat": 55.4014,
+        "lng": 11.3364,
+        "note": "求学于Slagelse Gymnasium"
+      },
+      {
+        "start": 1827,
+        "end": 1875,
+        "place": "Rolighed",
+        "lat": 55.7039,
+        "lng": 12.5845,
+        "note": "晚年/逝世于Rolighed"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7322",
+    "qid": "Q7322",
+    "source": "wikidata",
+    "sitelinks": 246,
+    "name": "克里斯托弗·哥伦布",
+    "short": "哥",
+    "era": "热那亚共和国",
+    "birth": 1451,
+    "death": 1506,
+    "timeline": [
+      {
+        "start": 1451,
+        "end": 1478,
+        "place": "热那亚",
+        "lat": 44.4072,
+        "lng": 8.9339,
+        "note": "出生于热那亚 · 探险家、航海家和殖民者"
+      },
+      {
+        "start": 1479,
+        "end": 1506,
+        "place": "巴利亚多利德",
+        "lat": 41.652,
+        "lng": -4.7286,
+        "note": "晚年/逝世于巴利亚多利德"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7200",
+    "qid": "Q7200",
+    "source": "wikidata",
+    "sitelinks": 245,
+    "name": "亚历山大·谢尔盖耶维奇·普希金",
+    "short": "普",
+    "era": "俄国",
+    "birth": 1799,
+    "death": 1837,
+    "timeline": [
+      {
+        "start": 1799,
+        "end": 1810,
+        "place": "莫斯科",
+        "lat": 55.7506,
+        "lng": 37.6175,
+        "note": "出生于莫斯科 · 俄罗斯诗人（1799－1837）"
+      },
+      {
+        "start": 1811,
+        "end": 1819,
+        "place": "皇村中学",
+        "lat": 59.7175,
+        "lng": 30.3969,
+        "note": "求学于皇村中学"
+      },
+      {
+        "start": 1820,
+        "end": 1822,
+        "place": "辛菲罗波尔",
+        "lat": 44.9484,
+        "lng": 34.1,
+        "note": "居于辛菲罗波尔"
+      },
+      {
+        "start": 1823,
+        "end": 1828,
+        "place": "敖德萨",
+        "lat": 46.4842,
+        "lng": 30.7325,
+        "note": "居于敖德萨"
+      },
+      {
+        "start": 1829,
+        "end": 1832,
+        "place": "莫斯科",
+        "lat": 55.7506,
+        "lng": 37.6175,
+        "note": "居于莫斯科"
+      },
+      {
+        "start": 1833,
+        "end": 1833,
+        "place": "大博尔季诺",
+        "lat": 55.0039,
+        "lng": 45.3097,
+        "note": "居于大博尔季诺"
+      },
+      {
+        "start": 1834,
+        "end": 1837,
+        "place": "圣彼得堡",
+        "lat": 59.95,
+        "lng": 30.3167,
+        "note": "晚年/逝世于圣彼得堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q905",
+    "qid": "Q905",
+    "source": "wikidata",
+    "sitelinks": 244,
+    "name": "弗朗茨·卡夫卡",
+    "short": "卡",
+    "era": "捷克斯洛伐克",
+    "birth": 1883,
+    "death": 1924,
+    "timeline": [
+      {
+        "start": 1883,
+        "end": 1906,
+        "place": "布拉格",
+        "lat": 50.0875,
+        "lng": 14.4214,
+        "note": "出生于布拉格 · 20世纪奥地利德语小说家"
+      },
+      {
+        "start": 1907,
+        "end": 1924,
+        "place": "Kafka Sterbehaus",
+        "lat": 48.3086,
+        "lng": 16.2692,
+        "note": "晚年/逝世于Kafka Sterbehaus"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q4616",
+    "qid": "Q4616",
+    "source": "wikidata",
+    "sitelinks": 244,
+    "name": "玛丽莲·梦露",
+    "short": "梦",
+    "era": "美国",
+    "birth": 1926,
+    "death": 1962,
+    "timeline": [
+      {
+        "start": 1926,
+        "end": 1950,
+        "place": "洛杉矶",
+        "lat": 34.0522,
+        "lng": -118.2437,
+        "note": "出生于洛杉矶 · 美国女演员"
+      },
+      {
+        "start": 1951,
+        "end": 1962,
+        "place": "加州大学洛杉矶分校",
+        "lat": 34.0722,
+        "lng": -118.4428,
+        "note": "求学于加州大学洛杉矶分校"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5685",
+    "qid": "Q5685",
+    "source": "wikidata",
+    "sitelinks": 240,
+    "name": "安东·契诃夫",
+    "short": "契",
+    "era": "俄国",
+    "birth": 1860,
+    "death": 1904,
+    "timeline": [
+      {
+        "start": 1860,
+        "end": 1891,
+        "place": "塔甘罗格",
+        "lat": 47.2333,
+        "lng": 38.9,
+        "note": "出生于塔甘罗格 · 俄罗斯剧作家，作家（1869—1904年）"
+      },
+      {
+        "start": 1892,
+        "end": 1898,
+        "place": "Melikhovo",
+        "lat": 55.1154,
+        "lng": 37.6485,
+        "note": "居于Melikhovo"
+      },
+      {
+        "start": 1899,
+        "end": 1904,
+        "place": "巴登韦勒",
+        "lat": 47.8017,
+        "lng": 7.6719,
+        "note": "晚年/逝世于巴登韦勒"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q450675",
+    "qid": "Q450675",
+    "source": "wikidata",
+    "sitelinks": 240,
+    "name": "方济各",
+    "short": "方",
+    "era": "阿根廷",
+    "birth": 1936,
+    "death": 2025,
+    "timeline": [
+      {
+        "start": 1936,
+        "end": 2013,
+        "place": "布宜诺斯艾利斯",
+        "lat": -34.5997,
+        "lng": -58.3819,
+        "note": "出生于布宜诺斯艾利斯 · 天主教会第266任教宗（2013-2025）"
+      },
+      {
+        "start": 2014,
+        "end": 2025,
+        "place": "圣玛尔大宿舍",
+        "lat": 41.9006,
+        "lng": 12.4533,
+        "note": "晚年/逝世于圣玛尔大宿舍"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q6527",
+    "qid": "Q6527",
+    "source": "wikidata",
+    "sitelinks": 237,
+    "name": "让-雅克·卢梭",
+    "short": "卢",
+    "era": "日内瓦共和国",
+    "birth": 1712,
+    "death": 1778,
+    "timeline": [
+      {
+        "start": 1712,
+        "end": 1765,
+        "place": "日内瓦",
+        "lat": 46.2,
+        "lng": 6.15,
+        "note": "出生于日内瓦 · 法国哲学家（1712－1778）"
+      },
+      {
+        "start": 1766,
+        "end": 1767,
+        "place": "斯塔福德郡",
+        "lat": 52.8069,
+        "lng": -2.1161,
+        "note": "居于斯塔福德郡"
+      },
+      {
+        "start": 1768,
+        "end": 1778,
+        "place": "埃默农维尔",
+        "lat": 49.1261,
+        "lng": 2.6958,
+        "note": "晚年/逝世于埃默农维尔"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5816",
+    "qid": "Q5816",
+    "source": "wikidata",
+    "sitelinks": 237,
+    "name": "毛泽东",
+    "short": "毛",
+    "era": "中华苏维埃共和国",
+    "birth": 1893,
+    "death": 1976,
+    "timeline": [
+      {
+        "start": 1893,
+        "end": 1909,
+        "place": "韶山市",
+        "lat": 27.91,
+        "lng": 112.48,
+        "note": "出生于韶山市 · 中国共产党第一任中央委员会主席丶中华人民共和…"
+      },
+      {
+        "start": 1910,
+        "end": 1911,
+        "place": "东山学校",
+        "lat": 27.7382,
+        "lng": 112.5348,
+        "note": "求学于东山学校"
+      },
+      {
+        "start": 1912,
+        "end": 1912,
+        "place": "湖南省长沙市第一中学",
+        "lat": 28.2403,
+        "lng": 112.9875,
+        "note": "求学于湖南省长沙市第一中学"
+      },
+      {
+        "start": 1913,
+        "end": 1918,
+        "place": "湖南第一师范学院",
+        "lat": 28.2,
+        "lng": 112.862,
+        "note": "求学于湖南第一师范学院"
+      },
+      {
+        "start": 1919,
+        "end": 1976,
+        "place": "中南海",
+        "lat": 39.9114,
+        "lng": 116.3806,
+        "note": "晚年/逝世于中南海"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q19837",
+    "qid": "Q19837",
+    "source": "wikidata",
+    "sitelinks": 233,
+    "name": "史蒂夫·乔布斯",
+    "short": "乔",
+    "era": "美国",
+    "birth": 1955,
+    "death": 2011,
+    "timeline": [
+      {
+        "start": 1955,
+        "end": 1971,
+        "place": "旧金山",
+        "lat": 37.775,
+        "lng": -122.4194,
+        "note": "出生于旧金山 · 美国企业家，苹果公司创办人"
+      },
+      {
+        "start": 1972,
+        "end": 1972,
+        "place": "霍姆斯特德高级中学",
+        "lat": 37.3361,
+        "lng": -122.049,
+        "note": "求学于霍姆斯特德高级中学"
+      },
+      {
+        "start": 1973,
+        "end": 2011,
+        "place": "帕洛阿尔托",
+        "lat": 37.4444,
+        "lng": -122.16,
+        "note": "晚年/逝世于帕洛阿尔托"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1399",
+    "qid": "Q1399",
+    "source": "wikidata",
+    "sitelinks": 231,
+    "name": "尼科洛·马基雅维利",
+    "short": "马",
+    "era": "意大利",
+    "birth": 1469,
+    "death": 1527,
+    "timeline": [
+      {
+        "start": 1469,
+        "end": 1487,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "出生于佛罗伦萨 · 意大利的政治哲学家"
+      },
+      {
+        "start": 1488,
+        "end": 1526,
+        "place": "意大利",
+        "lat": 42.5,
+        "lng": 12.5,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1527,
+        "end": 1527,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "晚年/逝世于佛罗伦萨"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8018",
+    "qid": "Q8018",
+    "source": "wikidata",
+    "sitelinks": 230,
+    "name": "奥古斯丁",
+    "short": "奥",
+    "era": "古罗马",
+    "birth": 354,
+    "death": 430,
+    "timeline": [
+      {
+        "start": 354,
+        "end": 392,
+        "place": "塔加斯特城",
+        "lat": 36.2667,
+        "lng": 7.9333,
+        "note": "出生于塔加斯特城 · 4至5世纪基督教神学家"
+      },
+      {
+        "start": 393,
+        "end": 430,
+        "place": "北部非洲",
+        "lat": 30.4407,
+        "lng": 9.6817,
+        "note": "晚年/逝世于北部非洲"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q687",
+    "qid": "Q687",
+    "source": "wikidata",
+    "sitelinks": 227,
+    "name": "莫里哀",
+    "short": "莫",
+    "era": "法国",
+    "birth": 1622,
+    "death": 1673,
+    "timeline": [
+      {
+        "start": 1622,
+        "end": 1673,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "生平主要关联地：巴黎 · 法国喜剧作家、演员、戏剧活动家"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9381",
+    "qid": "Q9381",
+    "source": "wikidata",
+    "sitelinks": 227,
+    "name": "亚当·斯密",
+    "short": "斯",
+    "era": "英国",
+    "birth": 1723,
+    "death": 1790,
+    "timeline": [
+      {
+        "start": 1723,
+        "end": 1744,
+        "place": "柯科迪",
+        "lat": 56.1107,
+        "lng": -3.1674,
+        "note": "出生于柯科迪 · 18世纪的经济学家，《国富论》作者"
+      },
+      {
+        "start": 1745,
+        "end": 1789,
+        "place": "苏格兰",
+        "lat": 57.0,
+        "lng": -5.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1790,
+        "end": 1790,
+        "place": "爱丁堡",
+        "lat": 55.9533,
+        "lng": -3.1892,
+        "note": "晚年/逝世于爱丁堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5809",
+    "qid": "Q5809",
+    "source": "wikidata",
+    "sitelinks": 227,
+    "name": "切·格瓦拉",
+    "short": "格",
+    "era": "古巴",
+    "birth": 1928,
+    "death": 1967,
+    "timeline": [
+      {
+        "start": 1928,
+        "end": 1947,
+        "place": "阿根廷",
+        "lat": -34.0,
+        "lng": -64.0,
+        "note": "居于阿根廷 · 古巴革命领导人之一"
+      },
+      {
+        "start": 1948,
+        "end": 1953,
+        "place": "布宜诺斯艾利斯大学",
+        "lat": -34.5997,
+        "lng": -58.3731,
+        "note": "求学于布宜诺斯艾利斯大学"
+      },
+      {
+        "start": 1954,
+        "end": 1967,
+        "place": "拉伊格拉",
+        "lat": -18.795,
+        "lng": -64.2014,
+        "note": "晚年/逝世于拉伊格拉"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q11812",
+    "qid": "Q11812",
+    "source": "wikidata",
+    "sitelinks": 225,
+    "name": "托马斯·杰斐逊",
+    "short": "杰",
+    "era": "美国",
+    "birth": 1743,
+    "death": 1826,
+    "timeline": [
+      {
+        "start": 1743,
+        "end": 1769,
+        "place": "沙德韦尔",
+        "lat": 38.0131,
+        "lng": -78.3956,
+        "note": "出生于沙德韦尔 · 美国开国元勋"
+      },
+      {
+        "start": 1770,
+        "end": 1825,
+        "place": "华盛顿哥伦比亚特区",
+        "lat": 38.895,
+        "lng": -77.0367,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1826,
+        "end": 1826,
+        "place": "夏洛茨维尔",
+        "lat": 38.0299,
+        "lng": -78.479,
+        "note": "晚年/逝世于夏洛茨维尔"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q16867",
+    "qid": "Q16867",
+    "source": "wikidata",
+    "sitelinks": 225,
+    "name": "爱伦·坡",
+    "short": "坡",
+    "era": "美国",
+    "birth": 1809,
+    "death": 1849,
+    "timeline": [
+      {
+        "start": 1809,
+        "end": 1825,
+        "place": "波士顿",
+        "lat": 42.3603,
+        "lng": -71.0578,
+        "note": "出生于波士顿 · 美国作家，诗人，编辑和文学评论家（1809-…"
+      },
+      {
+        "start": 1826,
+        "end": 1826,
+        "place": "弗吉尼亚大学",
+        "lat": 38.0356,
+        "lng": -78.5033,
+        "note": "求学于弗吉尼亚大学"
+      },
+      {
+        "start": 1827,
+        "end": 1849,
+        "place": "巴尔的摩",
+        "lat": 39.2864,
+        "lng": -76.615,
+        "note": "晚年/逝世于巴尔的摩"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q30875",
+    "qid": "Q30875",
+    "source": "wikidata",
+    "sitelinks": 225,
+    "name": "奥斯卡·王尔德",
+    "short": "王",
+    "era": "法国",
+    "birth": 1854,
+    "death": 1900,
+    "timeline": [
+      {
+        "start": 1854,
+        "end": 1871,
+        "place": "都柏林",
+        "lat": 53.3497,
+        "lng": -6.2603,
+        "note": "出生于都柏林 · 爱尔兰作家和诗人"
+      },
+      {
+        "start": 1872,
+        "end": 1899,
+        "place": "英格兰",
+        "lat": 53.0,
+        "lng": -1.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1900,
+        "end": 1900,
+        "place": "巴黎第六区",
+        "lat": 48.8505,
+        "lng": 2.3322,
+        "note": "晚年/逝世于巴黎第六区"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q2042",
+    "qid": "Q2042",
+    "source": "wikidata",
+    "sitelinks": 224,
+    "name": "夏尔·戴高乐",
+    "short": "戴",
+    "era": "法国",
+    "birth": 1890,
+    "death": 1970,
+    "timeline": [
+      {
+        "start": 1890,
+        "end": 1915,
+        "place": "里尔",
+        "lat": 50.6319,
+        "lng": 3.0575,
+        "note": "出生于里尔 · 法国军事家、政治家，法兰西第五共和国首任总统"
+      },
+      {
+        "start": 1916,
+        "end": 1969,
+        "place": "法国",
+        "lat": 47.0,
+        "lng": 2.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1970,
+        "end": 1970,
+        "place": "科隆贝双教堂村",
+        "lat": 48.2233,
+        "lng": 4.8858,
+        "note": "晚年/逝世于科隆贝双教堂村"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5679",
+    "qid": "Q5679",
+    "source": "wikidata",
+    "sitelinks": 221,
+    "name": "拜伦勋爵",
+    "short": "拜",
+    "era": "英国",
+    "birth": 1788,
+    "death": 1824,
+    "timeline": [
+      {
+        "start": 1788,
+        "end": 1800,
+        "place": "威斯敏斯特",
+        "lat": 51.4975,
+        "lng": -0.1372,
+        "note": "出生于威斯敏斯特 · 英国诗人"
+      },
+      {
+        "start": 1801,
+        "end": 1801,
+        "place": "哈罗公学",
+        "lat": 51.5725,
+        "lng": -0.335,
+        "note": "求学于哈罗公学"
+      },
+      {
+        "start": 1802,
+        "end": 1824,
+        "place": "迈索隆吉翁",
+        "lat": 38.3686,
+        "lng": 21.4289,
+        "note": "晚年/逝世于迈索隆吉翁"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8442",
+    "qid": "Q8442",
+    "source": "wikidata",
+    "sitelinks": 221,
+    "name": "奥托·冯·俾斯麦",
+    "short": "俾",
+    "era": "德意志国",
+    "birth": 1815,
+    "death": 1898,
+    "timeline": [
+      {
+        "start": 1815,
+        "end": 1820,
+        "place": "易北河畔申豪森",
+        "lat": 52.5786,
+        "lng": 12.0397,
+        "note": "出生于易北河畔申豪森 · 德国19世纪中后期重要政治家"
+      },
+      {
+        "start": 1821,
+        "end": 1826,
+        "place": "Plamannsche Erziehungsanstalt",
+        "lat": 52.5005,
+        "lng": 13.3877,
+        "note": "求学于Plamannsche Erziehungsanstalt"
+      },
+      {
+        "start": 1827,
+        "end": 1831,
+        "place": "灰色修道院福音文理中学",
+        "lat": 52.4854,
+        "lng": 13.2931,
+        "note": "求学于灰色修道院福音文理中学"
+      },
+      {
+        "start": 1832,
+        "end": 1837,
+        "place": "Friedrich-Wilhelms-Gymnasium",
+        "lat": 52.5057,
+        "lng": 13.3894,
+        "note": "求学于Friedrich-Wilhelms-Gymnasium"
+      },
+      {
+        "start": 1838,
+        "end": 1839,
+        "place": "Königliche Staats- und landwirtschaftliche Akademie Eldena",
+        "lat": 54.0883,
+        "lng": 13.4497,
+        "note": "求学于Königliche Staats- und landwirtschaftliche Akademie Eldena"
+      },
+      {
+        "start": 1840,
+        "end": 1898,
+        "place": "弗里德里希斯鲁",
+        "lat": 53.5295,
+        "lng": 10.3403,
+        "note": "晚年/逝世于弗里德里希斯鲁"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9036",
+    "qid": "Q9036",
+    "source": "wikidata",
+    "sitelinks": 221,
+    "name": "尼古拉·特斯拉",
+    "short": "特",
+    "era": "奥地利",
+    "birth": 1856,
+    "death": 1943,
+    "timeline": [
+      {
+        "start": 1856,
+        "end": 1869,
+        "place": "斯米连",
+        "lat": 44.5643,
+        "lng": 15.3181,
+        "note": "居于斯米连 · 美国塞尔维亚裔发明家，机械工程师，电机工程师…"
+      },
+      {
+        "start": 1870,
+        "end": 1874,
+        "place": "Karlovac Gymnasium",
+        "lat": 45.4858,
+        "lng": 15.5558,
+        "note": "求学于Karlovac Gymnasium"
+      },
+      {
+        "start": 1875,
+        "end": 1879,
+        "place": "格拉茨技术大学",
+        "lat": 47.0689,
+        "lng": 15.45,
+        "note": "求学于格拉茨技术大学"
+      },
+      {
+        "start": 1880,
+        "end": 1880,
+        "place": "布拉格",
+        "lat": 50.0875,
+        "lng": 14.4214,
+        "note": "居于布拉格"
+      },
+      {
+        "start": 1881,
+        "end": 1881,
+        "place": "布达佩斯",
+        "lat": 47.4983,
+        "lng": 19.0408,
+        "note": "居于布达佩斯"
+      },
+      {
+        "start": 1882,
+        "end": 1883,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      },
+      {
+        "start": 1884,
+        "end": 1898,
+        "place": "纽约",
+        "lat": 40.7128,
+        "lng": -74.0061,
+        "note": "居于纽约"
+      },
+      {
+        "start": 1899,
+        "end": 1899,
+        "place": "科罗拉多斯普林斯",
+        "lat": 38.8633,
+        "lng": -104.7919,
+        "note": "居于科罗拉多斯普林斯"
+      },
+      {
+        "start": 1900,
+        "end": 1943,
+        "place": "温德姆纽约客酒店",
+        "lat": 40.7528,
+        "lng": -73.9936,
+        "note": "晚年/逝世于温德姆纽约客酒店"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1615",
+    "qid": "Q1615",
+    "source": "wikidata",
+    "sitelinks": 221,
+    "name": "尼尔·阿姆斯特朗",
+    "short": "阿",
+    "era": "美国",
+    "birth": 1930,
+    "death": 2012,
+    "timeline": [
+      {
+        "start": 1930,
+        "end": 1954,
+        "place": "沃帕科内塔",
+        "lat": 40.5692,
+        "lng": -84.1942,
+        "note": "出生于沃帕科内塔 · 人类历史上第一个登上月球的太空人"
+      },
+      {
+        "start": 1955,
+        "end": 1969,
+        "place": "普渡大学",
+        "lat": 40.425,
+        "lng": -86.9231,
+        "note": "求学于普渡大学"
+      },
+      {
+        "start": 1970,
+        "end": 1970,
+        "place": "南加州大学",
+        "lat": 34.0217,
+        "lng": -118.2853,
+        "note": "求学于南加州大学"
+      },
+      {
+        "start": 1971,
+        "end": 2012,
+        "place": "辛辛那提",
+        "lat": 39.1,
+        "lng": -84.5125,
+        "note": "晚年/逝世于辛辛那提"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8704",
+    "qid": "Q8704",
+    "source": "wikidata",
+    "sitelinks": 219,
+    "name": "华特·迪士尼",
+    "short": "迪",
+    "era": "美国",
+    "birth": 1901,
+    "death": 1966,
+    "timeline": [
+      {
+        "start": 1901,
+        "end": 1905,
+        "place": "芝加哥",
+        "lat": 41.8819,
+        "lng": -87.6278,
+        "note": "居于芝加哥 · 美国电影导演和动画师"
+      },
+      {
+        "start": 1906,
+        "end": 1909,
+        "place": "马赛林",
+        "lat": 39.7142,
+        "lng": -92.9472,
+        "note": "居于马赛林"
+      },
+      {
+        "start": 1910,
+        "end": 1922,
+        "place": "堪萨斯城艺术学院",
+        "lat": 39.0463,
+        "lng": -94.5831,
+        "note": "求学于堪萨斯城艺术学院"
+      },
+      {
+        "start": 1923,
+        "end": 1923,
+        "place": "洛杉矶",
+        "lat": 34.0522,
+        "lng": -118.2437,
+        "note": "居于洛杉矶"
+      },
+      {
+        "start": 1924,
+        "end": 1966,
+        "place": "伯班克",
+        "lat": 34.1803,
+        "lng": -118.3283,
+        "note": "晚年/逝世于伯班克"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9333",
+    "qid": "Q9333",
+    "source": "wikidata",
+    "sitelinks": 218,
+    "name": "老子",
+    "short": "老",
+    "era": "周朝",
+    "birth": -579,
+    "death": -500,
+    "timeline": [
+      {
+        "start": -579,
+        "end": -500,
+        "place": "周口市",
+        "lat": 33.625,
+        "lng": 114.6418,
+        "note": "生平主要关联地：周口市 · 中国春秋时代思想家"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7235",
+    "qid": "Q7235",
+    "source": "wikidata",
+    "sitelinks": 218,
+    "name": "索福克勒斯",
+    "short": "索",
+    "era": "古雅典",
+    "birth": -495,
+    "death": -405,
+    "timeline": [
+      {
+        "start": -495,
+        "end": -466,
+        "place": "克洛诺斯",
+        "lat": 37.9958,
+        "lng": 23.7153,
+        "note": "出生于克洛诺斯 · 古希腊剧作家"
+      },
+      {
+        "start": -465,
+        "end": -406,
+        "place": "古希腊",
+        "lat": 38.5,
+        "lng": 23.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": -405,
+        "end": -405,
+        "place": "雅典",
+        "lat": 37.9842,
+        "lng": 23.7281,
+        "note": "晚年/逝世于雅典"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q34969",
+    "qid": "Q34969",
+    "source": "wikidata",
+    "sitelinks": 217,
+    "name": "本杰明·富兰克林",
+    "short": "富",
+    "era": "英属美利坚",
+    "birth": 1706,
+    "death": 1790,
+    "timeline": [
+      {
+        "start": 1706,
+        "end": 1716,
+        "place": "波士顿",
+        "lat": 42.3603,
+        "lng": -71.0578,
+        "note": "出生于波士顿 · 美国科学家、政治家、作家、革命领导人"
+      },
+      {
+        "start": 1717,
+        "end": 1790,
+        "place": "费城",
+        "lat": 39.9528,
+        "lng": -75.1636,
+        "note": "晚年/逝世于费城"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q303",
+    "qid": "Q303",
+    "source": "wikidata",
+    "sitelinks": 217,
+    "name": "埃尔维斯·普雷斯利",
+    "short": "普",
+    "era": "美国",
+    "birth": 1935,
+    "death": 1977,
+    "timeline": [
+      {
+        "start": 1935,
+        "end": 1952,
+        "place": "图珀洛",
+        "lat": 34.2576,
+        "lng": -88.7034,
+        "note": "出生于图珀洛 · 美国摇滚乐歌手与演员"
+      },
+      {
+        "start": 1953,
+        "end": 1956,
+        "place": "马那萨斯大街北659号 (L.C.) 修姆斯高中",
+        "lat": 35.1564,
+        "lng": -90.0303,
+        "note": "求学于马那萨斯大街北659号 (L.C.) 修姆斯高中"
+      },
+      {
+        "start": 1957,
+        "end": 1977,
+        "place": "雅园",
+        "lat": 35.0461,
+        "lng": -90.0258,
+        "note": "居于雅园"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1043",
+    "qid": "Q1043",
+    "source": "wikidata",
+    "sitelinks": 216,
+    "name": "卡尔·林奈",
+    "short": "林",
+    "era": "瑞典",
+    "birth": 1707,
+    "death": 1778,
+    "timeline": [
+      {
+        "start": 1707,
+        "end": 1726,
+        "place": "罗斯豪尔特",
+        "lat": 56.618,
+        "lng": 14.202,
+        "note": "出生于罗斯豪尔特 · 瑞典植物学家、医生和动物学家（1707–17…"
+      },
+      {
+        "start": 1727,
+        "end": 1727,
+        "place": "隆德大学",
+        "lat": 55.7058,
+        "lng": 13.1933,
+        "note": "求学于隆德大学"
+      },
+      {
+        "start": 1728,
+        "end": 1734,
+        "place": "乌普萨拉大学",
+        "lat": 59.8575,
+        "lng": 17.6289,
+        "note": "求学于乌普萨拉大学"
+      },
+      {
+        "start": 1735,
+        "end": 1735,
+        "place": "哈尔德韦克大学",
+        "lat": 52.3494,
+        "lng": 5.6165,
+        "note": "求学于哈尔德韦克大学"
+      },
+      {
+        "start": 1736,
+        "end": 1778,
+        "place": "林奈的哈马比",
+        "lat": 59.8175,
+        "lng": 17.7764,
+        "note": "晚年/逝世于林奈的哈马比"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q529",
+    "qid": "Q529",
+    "source": "wikidata",
+    "sitelinks": 216,
+    "name": "路易·巴斯德",
+    "short": "巴",
+    "era": "法国",
+    "birth": 1822,
+    "death": 1895,
+    "timeline": [
+      {
+        "start": 1822,
+        "end": 1843,
+        "place": "多勒",
+        "lat": 47.0922,
+        "lng": 5.4897,
+        "note": "出生于多勒 · 法国微生物学学家、化学家"
+      },
+      {
+        "start": 1844,
+        "end": 1895,
+        "place": "高等师范学校",
+        "lat": 48.8419,
+        "lng": 2.3447,
+        "note": "求学于高等师范学校"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q6101",
+    "qid": "Q6101",
+    "source": "wikidata",
+    "sitelinks": 215,
+    "name": "马可·波罗",
+    "short": "波",
+    "era": "意大利",
+    "birth": 1254,
+    "death": 1324,
+    "timeline": [
+      {
+        "start": 1254,
+        "end": 1276,
+        "place": "威尼斯",
+        "lat": 45.4397,
+        "lng": 12.3319,
+        "note": "出生于威尼斯 · 威尼斯探险家和商人指出旅行到中亚和东亚"
+      },
+      {
+        "start": 1277,
+        "end": 1323,
+        "place": "中华人民共和国",
+        "lat": 35.8447,
+        "lng": 103.4519,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1324,
+        "end": 1324,
+        "place": "威尼斯",
+        "lat": 45.4397,
+        "lng": 12.3319,
+        "note": "晚年/逝世于威尼斯"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q619",
+    "qid": "Q619",
+    "source": "wikidata",
+    "sitelinks": 215,
+    "name": "尼古拉·哥白尼",
+    "short": "哥",
+    "era": "波兰",
+    "birth": 1473,
+    "death": 1543,
+    "timeline": [
+      {
+        "start": 1473,
+        "end": 1490,
+        "place": "托伦",
+        "lat": 53.0167,
+        "lng": 18.6167,
+        "note": "出生于托伦 · 文艺复兴时期波兰数学家、天文学家"
+      },
+      {
+        "start": 1491,
+        "end": 1495,
+        "place": "雅盖隆大学",
+        "lat": 50.0617,
+        "lng": 19.9339,
+        "note": "求学于雅盖隆大学"
+      },
+      {
+        "start": 1496,
+        "end": 1500,
+        "place": "博洛尼亚大学",
+        "lat": 44.4939,
+        "lng": 11.3428,
+        "note": "求学于博洛尼亚大学"
+      },
+      {
+        "start": 1501,
+        "end": 1502,
+        "place": "帕多瓦大学",
+        "lat": 45.42,
+        "lng": 11.87,
+        "note": "求学于帕多瓦大学"
+      },
+      {
+        "start": 1503,
+        "end": 1503,
+        "place": "费拉拉大学",
+        "lat": 44.8422,
+        "lng": 11.6163,
+        "note": "求学于费拉拉大学"
+      },
+      {
+        "start": 1504,
+        "end": 1543,
+        "place": "弗龙堡",
+        "lat": 54.3583,
+        "lng": 19.6833,
+        "note": "晚年/逝世于弗龙堡"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q3335",
+    "qid": "Q3335",
+    "source": "wikidata",
+    "sitelinks": 215,
+    "name": "乔治·奥威尔",
+    "short": "奥",
+    "era": "英国",
+    "birth": 1903,
+    "death": 1950,
+    "timeline": [
+      {
+        "start": 1903,
+        "end": 1916,
+        "place": "莫蒂哈里",
+        "lat": 26.65,
+        "lng": 84.9167,
+        "note": "出生于莫蒂哈里 · 英国作家、记者"
+      },
+      {
+        "start": 1917,
+        "end": 1920,
+        "place": "圣·塞浦里安预备学校",
+        "lat": 50.7685,
+        "lng": 0.2641,
+        "note": "求学于圣·塞浦里安预备学校"
+      },
+      {
+        "start": 1921,
+        "end": 1945,
+        "place": "伊顿公学",
+        "lat": 51.4917,
+        "lng": -0.6094,
+        "note": "求学于伊顿公学"
+      },
+      {
+        "start": 1946,
+        "end": 1949,
+        "place": "Barnhill",
+        "lat": 56.1104,
+        "lng": -5.6928,
+        "note": "居于Barnhill"
+      },
+      {
+        "start": 1950,
+        "end": 1950,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "逝世于伦敦"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q10261",
+    "qid": "Q10261",
+    "source": "wikidata",
+    "sitelinks": 212,
+    "name": "毕达哥拉斯",
+    "short": "毕",
+    "era": "Samos",
+    "birth": -582,
+    "death": -490,
+    "timeline": [
+      {
+        "start": -582,
+        "end": -553,
+        "place": "Samos",
+        "lat": 37.6908,
+        "lng": 26.9383,
+        "note": "出生于Samos · 古希腊哲学家、数学家"
+      },
+      {
+        "start": -552,
+        "end": -491,
+        "place": "克罗托内",
+        "lat": 39.0833,
+        "lng": 17.1167,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": -490,
+        "end": -490,
+        "place": "梅塔庞托",
+        "lat": 40.3831,
+        "lng": 16.8228,
+        "note": "晚年/逝世于梅塔庞托"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q720",
+    "qid": "Q720",
+    "source": "wikidata",
+    "sitelinks": 212,
+    "name": "成吉思汗",
+    "short": "成",
+    "era": "蒙古帝国",
+    "birth": 1162,
+    "death": 1227,
+    "timeline": [
+      {
+        "start": 1162,
+        "end": 1194,
+        "place": "Delüün Boldog",
+        "lat": 49.0218,
+        "lng": 111.6247,
+        "note": "出生于Delüün Boldog · 蒙古帝国开创者"
+      },
+      {
+        "start": 1195,
+        "end": 1227,
+        "place": "银川市",
+        "lat": 38.485,
+        "lng": 106.225,
+        "note": "晚年/逝世于银川市"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9353",
+    "qid": "Q9353",
+    "source": "wikidata",
+    "sitelinks": 212,
+    "name": "约翰·洛克",
+    "short": "洛",
+    "era": "英国",
+    "birth": 1632,
+    "death": 1704,
+    "timeline": [
+      {
+        "start": 1632,
+        "end": 1646,
+        "place": "韦宁顿",
+        "lat": 51.3617,
+        "lng": -2.7606,
+        "note": "出生于韦宁顿 · 英国哲学家和医生（1632－1704）"
+      },
+      {
+        "start": 1647,
+        "end": 1651,
+        "place": "西敏公学",
+        "lat": 51.4984,
+        "lng": -0.1284,
+        "note": "求学于西敏公学"
+      },
+      {
+        "start": 1652,
+        "end": 1675,
+        "place": "牛津大学基督堂学院",
+        "lat": 51.7502,
+        "lng": -1.2558,
+        "note": "求学于牛津大学基督堂学院"
+      },
+      {
+        "start": 1676,
+        "end": 1704,
+        "place": "海弗拉弗",
+        "lat": 51.756,
+        "lng": 0.212,
+        "note": "晚年/逝世于海弗拉弗"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7416",
+    "qid": "Q7416",
+    "source": "wikidata",
+    "sitelinks": 212,
+    "name": "玛格丽特·撒切尔",
+    "short": "撒",
+    "era": "英国",
+    "birth": 1925,
+    "death": 2013,
+    "timeline": [
+      {
+        "start": 1925,
+        "end": 1942,
+        "place": "格兰瑟姆",
+        "lat": 52.9181,
+        "lng": -0.6381,
+        "note": "出生于格兰瑟姆 · 英国政治人物・英国首位女性首相"
+      },
+      {
+        "start": 1943,
+        "end": 1947,
+        "place": "牛津大学萨默维尔学院",
+        "lat": 51.7592,
+        "lng": -1.2625,
+        "note": "求学于牛津大学萨默维尔学院"
+      },
+      {
+        "start": 1948,
+        "end": 2013,
+        "place": "伦敦丽兹酒店",
+        "lat": 51.5072,
+        "lng": -0.1414,
+        "note": "晚年/逝世于伦敦丽兹酒店"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5878",
+    "qid": "Q5878",
+    "source": "wikidata",
+    "sitelinks": 211,
+    "name": "加夫列尔·加西亚·马尔克斯",
+    "short": "马",
+    "era": "哥伦比亚",
+    "birth": 1927,
+    "death": 2014,
+    "timeline": [
+      {
+        "start": 1927,
+        "end": 1970,
+        "place": "阿拉卡塔卡",
+        "lat": 10.5911,
+        "lng": -74.185,
+        "note": "出生于阿拉卡塔卡 · 哥伦比亚作家、诺贝尔文学奖得主（1927－2…"
+      },
+      {
+        "start": 1971,
+        "end": 2014,
+        "place": "墨西哥城",
+        "lat": 19.3538,
+        "lng": -99.1359,
+        "note": "晚年/逝世于墨西哥城"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9438",
+    "qid": "Q9438",
+    "source": "wikidata",
+    "sitelinks": 210,
+    "name": "托马斯·阿奎那",
+    "short": "阿",
+    "era": "世界",
+    "birth": 1225,
+    "death": 1274,
+    "timeline": [
+      {
+        "start": 1225,
+        "end": 1238,
+        "place": "castle of the counts of Aquino",
+        "lat": 41.5478,
+        "lng": 13.6704,
+        "note": "出生于castle of the counts of Aquino · 教会圣师，中世纪经院哲学家、神学家"
+      },
+      {
+        "start": 1239,
+        "end": 1244,
+        "place": "那不勒斯费德里科二世大学",
+        "lat": 40.8472,
+        "lng": 14.2569,
+        "note": "求学于那不勒斯费德里科二世大学"
+      },
+      {
+        "start": 1245,
+        "end": 1248,
+        "place": "巴黎大学",
+        "lat": 48.8486,
+        "lng": 2.3433,
+        "note": "求学于巴黎大学"
+      },
+      {
+        "start": 1249,
+        "end": 1274,
+        "place": "福萨诺瓦隐修院",
+        "lat": 41.4381,
+        "lng": 13.1957,
+        "note": "晚年/逝世于福萨诺瓦隐修院"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q6882",
+    "qid": "Q6882",
+    "source": "wikidata",
+    "sitelinks": 210,
+    "name": "詹姆斯·乔伊斯",
+    "short": "乔",
+    "era": "法国",
+    "birth": 1882,
+    "death": 1941,
+    "timeline": [
+      {
+        "start": 1882,
+        "end": 1897,
+        "place": "都柏林",
+        "lat": 53.3497,
+        "lng": -6.2603,
+        "note": "出生于都柏林 · 爱尔兰作家（1882—1941）"
+      },
+      {
+        "start": 1898,
+        "end": 1902,
+        "place": "都柏林大学",
+        "lat": 53.3076,
+        "lng": -6.2198,
+        "note": "求学于都柏林大学"
+      },
+      {
+        "start": 1903,
+        "end": 1941,
+        "place": "苏黎世",
+        "lat": 47.3744,
+        "lng": 8.5411,
+        "note": "晚年/逝世于苏黎世"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q23434",
+    "qid": "Q23434",
+    "source": "wikidata",
+    "sitelinks": 210,
+    "name": "欧内斯特·海明威",
+    "short": "海",
+    "era": "美国",
+    "birth": 1899,
+    "death": 1961,
+    "timeline": [
+      {
+        "start": 1899,
+        "end": 1920,
+        "place": "奥克帕克",
+        "lat": 41.8883,
+        "lng": -87.7894,
+        "note": "出生于奥克帕克 · 美国作家和记者（1899—1961）"
+      },
+      {
+        "start": 1921,
+        "end": 1930,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      },
+      {
+        "start": 1931,
+        "end": 1959,
+        "place": "基韦斯特",
+        "lat": 24.5597,
+        "lng": -81.7836,
+        "note": "居于基韦斯特"
+      },
+      {
+        "start": 1960,
+        "end": 1961,
+        "place": "凯彻姆",
+        "lat": 43.6667,
+        "lng": -114.3667,
+        "note": "居于凯彻姆"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q989",
+    "qid": "Q989",
+    "source": "wikidata",
+    "sitelinks": 210,
+    "name": "若望·保禄二世",
+    "short": "保",
+    "era": "波兰",
+    "birth": 1920,
+    "death": 2005,
+    "timeline": [
+      {
+        "start": 1920,
+        "end": 1945,
+        "place": "在瓦多维采的沃伊蒂瓦家",
+        "lat": 49.8833,
+        "lng": 19.4938,
+        "note": "出生于在瓦多维采的沃伊蒂瓦家 · 天主教第264任教宗"
+      },
+      {
+        "start": 1946,
+        "end": 2005,
+        "place": "宗座圣多玛斯大学",
+        "lat": 41.896,
+        "lng": 12.4875,
+        "note": "求学于宗座圣多玛斯大学"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5598",
+    "qid": "Q5598",
+    "source": "wikidata",
+    "sitelinks": 208,
+    "name": "伦勃朗",
+    "short": "伦",
+    "era": "荷兰",
+    "birth": 1606,
+    "death": 1669,
+    "timeline": [
+      {
+        "start": 1606,
+        "end": 1622,
+        "place": "莱顿",
+        "lat": 52.16,
+        "lng": 4.49,
+        "note": "出生于莱顿 · 荷兰画家"
+      },
+      {
+        "start": 1623,
+        "end": 1624,
+        "place": "阿姆斯特丹",
+        "lat": 52.3667,
+        "lng": 4.8833,
+        "note": "工作于阿姆斯特丹"
+      },
+      {
+        "start": 1625,
+        "end": 1630,
+        "place": "莱顿",
+        "lat": 52.16,
+        "lng": 4.49,
+        "note": "工作于莱顿"
+      },
+      {
+        "start": 1631,
+        "end": 1669,
+        "place": "阿姆斯特丹",
+        "lat": 52.3667,
+        "lng": 4.8833,
+        "note": "工作于阿姆斯特丹"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9047",
+    "qid": "Q9047",
+    "source": "wikidata",
+    "sitelinks": 208,
+    "name": "戈特弗里德·威廉·莱布尼茨",
+    "short": "莱",
+    "era": "萨克森选侯国",
+    "birth": 1646,
+    "death": 1716,
+    "timeline": [
+      {
+        "start": 1646,
+        "end": 1662,
+        "place": "莱比锡",
+        "lat": 51.3406,
+        "lng": 12.3747,
+        "note": "出生于莱比锡 · 德国数学家和哲学家（1646－1716）"
+      },
+      {
+        "start": 1663,
+        "end": 1665,
+        "place": "耶拿大学",
+        "lat": 50.9283,
+        "lng": 11.5822,
+        "note": "求学于耶拿大学"
+      },
+      {
+        "start": 1666,
+        "end": 1675,
+        "place": "阿尔特多夫大学",
+        "lat": 49.3847,
+        "lng": 11.3568,
+        "note": "求学于阿尔特多夫大学"
+      },
+      {
+        "start": 1676,
+        "end": 1689,
+        "place": "汉诺威",
+        "lat": 52.3744,
+        "lng": 9.7386,
+        "note": "工作于汉诺威"
+      },
+      {
+        "start": 1690,
+        "end": 1711,
+        "place": "沃尔芬比特尔",
+        "lat": 52.1622,
+        "lng": 10.5369,
+        "note": "工作于沃尔芬比特尔"
+      },
+      {
+        "start": 1712,
+        "end": 1714,
+        "place": "维也纳",
+        "lat": 48.2083,
+        "lng": 16.3725,
+        "note": "工作于维也纳"
+      },
+      {
+        "start": 1715,
+        "end": 1716,
+        "place": "汉诺威",
+        "lat": 52.3744,
+        "lng": 9.7386,
+        "note": "晚年/逝世于汉诺威"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q11256",
+    "qid": "Q11256",
+    "source": "wikidata",
+    "sitelinks": 208,
+    "name": "菲德尔·卡斯特罗",
+    "short": "卡",
+    "era": "古巴",
+    "birth": 1926,
+    "death": 2016,
+    "timeline": [
+      {
+        "start": 1926,
+        "end": 1944,
+        "place": "比兰",
+        "lat": 20.5268,
+        "lng": -75.8947,
+        "note": "出生于比兰 · 前古巴共产党中央委员会第一书记"
+      },
+      {
+        "start": 1945,
+        "end": 1945,
+        "place": "伯利恒耶稣会预备学校",
+        "lat": 25.7628,
+        "lng": -80.4017,
+        "note": "求学于伯利恒耶稣会预备学校"
+      },
+      {
+        "start": 1946,
+        "end": 2016,
+        "place": "哈瓦那",
+        "lat": 23.1367,
+        "lng": -82.3589,
+        "note": "晚年/逝世于哈瓦那"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q36322",
+    "qid": "Q36322",
+    "source": "wikidata",
+    "sitelinks": 207,
+    "name": "简·奥斯丁",
+    "short": "奥",
+    "era": "英国",
+    "birth": 1775,
+    "death": 1817,
+    "timeline": [
+      {
+        "start": 1775,
+        "end": 1784,
+        "place": "史蒂文顿",
+        "lat": 51.2303,
+        "lng": -1.2189,
+        "note": "出生于史蒂文顿 · 英国女作家（Jane Austen，1775…"
+      },
+      {
+        "start": 1785,
+        "end": 1786,
+        "place": "Reading Abbey Girls' School",
+        "lat": 51.4564,
+        "lng": -0.9668,
+        "note": "求学于Reading Abbey Girls' School"
+      },
+      {
+        "start": 1787,
+        "end": 1817,
+        "place": "温切斯特",
+        "lat": 51.0633,
+        "lng": -1.3086,
+        "note": "晚年/逝世于温切斯特"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1511",
+    "qid": "Q1511",
+    "source": "wikidata",
+    "sitelinks": 207,
+    "name": "理查德·瓦格纳",
+    "short": "瓦",
+    "era": "萨克森王国",
+    "birth": 1813,
+    "death": 1883,
+    "timeline": [
+      {
+        "start": 1813,
+        "end": 1848,
+        "place": "莱比锡",
+        "lat": 51.3406,
+        "lng": 12.3747,
+        "note": "出生于莱比锡 · 德国浪漫主义时期作曲家"
+      },
+      {
+        "start": 1849,
+        "end": 1883,
+        "place": "威尼斯",
+        "lat": 45.4397,
+        "lng": 12.3319,
+        "note": "晚年/逝世于威尼斯"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8768",
+    "qid": "Q8768",
+    "source": "wikidata",
+    "sitelinks": 206,
+    "name": "亨利·福特",
+    "short": "福",
+    "era": "美国",
+    "birth": 1863,
+    "death": 1947,
+    "timeline": [
+      {
+        "start": 1863,
+        "end": 1890,
+        "place": "Springwells Township",
+        "lat": 42.3167,
+        "lng": -83.15,
+        "note": "出生于Springwells Township · 美国工业船长和商业巨头"
+      },
+      {
+        "start": 1891,
+        "end": 1946,
+        "place": "Henry Ford Winter Estate",
+        "lat": 26.6336,
+        "lng": -81.8812,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1947,
+        "end": 1947,
+        "place": "迪尔伯恩",
+        "lat": 42.3113,
+        "lng": -83.2135,
+        "note": "晚年/逝世于迪尔伯恩"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q892",
+    "qid": "Q892",
+    "source": "wikidata",
+    "sitelinks": 206,
+    "name": "J·R·R·托尔金",
+    "short": "托",
+    "era": "英国",
+    "birth": 1892,
+    "death": 1973,
+    "timeline": [
+      {
+        "start": 1892,
+        "end": 1910,
+        "place": "布隆方丹",
+        "lat": -29.1,
+        "lng": 26.2167,
+        "note": "出生于布隆方丹 · 英国作家、诗人和语言学家"
+      },
+      {
+        "start": 1911,
+        "end": 1915,
+        "place": "牛津大学",
+        "lat": 51.755,
+        "lng": -1.255,
+        "note": "求学于牛津大学"
+      },
+      {
+        "start": 1916,
+        "end": 1973,
+        "place": "伯恩茅斯",
+        "lat": 50.72,
+        "lng": -1.88,
+        "note": "晚年/逝世于伯恩茅斯"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q34670",
+    "qid": "Q34670",
+    "source": "wikidata",
+    "sitelinks": 206,
+    "name": "阿尔贝·加缪",
+    "short": "加",
+    "era": "法国",
+    "birth": 1913,
+    "death": 1960,
+    "timeline": [
+      {
+        "start": 1913,
+        "end": 1934,
+        "place": "德雷安",
+        "lat": 36.6833,
+        "lng": 7.75,
+        "note": "出生于德雷安 · 法国作家（1913－1960）"
+      },
+      {
+        "start": 1935,
+        "end": 1936,
+        "place": "阿尔及尔大学",
+        "lat": 36.7708,
+        "lng": 3.0554,
+        "note": "求学于阿尔及尔大学"
+      },
+      {
+        "start": 1937,
+        "end": 1960,
+        "place": "维勒布勒万",
+        "lat": 48.3244,
+        "lng": 3.0817,
+        "note": "晚年/逝世于维勒布勒万"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7327",
+    "qid": "Q7327",
+    "source": "wikidata",
+    "sitelinks": 206,
+    "name": "尤里·加加林",
+    "short": "加",
+    "era": "俄国",
+    "birth": 1934,
+    "death": 1968,
+    "timeline": [
+      {
+        "start": 1934,
+        "end": 1950,
+        "place": "克卢希诺",
+        "lat": 55.6706,
+        "lng": 35.0497,
+        "note": "出生于克卢希诺 · 前苏联航天员，人类史上首个进入太空的人 (1…"
+      },
+      {
+        "start": 1951,
+        "end": 1954,
+        "place": "Saratov Pedagogical College",
+        "lat": 51.5283,
+        "lng": 46.0319,
+        "note": "求学于Saratov Pedagogical College"
+      },
+      {
+        "start": 1955,
+        "end": 1960,
+        "place": "Orenburg Military Aviation Piloting High School",
+        "lat": 51.7602,
+        "lng": 55.1139,
+        "note": "求学于Orenburg Military Aviation Piloting High School"
+      },
+      {
+        "start": 1961,
+        "end": 1967,
+        "place": "茹科夫斯基学校",
+        "lat": 55.7936,
+        "lng": 37.5524,
+        "note": "求学于茹科夫斯基学校"
+      },
+      {
+        "start": 1968,
+        "end": 1968,
+        "place": "诺沃肖洛沃",
+        "lat": 56.0667,
+        "lng": 39.05,
+        "note": "逝世于诺沃肖洛沃"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7198",
+    "qid": "Q7198",
+    "source": "wikidata",
+    "sitelinks": 205,
+    "name": "奥维德",
+    "short": "奥",
+    "era": "古罗马",
+    "birth": -42,
+    "death": 17,
+    "timeline": [
+      {
+        "start": -42,
+        "end": 7,
+        "place": "苏尔莫纳",
+        "lat": 42.048,
+        "lng": 13.9262,
+        "note": "出生于苏尔莫纳 · 古罗马诗人"
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "place": "康斯坦察",
+        "lat": 44.1767,
+        "lng": 28.6508,
+        "note": "居于康斯坦察"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q17714",
+    "qid": "Q17714",
+    "source": "wikidata",
+    "sitelinks": 205,
+    "name": "史蒂芬·霍金",
+    "short": "霍",
+    "era": "英国",
+    "birth": 1942,
+    "death": 2018,
+    "timeline": [
+      {
+        "start": 1942,
+        "end": 1951,
+        "place": "英国",
+        "lat": 54.6,
+        "lng": -2.0,
+        "note": "出生于英国 · 英国理论物理学家，宇宙学家和作家"
+      },
+      {
+        "start": 1952,
+        "end": 1958,
+        "place": "圣奥尔本斯公校",
+        "lat": 51.751,
+        "lng": -0.3445,
+        "note": "求学于圣奥尔本斯公校"
+      },
+      {
+        "start": 1959,
+        "end": 1961,
+        "place": "牛津大学学院",
+        "lat": 51.7525,
+        "lng": -1.252,
+        "note": "求学于牛津大学学院"
+      },
+      {
+        "start": 1962,
+        "end": 2018,
+        "place": "剑桥大学三一学堂",
+        "lat": 52.2058,
+        "lng": 0.1161,
+        "note": "求学于剑桥大学三一学堂"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8747",
+    "qid": "Q8747",
+    "source": "wikidata",
+    "sitelinks": 204,
+    "name": "欧几里得",
+    "short": "欧",
+    "era": "古雅典",
+    "birth": -333,
+    "death": -284,
+    "timeline": [
+      {
+        "start": -333,
+        "end": -284,
+        "place": "亚历山大",
+        "lat": 31.1975,
+        "lng": 29.8925,
+        "note": "生平主要关联地：亚历山大 · 古希腊数学家"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1541",
+    "qid": "Q1541",
+    "source": "wikidata",
+    "sitelinks": 204,
+    "name": "西塞罗",
+    "short": "西",
+    "era": "古罗马",
+    "birth": -106,
+    "death": -42,
+    "timeline": [
+      {
+        "start": -106,
+        "end": -86,
+        "place": "阿尔皮诺",
+        "lat": 41.6471,
+        "lng": 13.6115,
+        "note": "出生于阿尔皮诺 · 罗马共和国晚期的哲学家、政治家、律师、作家及…"
+      },
+      {
+        "start": -85,
+        "end": -43,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": -42,
+        "end": -42,
+        "place": "福尔米亚",
+        "lat": 41.2564,
+        "lng": 13.6069,
+        "note": "晚年/逝世于福尔米亚"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q6722",
+    "qid": "Q6722",
+    "source": "wikidata",
+    "sitelinks": 204,
+    "name": "卡尔·弗里德里希·高斯",
+    "short": "高",
+    "era": "莱茵邦联",
+    "birth": 1777,
+    "death": 1855,
+    "timeline": [
+      {
+        "start": 1777,
+        "end": 1794,
+        "place": "不伦瑞克",
+        "lat": 52.2692,
+        "lng": 10.5211,
+        "note": "出生于不伦瑞克 · 德国数学家、天文学家和物理学家（1777－1…"
+      },
+      {
+        "start": 1795,
+        "end": 1798,
+        "place": "哥廷根大学",
+        "lat": 51.534,
+        "lng": 9.9379,
+        "note": "求学于哥廷根大学"
+      },
+      {
+        "start": 1799,
+        "end": 1799,
+        "place": "黑尔姆施泰特大学",
+        "lat": 52.2293,
+        "lng": 11.0087,
+        "note": "求学于黑尔姆施泰特大学"
+      },
+      {
+        "start": 1800,
+        "end": 1855,
+        "place": "哥廷根",
+        "lat": 51.5339,
+        "lng": 9.9356,
+        "note": "晚年/逝世于哥廷根"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q4612",
+    "qid": "Q4612",
+    "source": "wikidata",
+    "sitelinks": 204,
+    "name": "玛莲娜·迪特里茜",
+    "short": "迪",
+    "era": "德意志国",
+    "birth": 1901,
+    "death": 1992,
+    "timeline": [
+      {
+        "start": 1901,
+        "end": 1917,
+        "place": "Rote Insel",
+        "lat": 52.4839,
+        "lng": 13.3622,
+        "note": "出生于Rote Insel · 德裔美国演员兼歌手"
+      },
+      {
+        "start": 1918,
+        "end": 1918,
+        "place": "弗朗茨·李斯特音乐学院",
+        "lat": 50.9783,
+        "lng": 11.3315,
+        "note": "求学于弗朗茨·李斯特音乐学院"
+      },
+      {
+        "start": 1919,
+        "end": 1992,
+        "place": "巴黎第八区",
+        "lat": 48.8742,
+        "lng": 2.3111,
+        "note": "晚年/逝世于巴黎第八区"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9364",
+    "qid": "Q9364",
+    "source": "wikidata",
+    "sitelinks": 204,
+    "name": "让-保罗·萨特",
+    "short": "萨",
+    "era": "法国",
+    "birth": 1905,
+    "death": 1980,
+    "timeline": [
+      {
+        "start": 1905,
+        "end": 1930,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "出生于巴黎 · 法国哲学家（1905－1980）"
+      },
+      {
+        "start": 1931,
+        "end": 1935,
+        "place": "勒阿弗尔",
+        "lat": 49.4942,
+        "lng": 0.1081,
+        "note": "居于勒阿弗尔"
+      },
+      {
+        "start": 1936,
+        "end": 1937,
+        "place": "拉昂",
+        "lat": 49.5644,
+        "lng": 3.6206,
+        "note": "居于拉昂"
+      },
+      {
+        "start": 1938,
+        "end": 1980,
+        "place": "巴黎十四区",
+        "lat": 48.833,
+        "lng": 2.3269,
+        "note": "晚年/逝世于巴黎十四区"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q30487",
+    "qid": "Q30487",
+    "source": "wikidata",
+    "sitelinks": 204,
+    "name": "米哈伊尔·戈尔巴乔夫",
+    "short": "戈",
+    "era": "俄国",
+    "birth": 1931,
+    "death": 2022,
+    "timeline": [
+      {
+        "start": 1931,
+        "end": 1966,
+        "place": "普里沃利诺耶",
+        "lat": 45.9175,
+        "lng": 41.3072,
+        "note": "出生于普里沃利诺耶 · 前苏联共产党中央委员会总书记，前苏联最高领导…"
+      },
+      {
+        "start": 1967,
+        "end": 1967,
+        "place": "Stavropol State Agrarian University",
+        "lat": 45.0376,
+        "lng": 41.961,
+        "note": "求学于Stavropol State Agrarian University"
+      },
+      {
+        "start": 1968,
+        "end": 2022,
+        "place": "莫斯科中央临床医院",
+        "lat": 55.7464,
+        "lng": 37.3892,
+        "note": "晚年/逝世于莫斯科中央临床医院"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5676",
+    "qid": "Q5676",
+    "source": "wikidata",
+    "sitelinks": 203,
+    "name": "松尾芭蕉",
+    "short": "松",
+    "era": "日本",
+    "birth": 1644,
+    "death": 1694,
+    "timeline": [
+      {
+        "start": 1644,
+        "end": 1661,
+        "place": "芭蕉翁生家",
+        "lat": 34.7686,
+        "lng": 136.1355,
+        "note": "出生于芭蕉翁生家 · 日本诗人"
+      },
+      {
+        "start": 1662,
+        "end": 1694,
+        "place": "江户",
+        "lat": 35.6839,
+        "lng": 139.7744,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q34787",
+    "qid": "Q34787",
+    "source": "wikidata",
+    "sitelinks": 202,
+    "name": "弗里德里希·恩格斯",
+    "short": "恩",
+    "era": "英国",
+    "birth": 1820,
+    "death": 1895,
+    "timeline": [
+      {
+        "start": 1820,
+        "end": 1844,
+        "place": "巴门",
+        "lat": 51.2667,
+        "lng": 7.2,
+        "note": "出生于巴门 · 德国哲学家，马克思主义的创始人之一，卡尔·马…"
+      },
+      {
+        "start": 1845,
+        "end": 1894,
+        "place": "不来梅州",
+        "lat": 53.1333,
+        "lng": 8.7333,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1895,
+        "end": 1895,
+        "place": "伦敦",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "note": "晚年/逝世于伦敦"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q23559",
+    "qid": "Q23559",
+    "source": "wikidata",
+    "sitelinks": 202,
+    "name": "贝尼托·墨索里尼",
+    "short": "墨",
+    "era": "意大利社会共和国",
+    "birth": 1883,
+    "death": 1945,
+    "timeline": [
+      {
+        "start": 1883,
+        "end": 1901,
+        "place": "普雷达皮奥",
+        "lat": 44.1042,
+        "lng": 11.985,
+        "note": "出生于普雷达皮奥 · 意大利总理和国家法西斯党领袖"
+      },
+      {
+        "start": 1902,
+        "end": 1903,
+        "place": "罗曼迪",
+        "lat": 46.2,
+        "lng": 6.15,
+        "note": "居于罗曼迪"
+      },
+      {
+        "start": 1904,
+        "end": 1924,
+        "place": "洛桑大学",
+        "lat": 46.5225,
+        "lng": 6.5794,
+        "note": "求学于洛桑大学"
+      },
+      {
+        "start": 1925,
+        "end": 1929,
+        "place": "托洛尼亚别墅",
+        "lat": 41.9157,
+        "lng": 12.5113,
+        "note": "居于托洛尼亚别墅"
+      },
+      {
+        "start": 1930,
+        "end": 1945,
+        "place": "朱利诺",
+        "lat": 45.9818,
+        "lng": 9.2043,
+        "note": "晚年/逝世于朱利诺"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5588",
+    "qid": "Q5588",
+    "source": "wikidata",
+    "sitelinks": 202,
+    "name": "芙烈达·卡萝",
+    "short": "卡",
+    "era": "墨西哥",
+    "birth": 1907,
+    "death": 1954,
+    "timeline": [
+      {
+        "start": 1907,
+        "end": 1924,
+        "place": "墨西哥城",
+        "lat": 19.3538,
+        "lng": -99.1359,
+        "note": "出生于墨西哥城 · 墨西哥现代画家"
+      },
+      {
+        "start": 1925,
+        "end": 1953,
+        "place": "底特律",
+        "lat": 42.3317,
+        "lng": -83.0475,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1954,
+        "end": 1954,
+        "place": "墨西哥城",
+        "lat": 19.3538,
+        "lng": -99.1359,
+        "note": "晚年/逝世于墨西哥城"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q23685",
+    "qid": "Q23685",
+    "source": "wikidata",
+    "sitelinks": 202,
+    "name": "吉米·卡特",
+    "short": "卡",
+    "era": "美国",
+    "birth": 1924,
+    "death": 2024,
+    "timeline": [
+      {
+        "start": 1924,
+        "end": 1945,
+        "place": "莉莲·G·卡特护理中心",
+        "lat": 32.0378,
+        "lng": -84.3899,
+        "note": "出生于莉莲·G·卡特护理中心 · 美国第39任总统"
+      },
+      {
+        "start": 1946,
+        "end": 1952,
+        "place": "美国海军学院",
+        "lat": 38.9825,
+        "lng": -76.485,
+        "note": "求学于美国海军学院"
+      },
+      {
+        "start": 1953,
+        "end": 1953,
+        "place": "联合学院",
+        "lat": 42.8172,
+        "lng": -73.93,
+        "note": "求学于联合学院"
+      },
+      {
+        "start": 1954,
+        "end": 2024,
+        "place": "吉米·卡特故居",
+        "lat": 32.0356,
+        "lng": -84.4017,
+        "note": "晚年/逝世于吉米·卡特故居"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7192",
+    "qid": "Q7192",
+    "source": "wikidata",
+    "sitelinks": 201,
+    "name": "秦始皇",
+    "short": "秦",
+    "era": "秦国",
+    "birth": -258,
+    "death": -209,
+    "timeline": [
+      {
+        "start": -258,
+        "end": -234,
+        "place": "邯郸市",
+        "lat": 36.6116,
+        "lng": 114.4894,
+        "note": "出生于邯郸市 · 中国历史上第一位使用“皇帝”称号的封建君主"
+      },
+      {
+        "start": -233,
+        "end": -209,
+        "place": "广宗县",
+        "lat": 37.0718,
+        "lng": 115.139,
+        "note": "晚年/逝世于广宗县"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1268",
+    "qid": "Q1268",
+    "source": "wikidata",
+    "sitelinks": 201,
+    "name": "弗雷德里克·肖邦",
+    "short": "肖",
+    "era": "法国",
+    "birth": 1810,
+    "death": 1849,
+    "timeline": [
+      {
+        "start": 1810,
+        "end": 1828,
+        "place": "华沙",
+        "lat": 52.23,
+        "lng": 21.0111,
+        "note": "居于华沙 · 波兰作曲家和钢琴家"
+      },
+      {
+        "start": 1829,
+        "end": 1830,
+        "place": "维也纳",
+        "lat": 48.2083,
+        "lng": 16.3725,
+        "note": "居于维也纳"
+      },
+      {
+        "start": 1831,
+        "end": 1849,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q11613",
+    "qid": "Q11613",
+    "source": "wikidata",
+    "sitelinks": 201,
+    "name": "哈里·S·杜鲁门",
+    "short": "杜",
+    "era": "美国",
+    "birth": 1884,
+    "death": 1972,
+    "timeline": [
+      {
+        "start": 1884,
+        "end": 1912,
+        "place": "州立哈利·S·杜鲁门出生地历史遗迹",
+        "lat": 37.4953,
+        "lng": -94.2711,
+        "note": "出生于州立哈利·S·杜鲁门出生地历史遗迹 · 第33任美国总统"
+      },
+      {
+        "start": 1913,
+        "end": 1971,
+        "place": "华盛顿哥伦比亚特区",
+        "lat": 38.895,
+        "lng": -77.0367,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1972,
+        "end": 1972,
+        "place": "Research Medical Center",
+        "lat": 39.0088,
+        "lng": -94.558,
+        "note": "晚年/逝世于Research Medical Center"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q30547",
+    "qid": "Q30547",
+    "source": "wikidata",
+    "sitelinks": 201,
+    "name": "加尔各答德肋撒修女",
+    "short": "加",
+    "era": "奥斯曼",
+    "birth": 1910,
+    "death": 1997,
+    "timeline": [
+      {
+        "start": 1910,
+        "end": 1927,
+        "place": "斯科普里",
+        "lat": 41.9961,
+        "lng": 21.4317,
+        "note": "居于斯科普里 · 阿尔巴尼亚裔印度籍的天主教修女、传教士、圣人"
+      },
+      {
+        "start": 1928,
+        "end": 1930,
+        "place": "拉斯法奈姆",
+        "lat": 53.2988,
+        "lng": -6.2854,
+        "note": "居于拉斯法奈姆"
+      },
+      {
+        "start": 1931,
+        "end": 1997,
+        "place": "加尔各答",
+        "lat": 22.5675,
+        "lng": 88.37,
+        "note": "居于加尔各答"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q4724",
+    "qid": "Q4724",
+    "source": "wikidata",
+    "sitelinks": 200,
+    "name": "勒·柯布西耶",
+    "short": "柯",
+    "era": "法国",
+    "birth": 1887,
+    "death": 1965,
+    "timeline": [
+      {
+        "start": 1887,
+        "end": 1912,
+        "place": "拉绍德封",
+        "lat": 47.0996,
+        "lng": 6.8296,
+        "note": "出生于拉绍德封 · 瑞士-法国建筑师（1887－1965）"
+      },
+      {
+        "start": 1913,
+        "end": 1964,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1965,
+        "end": 1965,
+        "place": "罗克布吕讷-卡普马丹",
+        "lat": 43.7572,
+        "lng": 7.4742,
+        "note": "晚年/逝世于罗克布吕讷-卡普马丹"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q35064",
+    "qid": "Q35064",
+    "source": "wikidata",
+    "sitelinks": 200,
+    "name": "阿加莎·克里斯蒂",
+    "short": "克",
+    "era": "英国",
+    "birth": 1890,
+    "death": 1976,
+    "timeline": [
+      {
+        "start": 1890,
+        "end": 1933,
+        "place": "托基",
+        "lat": 50.4625,
+        "lng": -3.5281,
+        "note": "出生于托基 · 英国作家"
+      },
+      {
+        "start": 1934,
+        "end": 1976,
+        "place": "瓦灵福特",
+        "lat": 51.599,
+        "lng": -1.125,
+        "note": "晚年/逝世于瓦灵福特"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q2494",
+    "qid": "Q2494",
+    "source": "wikidata",
+    "sitelinks": 200,
+    "name": "本笃十六世",
+    "short": "本",
+    "era": "德国",
+    "birth": 1927,
+    "death": 2022,
+    "timeline": [
+      {
+        "start": 1927,
+        "end": 1948,
+        "place": "马克特尔",
+        "lat": 48.2533,
+        "lng": 12.8431,
+        "note": "出生于马克特尔 · 罗马天主教会第265任教宗"
+      },
+      {
+        "start": 1949,
+        "end": 2012,
+        "place": "Ducal Georgianum",
+        "lat": 48.15,
+        "lng": 11.5817,
+        "note": "求学于Ducal Georgianum"
+      },
+      {
+        "start": 2013,
+        "end": 2022,
+        "place": "教会之母修道院",
+        "lat": 41.9038,
+        "lng": 12.4511,
+        "note": "居于教会之母修道院"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q26825",
+    "qid": "Q26825",
+    "source": "wikidata",
+    "sitelinks": 199,
+    "name": "希罗多德",
+    "short": "希",
+    "era": "哈利卡那索斯",
+    "birth": -483,
+    "death": -424,
+    "timeline": [
+      {
+        "start": -483,
+        "end": -465,
+        "place": "哈利卡那索斯",
+        "lat": 37.0352,
+        "lng": 27.4172,
+        "note": "出生于哈利卡那索斯 · 古希腊历史学家"
+      },
+      {
+        "start": -464,
+        "end": -425,
+        "place": "古希腊",
+        "lat": 38.5,
+        "lng": 23.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": -424,
+        "end": -424,
+        "place": "培拉",
+        "lat": 40.76,
+        "lng": 22.5256,
+        "note": "晚年/逝世于培拉"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7071",
+    "qid": "Q7071",
+    "source": "wikidata",
+    "sitelinks": 199,
+    "name": "李白",
+    "short": "李",
+    "era": "中国",
+    "birth": 701,
+    "death": 762,
+    "timeline": [
+      {
+        "start": 701,
+        "end": 720,
+        "place": "江油市",
+        "lat": 31.7761,
+        "lng": 104.7406,
+        "note": "出生于江油市 · 唐代诗人"
+      },
+      {
+        "start": 721,
+        "end": 761,
+        "place": "中国",
+        "lat": 35.0,
+        "lng": 105.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 762,
+        "end": 762,
+        "place": "当涂县",
+        "lat": 31.5511,
+        "lng": 118.4889,
+        "note": "晚年/逝世于当涂县"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7226",
+    "qid": "Q7226",
+    "source": "wikidata",
+    "sitelinks": 199,
+    "name": "圣女贞德",
+    "short": "圣",
+    "era": "法国",
+    "birth": 1412,
+    "death": 1431,
+    "timeline": [
+      {
+        "start": 1412,
+        "end": 1421,
+        "place": "栋雷米拉皮塞勒",
+        "lat": 48.4425,
+        "lng": 5.675,
+        "note": "出生于栋雷米拉皮塞勒 · 法国战争英雄"
+      },
+      {
+        "start": 1422,
+        "end": 1431,
+        "place": "鲁昂",
+        "lat": 49.4431,
+        "lng": 1.1025,
+        "note": "晚年/逝世于鲁昂"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1496",
+    "qid": "Q1496",
+    "source": "wikidata",
+    "sitelinks": 198,
+    "name": "斐迪南·麦哲伦",
+    "short": "麦",
+    "era": "葡萄牙",
+    "birth": 1480,
+    "death": 1521,
+    "timeline": [
+      {
+        "start": 1480,
+        "end": 1500,
+        "place": "蓬蒂-达巴尔卡",
+        "lat": 41.8,
+        "lng": -8.4167,
+        "note": "出生于蓬蒂-达巴尔卡 · 葡萄牙探险家"
+      },
+      {
+        "start": 1501,
+        "end": 1521,
+        "place": "麦克坦岛",
+        "lat": 10.3,
+        "lng": 123.9667,
+        "note": "晚年/逝世于麦克坦岛"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q5597",
+    "qid": "Q5597",
+    "source": "wikidata",
+    "sitelinks": 198,
+    "name": "拉斐尔·圣齐奥",
+    "short": "圣",
+    "era": "德国",
+    "birth": 1483,
+    "death": 1520,
+    "timeline": [
+      {
+        "start": 1483,
+        "end": 1500,
+        "place": "乌尔比诺",
+        "lat": 43.7252,
+        "lng": 12.6372,
+        "note": "出生于乌尔比诺 · 文艺复兴义大利画家"
+      },
+      {
+        "start": 1501,
+        "end": 1502,
+        "place": "佩鲁贾",
+        "lat": 43.1119,
+        "lng": 12.3885,
+        "note": "工作于佩鲁贾"
+      },
+      {
+        "start": 1503,
+        "end": 1503,
+        "place": "锡耶纳",
+        "lat": 43.3183,
+        "lng": 11.3314,
+        "note": "工作于锡耶纳"
+      },
+      {
+        "start": 1504,
+        "end": 1507,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "工作于佛罗伦萨"
+      },
+      {
+        "start": 1508,
+        "end": 1520,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "工作于罗马"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q23505",
+    "qid": "Q23505",
+    "source": "wikidata",
+    "sitelinks": 198,
+    "name": "乔治·赫伯特·沃克·布什",
+    "short": "布",
+    "era": "美国",
+    "birth": 1924,
+    "death": 2018,
+    "timeline": [
+      {
+        "start": 1924,
+        "end": 1935,
+        "place": "米尔顿",
+        "lat": 42.2417,
+        "lng": -71.0828,
+        "note": "出生于米尔顿 · 美国政治家，美国第41任总统"
+      },
+      {
+        "start": 1936,
+        "end": 1944,
+        "place": "格林尼治乡村小学",
+        "lat": 41.0481,
+        "lng": -73.6147,
+        "note": "求学于格林尼治乡村小学"
+      },
+      {
+        "start": 1945,
+        "end": 1951,
+        "place": "耶鲁大学",
+        "lat": 41.3111,
+        "lng": -72.9267,
+        "note": "求学于耶鲁大学"
+      },
+      {
+        "start": 1952,
+        "end": 1955,
+        "place": "布希家族故居州立历史遗址",
+        "lat": 32.0006,
+        "lng": -102.09,
+        "note": "居于布希家族故居州立历史遗址"
+      },
+      {
+        "start": 1956,
+        "end": 2018,
+        "place": "休斯敦",
+        "lat": 29.7628,
+        "lng": -95.3831,
+        "note": "晚年/逝世于休斯敦"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9200",
+    "qid": "Q9200",
+    "source": "wikidata",
+    "sitelinks": 197,
+    "name": "保罗",
+    "short": "保",
+    "era": "古罗马",
+    "birth": 5,
+    "death": 66,
+    "timeline": [
+      {
+        "start": 5,
+        "end": 24,
+        "place": "塔尔苏斯",
+        "lat": 36.9167,
+        "lng": 34.9,
+        "note": "出生于塔尔苏斯 · Early Christian apostl…"
+      },
+      {
+        "start": 25,
+        "end": 65,
+        "place": "科林斯",
+        "lat": 37.9386,
+        "lng": 22.9272,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 66,
+        "end": 66,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "晚年/逝世于罗马"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1290",
+    "qid": "Q1290",
+    "source": "wikidata",
+    "sitelinks": 197,
+    "name": "布莱兹·帕斯卡",
+    "short": "帕",
+    "era": "法国",
+    "birth": 1623,
+    "death": 1662,
+    "timeline": [
+      {
+        "start": 1623,
+        "end": 1630,
+        "place": "克莱蒙费朗",
+        "lat": 45.7797,
+        "lng": 3.0869,
+        "note": "居于克莱蒙费朗 · 法国神学家、宗教哲学家、数学家、物理学家、化…"
+      },
+      {
+        "start": 1631,
+        "end": 1639,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      },
+      {
+        "start": 1640,
+        "end": 1647,
+        "place": "鲁昂",
+        "lat": 49.4431,
+        "lng": 1.1025,
+        "note": "居于鲁昂"
+      },
+      {
+        "start": 1648,
+        "end": 1662,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "居于巴黎"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9235",
+    "qid": "Q9235",
+    "source": "wikidata",
+    "sitelinks": 197,
+    "name": "格奥尔格·威廉·弗里德里希·黑格尔",
+    "short": "黑",
+    "era": "符腾堡王国",
+    "birth": 1770,
+    "death": 1831,
+    "timeline": [
+      {
+        "start": 1770,
+        "end": 1817,
+        "place": "斯图加特",
+        "lat": 48.7775,
+        "lng": 9.18,
+        "note": "出生于斯图加特 · 德国哲学家"
+      },
+      {
+        "start": 1818,
+        "end": 1831,
+        "place": "柏林",
+        "lat": 52.5167,
+        "lng": 13.3833,
+        "note": "工作于柏林"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q33866",
+    "qid": "Q33866",
+    "source": "wikidata",
+    "sitelinks": 196,
+    "name": "西奥多·罗斯福",
+    "short": "罗",
+    "era": "美国",
+    "birth": 1858,
+    "death": 1919,
+    "timeline": [
+      {
+        "start": 1858,
+        "end": 1877,
+        "place": "曼哈顿",
+        "lat": 40.7283,
+        "lng": -73.9942,
+        "note": "出生于曼哈顿 · 美国政治家，1901年至1909年任美国总统"
+      },
+      {
+        "start": 1878,
+        "end": 1918,
+        "place": "纽约州",
+        "lat": 43.0,
+        "lng": -75.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1919,
+        "end": 1919,
+        "place": "萨加莫尔山",
+        "lat": 40.8856,
+        "lng": -73.4975,
+        "note": "晚年/逝世于萨加莫尔山"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q1047",
+    "qid": "Q1047",
+    "source": "wikidata",
+    "sitelinks": 196,
+    "name": "贾瓦哈拉尔·尼赫鲁",
+    "short": "尼",
+    "era": "印度",
+    "birth": 1889,
+    "death": 1964,
+    "timeline": [
+      {
+        "start": 1889,
+        "end": 1904,
+        "place": "普拉亚格拉吉",
+        "lat": 25.45,
+        "lng": 81.85,
+        "note": "出生于普拉亚格拉吉 · 印度独立后第一任总理"
+      },
+      {
+        "start": 1905,
+        "end": 1909,
+        "place": "哈罗公学",
+        "lat": 51.5725,
+        "lng": -0.335,
+        "note": "求学于哈罗公学"
+      },
+      {
+        "start": 1910,
+        "end": 1910,
+        "place": "剑桥大学三一学院",
+        "lat": 52.2069,
+        "lng": 0.1169,
+        "note": "求学于剑桥大学三一学院"
+      },
+      {
+        "start": 1911,
+        "end": 1964,
+        "place": "新德里",
+        "lat": 28.6139,
+        "lng": 77.2089,
+        "note": "晚年/逝世于新德里"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q909",
+    "qid": "Q909",
+    "source": "wikidata",
+    "sitelinks": 196,
+    "name": "豪尔赫·路易斯·博尔赫斯",
+    "short": "博",
+    "era": "阿根廷",
+    "birth": 1899,
+    "death": 1986,
+    "timeline": [
+      {
+        "start": 1899,
+        "end": 1917,
+        "place": "布宜诺斯艾利斯",
+        "lat": -34.5997,
+        "lng": -58.3819,
+        "note": "出生于布宜诺斯艾利斯 · 阿根廷作家、诗人、翻译家"
+      },
+      {
+        "start": 1918,
+        "end": 1986,
+        "place": "日内瓦学院",
+        "lat": 46.2008,
+        "lng": 6.1506,
+        "note": "求学于日内瓦学院"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q8011",
+    "qid": "Q8011",
+    "source": "wikidata",
+    "sitelinks": 195,
+    "name": "伊本·西那",
+    "short": "西",
+    "era": "世界",
+    "birth": 980,
+    "death": 1037,
+    "timeline": [
+      {
+        "start": 980,
+        "end": 998,
+        "place": "Afshona",
+        "lat": 39.9944,
+        "lng": 64.3792,
+        "note": "出生于Afshona · 波斯哲学家、医学家、科学家（980-1037…"
+      },
+      {
+        "start": 999,
+        "end": 1036,
+        "place": "戈尔甘",
+        "lat": 36.8467,
+        "lng": 54.43,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1037,
+        "end": 1037,
+        "place": "哈马丹",
+        "lat": 34.8,
+        "lng": 48.5167,
+        "note": "晚年/逝世于哈马丹"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q4605",
+    "qid": "Q4605",
+    "source": "wikidata",
+    "sitelinks": 195,
+    "name": "莎拉·伯恩哈特",
+    "short": "伯",
+    "era": "法国",
+    "birth": 1844,
+    "death": 1923,
+    "timeline": [
+      {
+        "start": 1844,
+        "end": 1923,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "生平主要关联地：巴黎 · 法国女演员"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7231",
+    "qid": "Q7231",
+    "source": "wikidata",
+    "sitelinks": 195,
+    "name": "罗莎·卢森堡",
+    "short": "卢",
+    "era": "德国",
+    "birth": 1871,
+    "death": 1919,
+    "timeline": [
+      {
+        "start": 1871,
+        "end": 1888,
+        "place": "扎莫希奇",
+        "lat": 50.7206,
+        "lng": 23.2586,
+        "note": "出生于扎莫希奇 · 德国共产党的创始人之一"
+      },
+      {
+        "start": 1889,
+        "end": 1918,
+        "place": "华沙",
+        "lat": 52.23,
+        "lng": 21.0111,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1919,
+        "end": 1919,
+        "place": "柏林",
+        "lat": 52.5167,
+        "lng": 13.3833,
+        "note": "晚年/逝世于柏林"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7207",
+    "qid": "Q7207",
+    "source": "wikidata",
+    "sitelinks": 194,
+    "name": "伊丽莎白一世",
+    "short": "伊",
+    "era": "英国",
+    "birth": 1533,
+    "death": 1603,
+    "timeline": [
+      {
+        "start": 1533,
+        "end": 1568,
+        "place": "普拉森舍宫",
+        "lat": 51.4822,
+        "lng": -0.0067,
+        "note": "出生于普拉森舍宫 · 1558年至1603年英格兰女王"
+      },
+      {
+        "start": 1569,
+        "end": 1603,
+        "place": "里士满宫",
+        "lat": 51.4604,
+        "lng": -0.3102,
+        "note": "晚年/逝世于里士满宫"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7199",
+    "qid": "Q7199",
+    "source": "wikidata",
+    "sitelinks": 194,
+    "name": "马塞尔·普鲁斯特",
+    "short": "普",
+    "era": "法国",
+    "birth": 1871,
+    "death": 1922,
+    "timeline": [
+      {
+        "start": 1871,
+        "end": 1885,
+        "place": "巴黎十六区",
+        "lat": 48.8636,
+        "lng": 2.2765,
+        "note": "出生于巴黎十六区 · 法国作家（1871－1922）"
+      },
+      {
+        "start": 1886,
+        "end": 1922,
+        "place": "巴黎",
+        "lat": 48.8567,
+        "lng": 2.3522,
+        "note": "工作于巴黎"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q9588",
+    "qid": "Q9588",
+    "source": "wikidata",
+    "sitelinks": 194,
+    "name": "理查德·尼克松",
+    "short": "尼",
+    "era": "美国",
+    "birth": 1913,
+    "death": 1994,
+    "timeline": [
+      {
+        "start": 1913,
+        "end": 1933,
+        "place": "尼克逊故居",
+        "lat": 33.8894,
+        "lng": -117.8181,
+        "note": "出生于尼克逊故居 · 美国第37任总统（1969年－1974年在任…"
+      },
+      {
+        "start": 1934,
+        "end": 1936,
+        "place": "惠蒂尔学院",
+        "lat": 33.9781,
+        "lng": -118.0296,
+        "note": "求学于惠蒂尔学院"
+      },
+      {
+        "start": 1937,
+        "end": 1946,
+        "place": "杜克大学法学院",
+        "lat": 35.9999,
+        "lng": -78.9451,
+        "note": "求学于杜克大学法学院"
+      },
+      {
+        "start": 1947,
+        "end": 1974,
+        "place": "华盛顿哥伦比亚特区",
+        "lat": 38.895,
+        "lng": -77.0367,
+        "note": "工作于华盛顿哥伦比亚特区"
+      },
+      {
+        "start": 1975,
+        "end": 1994,
+        "place": "威尔·康奈尔医学中心",
+        "lat": 40.7647,
+        "lng": -73.954,
+        "note": "晚年/逝世于威尔·康奈尔医学中心"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q23810",
+    "qid": "Q23810",
+    "source": "wikidata",
+    "sitelinks": 193,
+    "name": "阿尔弗雷德·诺贝尔",
+    "short": "诺",
+    "era": "瑞典",
+    "birth": 1833,
+    "death": 1896,
+    "timeline": [
+      {
+        "start": 1833,
+        "end": 1853,
+        "place": "斯德哥尔摩",
+        "lat": 59.3294,
+        "lng": 18.0686,
+        "note": "出生于斯德哥尔摩 · 瑞典化学家、化学工程师、发明家、企业家和武器…"
+      },
+      {
+        "start": 1854,
+        "end": 1895,
+        "place": "汉堡",
+        "lat": 53.55,
+        "lng": 10.0,
+        "note": "主要工作/活动地（Wikidata 无确切起止年份）"
+      },
+      {
+        "start": 1896,
+        "end": 1896,
+        "place": "圣雷莫",
+        "lat": 43.8175,
+        "lng": 7.775,
+        "note": "晚年/逝世于圣雷莫"
+      }
+    ]
+  },
+  {
+    "id": "wd_Q7315",
+    "qid": "Q7315",
+    "source": "wikidata",
+    "sitelinks": 193,
+    "name": "彼得·伊里奇·柴可夫斯基",
+    "short": "柴",
+    "era": "俄国",
+    "birth": 1840,
+    "death": 1893,
+    "timeline": [
+      {
+        "start": 1840,
+        "end": 1847,
+        "place": "沃特金斯克",
+        "lat": 57.05,
+        "lng": 54.0,
+        "note": "居于沃特金斯克 · 俄罗斯作曲家（1840－1893）"
+      },
+      {
+        "start": 1848,
+        "end": 1848,
+        "place": "莫斯科",
+        "lat": 55.7506,
+        "lng": 37.6175,
+        "note": "居于莫斯科"
+      },
+      {
+        "start": 1849,
+        "end": 1849,
+        "place": "阿拉帕耶夫斯克",
+        "lat": 57.85,
+        "lng": 61.7,
+        "note": "居于阿拉帕耶夫斯克"
+      },
+      {
+        "start": 1850,
+        "end": 1865,
+        "place": "帝国法学学校",
+        "lat": 59.9462,
+        "lng": 30.3383,
+        "note": "求学于帝国法学学校"
+      },
+      {
+        "start": 1866,
+        "end": 1876,
+        "place": "莫斯科",
+        "lat": 55.7506,
+        "lng": 37.6175,
+        "note": "居于莫斯科"
+      },
+      {
+        "start": 1877,
+        "end": 1877,
+        "place": "克拉伦斯",
+        "lat": 46.442,
+        "lng": 6.894,
+        "note": "居于克拉伦斯"
+      },
+      {
+        "start": 1878,
+        "end": 1878,
+        "place": "佛罗伦萨",
+        "lat": 43.7714,
+        "lng": 11.2542,
+        "note": "居于佛罗伦萨"
+      },
+      {
+        "start": 1879,
+        "end": 1880,
+        "place": "罗马",
+        "lat": 41.8931,
+        "lng": 12.4828,
+        "note": "居于罗马"
+      },
+      {
+        "start": 1881,
+        "end": 1891,
+        "place": "莫斯科",
+        "lat": 55.7506,
+        "lng": 37.6175,
+        "note": "居于莫斯科"
+      },
+      {
+        "start": 1892,
+        "end": 1892,
+        "place": "克林",
+        "lat": 56.3339,
+        "lng": 36.7125,
+        "note": "居于克林"
+      },
+      {
+        "start": 1893,
+        "end": 1893,
+        "place": "圣彼得堡",
+        "lat": 59.95,
+        "lng": 30.3167,
+        "note": "逝世于圣彼得堡"
+      }
+    ]
+  }
+]
